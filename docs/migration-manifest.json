@@ -1,0 +1,752 @@
+{
+  "canonicalRepository": "https://github.com/chirag127/userscripts",
+  "migrationDate": "2026-12-03",
+  "scope": "Checked-out owned public standalone *-userscript repositories; missing checkouts were not restored.",
+  "scripts": [
+    {
+      "sourceRepository": "https://github.com/chirag127/bot-signal-spoofer-userscript.git",
+      "sourceDirectory": "bot-signal-spoofer-userscript",
+      "sourceCommit": "d1a38ef7bf9d4b0328692f44acd388c0650bea24",
+      "sourcePath": "bot-signal-spoofer.user.js",
+      "sourceSha256": "fd3d94aa1d34669d177046ea43cd7f50858c9e3da6aedbe4e8f8af2c930b3086",
+      "sourceTracked": true,
+      "destination": "scripts/bot-signal-spoofer/bot-signal-spoofer.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "d647092f206480b0ad9bff12b56c810bcd2d45ba32784f78a7db3c1af707bf31"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/captcha-autopilot-userscript.git",
+      "sourceDirectory": "captcha-autopilot-userscript",
+      "sourceCommit": "ee5fcd907ef2389d7d2408959935dd279678faae",
+      "sourcePath": "captcha-autopilot.user.js",
+      "sourceSha256": "547f9419d73da08b17f1c9316186d04dd2ac39012a9add067e424c9a2504d1f8",
+      "sourceTracked": true,
+      "destination": "scripts/captcha-autopilot/captcha-autopilot.user.js",
+      "disposition": "existing-equivalent-body",
+      "sourceBodySha256": "407e6e82a6926e1b330ccfc880201b3c12e6de1b6bc02a52580af30e07dd6784"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/captcha-solver-userscript",
+      "sourceDirectory": "captcha-solver-userscript",
+      "sourceCommit": "ab79712a3b897aed3c262877ae33362431af677d",
+      "sourcePath": "captcha-solver-userscript.user.js",
+      "sourceSha256": "cccd7bcb982cf090aa837657af1e6f27edae2bd990f83e36b684a1b01b5c43d3",
+      "sourceTracked": true,
+      "destination": "scripts/captcha-solver/captcha-solver.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "9fda3f3457ea97427f807131855fb382087216d873282745eb277ce0ddb1e25f"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/cf-turnstile-auto-userscript",
+      "sourceDirectory": "cf-turnstile-auto-userscript",
+      "sourceCommit": "28ea716943a79d3a1e437c11d8990863640d144c",
+      "sourcePath": "cf-turnstile-auto-userscript.user.js",
+      "sourceSha256": "d2835088e1b51da6f85caf39fe8c302eca94b7a113349290a16d2ccdea84d15a",
+      "sourceTracked": true,
+      "destination": "scripts/cf-turnstile-auto/cf-turnstile-auto.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "469148a5edc473858eeb9bd3553aa60b70b1753f3226934d9363e5cf0d8f363f"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/coupon-stack-userscript",
+      "sourceDirectory": "coupon-stack-userscript",
+      "sourceCommit": "98a044a547f9da3217cbaa5ee5c93afe31b2d2a7",
+      "sourcePath": "coupon-stack-userscript.user.js",
+      "sourceSha256": "16420f432ccfc0f128f9ee06ce60402ab474fc3d92d394de6e0d231c6fc9d0b3",
+      "sourceTracked": true,
+      "destination": "scripts/coupon-stack/coupon-stack.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "1fe43e39d6ebb8115288608d1af46fc45dc4985c56ad13560426c477e75ff568"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/funcaptcha-auto-bypass-userscript.git",
+      "sourceDirectory": "funcaptcha-auto-bypass-userscript",
+      "sourceCommit": "f784cf91137a6a56310f3305d20675ca761db590",
+      "sourcePath": "funcaptcha-auto-bypass.user.js",
+      "sourceSha256": "f5e7cf856874e318e485a55a08bd11d0715e0e6cfc56623fa18aa4c01dd8ec60",
+      "sourceTracked": true,
+      "destination": "scripts/funcaptcha-auto-bypass/funcaptcha-auto-bypass.user.js",
+      "disposition": "existing-equivalent-body",
+      "sourceBodySha256": "a879524c64045d7d1cf614f4dcae683cb4686806dd3b12ea9b0dacf6d225ed41"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/geetest-auto-bypass-userscript.git",
+      "sourceDirectory": "geetest-auto-bypass-userscript",
+      "sourceCommit": "1acb58dd3dcb33a1e684d8a277a93cca6473b480",
+      "sourcePath": "geetest-auto-bypass.user.js",
+      "sourceSha256": "ea25faf9ae941687fb99516ac6edff74db3ade029fe11fcab922f4f4cff78425",
+      "sourceTracked": true,
+      "destination": "scripts/geetest-auto-bypass/geetest-auto-bypass.user.js",
+      "disposition": "existing-equivalent-body",
+      "sourceBodySha256": "770995cb12acc319de90da5e5cf0d4b5ea9d96651b0d6d1e7ef7731910dc07e2"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/gh-bulk-unfollow-userscript",
+      "sourceDirectory": "gh-bulk-unfollow-userscript",
+      "sourceCommit": "4655b53103d1605699bdd7ed982338a17743b9a0",
+      "sourcePath": "gh-bulk-unfollow-userscript.user.js",
+      "sourceSha256": "ae39e7564f202ffa70d2e40d18d10481e1c64d577e1838d0e8e24dc8dab06cbb",
+      "sourceTracked": true,
+      "destination": "scripts/gh-bulk-unfollow/gh-bulk-unfollow.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "35eab9ec95811d4b9c42f137933c026a95e88d185b577c78dc9ddf70d35e51bd"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/gh-my-issues-userscript.git",
+      "sourceDirectory": "gh-my-issues-userscript",
+      "sourceCommit": "9e49b0de980dcdbf2b1427701796a366a0e11aca",
+      "sourcePath": "gh-my-issues-userscript.user.js",
+      "sourceSha256": "2be19c4624d5a33ea8d166e6888688a23c9008bb5b4dd06f951837a9dc7cf865",
+      "sourceTracked": true,
+      "destination": "scripts/gh-my-issues/gh-my-issues.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "988310bd4c997861ead5068d279de44f6a2c6e374ea3808431f1cbb6c388422a"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/gh-my-pull-requests-userscript.git",
+      "sourceDirectory": "gh-my-pull-requests-userscript",
+      "sourceCommit": "3a5a5f04d5d6d5eb9701643f746f639d6b4fd351",
+      "sourcePath": "gh-my-pull-requests-userscript.user.js",
+      "sourceSha256": "83f3f8f039274585ef99931116756ed7ed3e77700cf81e56c4bc0cabf6ba841f",
+      "sourceTracked": true,
+      "destination": "scripts/gh-my-pull-requests/gh-my-pull-requests.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "d90959debb754ecdd31b26ed5a5ff65137f0f42b7ef4b2c6d7f32aaa519d81e3"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/greasyfork-plus-userscript",
+      "sourceDirectory": "greasyfork-plus-userscript",
+      "sourceCommit": "fb37238217f5b8ceae7ac06932bdba3134b6c6f8",
+      "sourcePath": "greasyfork-plus.user.js",
+      "sourceSha256": "d40eb62af76bde9e2339646edab8b8da7bae7c2e0155152a08cbb29e4a0c0a13",
+      "sourceTracked": true,
+      "destination": "scripts/greasyfork-plus/greasyfork-plus.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "cbec13e2f401e7678323e21b471f914c00ef033fedce75d2d608bf0656e336a2"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/hcaptcha-auto-bypass-userscript.git",
+      "sourceDirectory": "hcaptcha-auto-bypass-userscript",
+      "sourceCommit": "1cc36918202d2b19f44b4a64b0090b9736ece0a9",
+      "sourcePath": "hcaptcha-auto-bypass.user.js",
+      "sourceSha256": "33311f124b33e4808f094f9bbf811718f1de96043d13211015ed22d422fba003",
+      "sourceTracked": true,
+      "destination": "scripts/hcaptcha-auto-bypass/hcaptcha-auto-bypass.user.js",
+      "disposition": "existing-equivalent-body",
+      "sourceBodySha256": "a3b36c3f2d10671d145bddb641633a40173abcbfef1b586bc185aed36b751c93"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/ig-reel-downloader-userscript",
+      "sourceDirectory": "ig-reel-downloader-userscript",
+      "sourceCommit": "597342fcbfb2fbe5abf8c48a3dbe244e0ab51122",
+      "sourcePath": "ig-reel-downloader-userscript.user.js",
+      "sourceSha256": "bf2a88f81e931772e922957a5d96a1249a84370461f4791ab262649ed982847d",
+      "sourceTracked": true,
+      "destination": "scripts/ig-reel-downloader/ig-reel-downloader.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "c8df48db926c7a03882c4f1a05b586cf68e6b684f2ceb039665150c8122b2b48"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/ig-story-viewer-userscript",
+      "sourceDirectory": "ig-story-viewer-userscript",
+      "sourceCommit": "eab0a7ebbf218cac6a20d411bfb07d8725c3cb51",
+      "sourcePath": "ig-story-viewer-userscript.user.js",
+      "sourceSha256": "c78f27bdf835aeae34bb3e617a989edbdc39556f8ecad7fe0d56b953c9284a84",
+      "sourceTracked": true,
+      "destination": "scripts/ig-story-viewer/ig-story-viewer.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "9cdf4e7d1d7f0ba474a0f09ced809c27b08ab96a670c8bb67061d0abaa1f6458"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/ig-unfollow-nonfollowers-userscript",
+      "sourceDirectory": "ig-unfollow-nonfollowers-userscript",
+      "sourceCommit": "b200804def243b05a7ea17bff2f17d2114252edf",
+      "sourcePath": "ig-unfollow-nonfollowers-userscript.user.js",
+      "sourceSha256": "4173e0d5a023ed85848bada329d1159057429ae4f0280108563cb29fb506344e",
+      "sourceTracked": true,
+      "destination": "scripts/ig-unfollow-nonfollowers/ig-unfollow-nonfollowers.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "febdddc743105717fe54983aa2380a7e8c40f9756507c5f3c00535935d4d43b9"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/li-connection-export-userscript",
+      "sourceDirectory": "li-connection-export-userscript",
+      "sourceCommit": "36e1d99398bc7a17ccf6ecf06e07fbbf8b1fa29e",
+      "sourcePath": "li-connection-export-userscript.user.js",
+      "sourceSha256": "7781c333a7d62ddaa06745aba5a3492e26a6518e0107d3c4cd1d5309f03e4cf4",
+      "sourceTracked": true,
+      "destination": "scripts/li-connection-export/li-connection-export.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "5867d168f3ced125b293b42f1122da0954f0c91671296be597917ecbe2185e65"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/li-viewed-capture-userscript",
+      "sourceDirectory": "li-viewed-capture-userscript",
+      "sourceCommit": "4d3b6b677c1ea08717f1c979298c6a3a49562ebe",
+      "sourcePath": "li-viewed-capture-userscript.user.js",
+      "sourceSha256": "a5982605b2e9944ad6a7c423228812f4fd24ee4b02f90bcf18f4e4c4eb30a3cf",
+      "sourceTracked": true,
+      "destination": "scripts/li-viewed-capture/li-viewed-capture.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "9b543fed1e23936b9ba865e0f41ad40f475db2a24e41a3cd3ec60cb4eb239208"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/li-withdraw-invites-userscript",
+      "sourceDirectory": "li-withdraw-invites-userscript",
+      "sourceCommit": "dba8dd708433279529d7731e255454310bb5404e",
+      "sourcePath": "li-withdraw-invites-userscript.user.js",
+      "sourceSha256": "0cdd1d73263d5f82bc463b466cdb5750435aad589f078be79a5b055b0f1fcd61",
+      "sourceTracked": true,
+      "destination": "scripts/li-withdraw-invites/li-withdraw-invites.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "0320bea027d3d92dd8cd7b6c0dd7384094bfc6c903f7cccd76209119fcf7bada"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/metered-paywall-reset-userscript",
+      "sourceDirectory": "metered-paywall-reset-userscript",
+      "sourceCommit": "d05fadcf9302bc569b856d53ae6021c5e3cd315c",
+      "sourcePath": "metered-paywall-reset-userscript.user.js",
+      "sourceSha256": "605c52da406a25373f9423362ceaafb646dfa450127fd8594a5413ee756816c5",
+      "sourceTracked": true,
+      "destination": "scripts/metered-paywall-reset/metered-paywall-reset.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "bd2dcbebd28cf766e92c590263e016fcbd9a84a59d6e4547c9f81d5412527449"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/paywall-bypass-userscript",
+      "sourceDirectory": "paywall-bypass-userscript",
+      "sourceCommit": "191488d37c6db0146c5368f664257b097fb84ff3",
+      "sourcePath": "paywall-bypass-userscript.user.js",
+      "sourceSha256": "4cc70855d3521b82ee55e0a1ab96190e8a4243313c35a22ccf8924a4a3cc98d3",
+      "sourceTracked": true,
+      "destination": "scripts/paywall-bypass/paywall-bypass.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "791b9b56b7ec6792a8e8a0783ad945496dea84d6231e0274e1382abeb5a793b7"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/recaptcha-auto-bypass-userscript.git",
+      "sourceDirectory": "recaptcha-auto-bypass-userscript",
+      "sourceCommit": "9a48b801e12357a3e0eed42ec1b8f25052445bef",
+      "sourcePath": "recaptcha-auto-bypass.user.js",
+      "sourceSha256": "8a1805a8de5274bbf0e9b83f43598ccfc8010f69c9de63e4d87d39a987f44e17",
+      "sourceTracked": true,
+      "destination": "scripts/recaptcha-auto-bypass/recaptcha-auto-bypass.user.js",
+      "disposition": "existing-equivalent-body",
+      "sourceBodySha256": "0309522bb574268f7ddcaf786ec48c19fbe2c5723a979d490473a1a1ce96ca44"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/reddit-mass-delete-userscript",
+      "sourceDirectory": "reddit-mass-delete-userscript",
+      "sourceCommit": "4ec995d8266902062360179fa8975a1720b42470",
+      "sourcePath": "reddit-mass-delete-userscript.user.js",
+      "sourceSha256": "d26cc4f09b2beb55494efceab71b084e8b09514a5a1d303d7a5c90f70665aee3",
+      "sourceTracked": true,
+      "destination": "scripts/reddit-mass-delete/reddit-mass-delete.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "72fbc3ff727ef55335b2a1d6026ac4e3c3587fb25f3188e751457dba7dd585fc"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/region-select-userscript",
+      "sourceDirectory": "region-select-userscript",
+      "sourceCommit": "3d5636288a05ac96bd7c0fadc96bbee7e6dc13dd",
+      "sourcePath": "region-select-userscript.user.js",
+      "sourceSha256": "9b6bcee946140c6b92d70300efb6938f5668a97203aff0747e307c3dc714ccb7",
+      "sourceTracked": true,
+      "destination": "scripts/region-select/region-select.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "0ed70b5ce785f357a5102df6ee15dc4d9da9a93be713c61660552045bea3f614"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/tiktok-compression-bypass-userscript",
+      "sourceDirectory": "tiktok-compression-bypass-userscript",
+      "sourceCommit": "b3d85b7351f151c4847ed1800cc7cf7a1a32714a",
+      "sourcePath": "tiktok-compression-bypass-userscript.user.js",
+      "sourceSha256": "f31ad89a01fca96bdae434554046269c5988477f6c62568a624404b2432187b9",
+      "sourceTracked": true,
+      "destination": "scripts/tiktok-compression-bypass/tiktok-compression-bypass.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "accf7e3918cbe22506959b340fb8276ddae44d6c4b8c1a4c795b15fe54d1d22b"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/tiktok-india-unlock-userscript",
+      "sourceDirectory": "tiktok-india-unlock-userscript",
+      "sourceCommit": "d4253c4ce623ab5dfb1ff5bad3480aafd021688e",
+      "sourcePath": "tiktok-india-unlock-userscript.user.js",
+      "sourceSha256": "4940137d28575a1376fe9d811b9b6ba761de36f5db076633a6a7789ded593ecf",
+      "sourceTracked": true,
+      "destination": "scripts/tiktok-india-unlock/tiktok-india-unlock.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "ff7924324e069cf597f94d0c1d14fbcd749257f5e73e62f93443193a542b6e7f"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/tiktok-live-chat-userscript",
+      "sourceDirectory": "tiktok-live-chat-userscript",
+      "sourceCommit": "220c02f119f9ed61ba31447a60dafb81904e96a2",
+      "sourcePath": "tiktok-live-chat-userscript.user.js",
+      "sourceSha256": "3b48082d4d85e2f8bd1d24134cc92cd0b36c41274cf7cc212b9d6b3617c079d2",
+      "sourceTracked": true,
+      "destination": "scripts/tiktok-live-chat/tiktok-live-chat.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "04ab2271c1b6951a27c6ec2fcdc9ed251e71000419a28b3fe727ebd57eccd1c6"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/tiktok-seek-controls-userscript",
+      "sourceDirectory": "tiktok-seek-controls-userscript",
+      "sourceCommit": "7c56bdb4103fbe9dcf5b619ea9c16a69f22cb717",
+      "sourcePath": "tiktok-seek-controls-userscript.user.js",
+      "sourceSha256": "becec73aac007f27688cf08f829cf05a66fa92239fd4750e24dac76dfa2b003d",
+      "sourceTracked": true,
+      "destination": "scripts/tiktok-seek-controls/tiktok-seek-controls.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "3ea22ace96abda4e9d9ff60b8efc44ab0d1a217cbb80a03c99a3e3f26f40843a"
+    },
+    {
+      "sourceRepository": null,
+      "sourceDirectory": "top1000repos-hide-userscript",
+      "sourceCommit": "1336361fa827181a7e67cf9b08fbf89a6eb1133f",
+      "sourcePath": "top1000repos-hide-userscript.user.js",
+      "sourceSha256": "e184d2f1939329c35c69798d6b1f1ba62b6807a6c290c297b6582332e24aa07f",
+      "sourceTracked": true,
+      "destination": "scripts/top1000repos-hide/top1000repos-hide.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "04242dbf91033f94d041390346fe4c272d5d96a46943bf1bc7b68432791c49ff"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/turnstile-auto-bypass-userscript.git",
+      "sourceDirectory": "turnstile-auto-bypass-userscript",
+      "sourceCommit": "9bfb7aad1b84062648b0823558a1a181f85e812d",
+      "sourcePath": "turnstile-auto-bypass.user.js",
+      "sourceSha256": "1ad410abb88b5ceb4fb5502195dd744761d675b668fb675a5b5b3a25ef4655b6",
+      "sourceTracked": true,
+      "destination": "scripts/turnstile-auto-bypass/turnstile-auto-bypass.user.js",
+      "disposition": "existing-equivalent-body",
+      "sourceBodySha256": "7f6c86c9fe01880f631b62a3b4a716b520593558b7f10ab3f95cc4f5086805cf"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/udemy-complete-all-userscript",
+      "sourceDirectory": "udemy-complete-all-userscript",
+      "sourceCommit": "d742f69273f14ae3f7335122a0a42100862fa259",
+      "sourcePath": "udemy-complete-all-userscript.user.js",
+      "sourceSha256": "321d4e9150508e9b0ff70260e8162b712ef85c171d7642822553546677ef2007",
+      "sourceTracked": true,
+      "destination": "scripts/udemy-complete-all/udemy-complete-all.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "1291eaed73a46e000352fc14dec3e080d752363e66c92dad87a03939ca680185"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/web-url-cleaner-userscript.git",
+      "sourceDirectory": "web-url-cleaner-userscript",
+      "sourceCommit": "e8418f024098d84a9af60651d25023648e391fea",
+      "sourcePath": "web-url-cleaner-userscript.user.js",
+      "sourceSha256": "8d5133b3e57cbebf39c98b83416ef76d2423f60b940a53113984008de78ddbba",
+      "sourceTracked": true,
+      "destination": "scripts/url-cleaner/url-cleaner.user.js",
+      "disposition": "existing-equivalent-body",
+      "sourceBodySha256": "685f7740e5f90be11497a9880d072b10571cff41baf490c93693d6b678996b02"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/x-mass-unfollow-userscript",
+      "sourceDirectory": "x-mass-unfollow-userscript",
+      "sourceCommit": "5f3758b323d9411e7aaac7f729773cf22aba3f51",
+      "sourcePath": "x-mass-unfollow-userscript.user.js",
+      "sourceSha256": "f9c725ab4aef33f135a5436413439ce454ef1b284b849118e696f4619c79ac2b",
+      "sourceTracked": true,
+      "destination": "scripts/x-mass-unfollow/x-mass-unfollow.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "12ed9e9805abd3970acf23c8b4e3fe5c235fd7415f8406199cf91e6a175a8270"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/x-media-harvest-userscript",
+      "sourceDirectory": "x-media-harvest-userscript",
+      "sourceCommit": "a867a11fa5fafb8703f9e631746fc7b35250bc38",
+      "sourcePath": "x-media-harvest-userscript.user.js",
+      "sourceSha256": "fe8275e7c63df670293f4da8f198abf6013d48b8d3dd57564af0275f176ed92c",
+      "sourceTracked": true,
+      "destination": "scripts/x-media-harvest/x-media-harvest.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "1dc7db245cdc6e8688ec09bbf07829fa4e5ce4374e7e55d996e2d80e8adf7c99"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/x-tabsync-notes-userscript.git",
+      "sourceDirectory": "x-tabsync-notes-userscript",
+      "sourceCommit": "75441252169f2632c59b168b11909079c8399f07",
+      "sourcePath": "x-tabsync-notes.user.js",
+      "sourceSha256": "3e32c184c171a6fc1210f364d1c98dbfc2041286836764a2dbed9f11497fbec6",
+      "sourceTracked": true,
+      "destination": "scripts/x-tabsync-notes/x-tabsync-notes.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "3047cddc9b2aabdd44c536cbc5af7ad091fc3e94312423ef4e38f7d07433ca04"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/x-thread-export-userscript",
+      "sourceDirectory": "x-thread-export-userscript",
+      "sourceCommit": "3d8ea76258ac8a0c097620eb4f6e4a18f19b3578",
+      "sourcePath": "x-thread-export-userscript.user.js",
+      "sourceSha256": "feaa4ff50b22aac3afcd175184c4af982334f7006ded91457b3af5b055448274",
+      "sourceTracked": true,
+      "destination": "scripts/x-thread-export/x-thread-export.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "6dbada0f558d40525fc87a6ffbd7b23b3bb1dc972db650001720feac9601a3ae"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/x-tweet-deleter-userscript",
+      "sourceDirectory": "x-tweet-deleter-userscript",
+      "sourceCommit": "77ef1b06533d0dc9515514329b22cadfa3cd69cf",
+      "sourcePath": "x-tweet-deleter-userscript.user.js",
+      "sourceSha256": "bcf584bd9747ba737ee7f287e2aa42eb5efa8bea83c78cfd6ae75e352bba7e0f",
+      "sourceTracked": true,
+      "destination": "scripts/x-tweet-deleter/x-tweet-deleter.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "9cb38da176ffe1ca3d829355bae218e4ad552409a7183a3c1026dff152b14e2d"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/youtube-ai-companion-userscript.git",
+      "sourceDirectory": "youtube-ai-companion-userscript",
+      "sourceCommit": "234fd1aced9425cb68cb5adbddb3c13c4688e156",
+      "sourcePath": "youtube-ai-companion-userscript.user.js",
+      "sourceSha256": "0670f2322abbdad7bdf0080e611657e87fdba88098384785d5e498957e04408c",
+      "sourceTracked": false,
+      "destination": "scripts/youtube-ai-companion/youtube-ai-companion.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "196cc1adc1a830a10a7c6f23e7d017568435fb7fb365fc7b0ec2a4602476e484"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/youtube-codec-info-userscript",
+      "sourceDirectory": "youtube-codec-info-userscript",
+      "sourceCommit": "ee781e4351da847f14139f87c1105e39cbef27eb",
+      "sourcePath": "youtube-codec-info-userscript.user.js",
+      "sourceSha256": "4e51c9736e80b4b0a30726b4645152162ce39445e7062736c8861ea5beee3ad9",
+      "sourceTracked": true,
+      "destination": "scripts/youtube-codec-info/youtube-codec-info.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "146d6f476f7d05e51556d56958c3c5fc4063cdf9856cd0b46b8e41d27dffb66b"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/youtube-force-480p-userscript",
+      "sourceDirectory": "youtube-force-480p-userscript",
+      "sourceCommit": "ea6f84f4bf230696f6d34c369e621fc2c183c12e",
+      "sourcePath": "youtube-force-480p-userscript.user.js",
+      "sourceSha256": "f8f162b60cfd6bbd65068570552b39726911c617537185a703aa60c417a3b7aa",
+      "sourceTracked": true,
+      "destination": "scripts/youtube-force-480p/youtube-force-480p.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "cca2de94da76d689f233ee099cae9c2008107f202d439c18069a18b596a34c42"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/youtube-force-h264-userscript",
+      "sourceDirectory": "youtube-force-h264-userscript",
+      "sourceCommit": "90581e7a3f839ac709118408ddd095d822075720",
+      "sourcePath": "youtube-force-h264-userscript.user.js",
+      "sourceSha256": "5bb9b26c8c7d900f5f851468452f319ddad630c9ceb8a4a9a065c04eab404dd3",
+      "sourceTracked": true,
+      "destination": "scripts/youtube-force-h264/youtube-force-h264.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "7894346196658e80ba8cdfa0bcbe8dcc799226f160b649e6d253d4000181a9af"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-bookmarks-userscript.git",
+      "sourceDirectory": "yt-bookmarks-userscript",
+      "sourceCommit": "8bc4e5437553af352593d4986c689a4ed1a2c826",
+      "sourcePath": "yt-bookmarks.user.js",
+      "sourceSha256": "01f5607f0e41d52e25ee0f7c90fd0276771b8e9d9cbac2ee84ad31ee3d59f066",
+      "sourceTracked": true,
+      "destination": "scripts/yt-bookmarks/yt-bookmarks.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "8f465376738fb04c54e6932ea6355420ab1a749609bd76c2916e97c11e720683"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-highest-quality-userscript.git",
+      "sourceDirectory": "yt-highest-quality-userscript",
+      "sourceCommit": "adcecd80d3e9fe97c1b3b7f659895aa3d55777b1",
+      "sourcePath": "yt-highest-quality.user.js",
+      "sourceSha256": "e7d035c7d713560bd12e0d15e0b77acd193d00f0a08a0f5a1bb9ad4f0461e65f",
+      "sourceTracked": true,
+      "destination": "scripts/yt-highest-quality/yt-highest-quality.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "4277e02e1e2e400ee38cd86110e40c4e058162b0fab2994f91d5c500cabd8e1a"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-hotkeys-userscript",
+      "sourceDirectory": "yt-hotkeys-userscript",
+      "sourceCommit": "fa9e7f53bf35ef7270c37118aa5d9811a4e62dcc",
+      "sourcePath": "yt-hotkeys-userscript.user.js",
+      "sourceSha256": "eb501ab2aab6b1f05144a6f944f5265c49404b3717c7e34e5f885b3b1ab7ab57",
+      "sourceTracked": true,
+      "destination": "scripts/yt-hotkeys/yt-hotkeys.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "60d2809567accd64b6570966927c9fdf0fc5a32fdafbe2fc911233b94eddbe6e"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-multiselect-userscript",
+      "sourceDirectory": "yt-multiselect-userscript",
+      "sourceCommit": "2754e8a3e4bd36baa3e7903f3c51a64f0c9ab557",
+      "sourcePath": "yt-multiselect.user.js",
+      "sourceSha256": "6d2b9ecf6d85bdb02d00486968daa2e97df0e6682a2797a76a361a9b878b0c97",
+      "sourceTracked": true,
+      "destination": "scripts/yt-multiselect/yt-multiselect.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "6a5fb4e4463c39382cc1fc616f1a922eec0eefacb628a37049722a9d4ce545d4"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-playlist-decay-userscript.git",
+      "sourceDirectory": "yt-playlist-decay-userscript",
+      "sourceCommit": "d0dc427354b79f7e336af0f7e71a88dba1cb62eb",
+      "sourcePath": "yt-playlist-decay.user.js",
+      "sourceSha256": "5ccb88fa633f7d3815742778ea7ff2268d05e145c13fda1387a5148c12a3e008",
+      "sourceTracked": true,
+      "destination": "scripts/yt-playlist-decay/yt-playlist-decay.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "85316d8b235f5b4f41f927f94fd7e1a1e37629b253fc5d510ee689a094587cfa"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-playlist-filter-userscript.git",
+      "sourceDirectory": "yt-playlist-filter-userscript",
+      "sourceCommit": "9f5b80b929a3b49e6f937db60930bd671167638d",
+      "sourcePath": "yt-playlist-filter.user.js",
+      "sourceSha256": "521bb09d06189def2d5b75676912d330b6814ac42990eb20970364f8aae15c5e",
+      "sourceTracked": true,
+      "destination": "scripts/yt-playlist-filter/yt-playlist-filter.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "ebdf2f4896a097689651939d3a2d355fd90af462eb6d299c838f8a622b7d7df4"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-playlist-notes-userscript.git",
+      "sourceDirectory": "yt-playlist-notes-userscript",
+      "sourceCommit": "dc6fe282bbaa287a82629cfac4a717fe0cf960d7",
+      "sourcePath": "yt-playlist-notes.user.js",
+      "sourceSha256": "09325ccb3eb1b2ef7fdd76f12bb6a1928f0830d2813d62225b4db9799ffa3fec",
+      "sourceTracked": true,
+      "destination": "scripts/yt-playlist-notes/yt-playlist-notes.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "05caa750fe7f2ff9fb6cdbf58dc05610829b065a1c5e20d60ed657418e1883bd"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-playlist-prune-userscript.git",
+      "sourceDirectory": "yt-playlist-prune-userscript",
+      "sourceCommit": "99bedb67353024cbef0e22959094f217cfdfda3f",
+      "sourcePath": "yt-playlist-prune.user.js",
+      "sourceSha256": "9f906ffd0de92a326663514208cbfec262cbd5ba305f8dec53f0c882fb6d7e89",
+      "sourceTracked": true,
+      "destination": "scripts/yt-playlist-prune/yt-playlist-prune.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "0cf7ac9ec98a9cf524bff64558f16479d15e610e26f160eeb4bc5e1a4d8de7be"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-playlist-series-gap-userscript.git",
+      "sourceDirectory": "yt-playlist-series-gap-userscript",
+      "sourceCommit": "c6fcaa33c94e6e76165ffc44899a25380f724c61",
+      "sourcePath": "yt-playlist-series-gap.user.js",
+      "sourceSha256": "d8d15f4c74871994a4cc7fbd5a454a0b9a684eeb3bc7c916bacaf017c59c840c",
+      "sourceTracked": true,
+      "destination": "scripts/yt-playlist-series-gap/yt-playlist-series-gap.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "cd5359b4e7ce7291dc14426cb7aa83c77210ccd50ba0f60ea18097c7244dd076"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-playlist-stats-userscript.git",
+      "sourceDirectory": "yt-playlist-stats-userscript",
+      "sourceCommit": "22c17e766187d66789904ebd321d98addc5fed0d",
+      "sourcePath": "yt-playlist-stats.user.js",
+      "sourceSha256": "a00c163a4c4c9137827a46f2c6c9578a3a9a4f6faf912ec0d23a52f82717f772",
+      "sourceTracked": true,
+      "destination": "scripts/yt-playlist-stats/yt-playlist-stats.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "24004d44c5976b27788d38e6ecaaafb7203b6b9b0fcd6ab94ce84a9d68819120"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-queue-restore-userscript.git",
+      "sourceDirectory": "yt-queue-restore-userscript",
+      "sourceCommit": "d5ba670289b3fcf9acd381c768590c635b84465c",
+      "sourcePath": "yt-queue-restore.user.js",
+      "sourceSha256": "f16e8c2cd3fbc6b852b57a5a8dfe81c4fec2867956aa751421ea8e762aa8065b",
+      "sourceTracked": true,
+      "destination": "scripts/yt-queue-restore/yt-queue-restore.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "b4b53f16c538a189467e6984dfa1e0cff06d5ae0d063a5205deee699b46059ed"
+    },
+    {
+      "sourceRepository": "https://github.com/chirag127/yt-series-forge-userscript.git",
+      "sourceDirectory": "yt-series-forge-userscript",
+      "sourceCommit": "e23e140bbe6100c3e3407ed9c3a6c74cea4a01a6",
+      "sourcePath": "yt-series-forge.user.js",
+      "sourceSha256": "be58aa7930800286489b217b5c47672ed4f1240458f565ea72291c23e89470c8",
+      "sourceTracked": true,
+      "destination": "scripts/yt-series-forge/yt-series-forge.user.js",
+      "disposition": "imported",
+      "sourceBodySha256": "f4d8f05943ceae7384c9c4f88af022e55555d25bff6d324bb35e67a807750cb5"
+    }
+  ],
+  "companionSourceFiles": [
+    {
+      "sourcePath": "app.js",
+      "sourceSha256": "274018ca4f5aa142965215219d816a851dc3221cb4609ab359c8db4e5ef0dcb3",
+      "destination": "scripts/youtube-ai-companion/app.js",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "providers.js",
+      "sourceSha256": "9e8e6f7bfdbbf80b49649184e195f5dfbcef71205b8ff84628be1899df1f4b5e",
+      "destination": "scripts/youtube-ai-companion/providers.js",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "transcript.js",
+      "sourceSha256": "153ce69485aa45ef16f171d6e1925d4228f0eb6184989ff36a99a88cfb750b3a",
+      "destination": "scripts/youtube-ai-companion/transcript.js",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "build.cjs",
+      "sourceSha256": "3bd50d04362b797361d9732321637f7e100be9c41d813be201a41231b97a04be",
+      "destination": "scripts/youtube-ai-companion/build.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "package.json",
+      "sourceSha256": "41d96e0a5832a2a28fa183b6529a1d9ea7f42e822ce5e5eef93d15251a0ce054",
+      "destination": "scripts/youtube-ai-companion/package.json",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "package-lock.json",
+      "sourceSha256": "d595a8be9cc660dfbd0d315d77de19632ecc9dc7e4b1777779d57efdcaefb43c",
+      "destination": "scripts/youtube-ai-companion/package-lock.json",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "playwright.config.cjs",
+      "sourceSha256": "2306747a0a54fc7fa2e053de9f00d7a06cc8cfdcdbb90797d456e845868ccdcc",
+      "destination": "scripts/youtube-ai-companion/playwright.config.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "RELEASE-CHECKLIST.md",
+      "sourceSha256": "6f526ecd2d7c902e8220c2f82490081c3e0e1020d4ceb3e71e78b13fda267d94",
+      "destination": "scripts/youtube-ai-companion/RELEASE-CHECKLIST.md",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/artifact.test.cjs",
+      "sourceSha256": "ad82754b4c67dc47d1206af116a0c4de990c2b8e7d8f52ec70ad5a81665edaf8",
+      "destination": "scripts/youtube-ai-companion/tests/artifact.test.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/evidence-gaps.test.cjs",
+      "sourceSha256": "ab1b308f17446797c42202fb35957a3d7e961c5b25452421fa25f09c3ade1dc5",
+      "destination": "scripts/youtube-ai-companion/tests/evidence-gaps.test.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/hardening.test.cjs",
+      "sourceSha256": "f322a0f867e88c5388d0228b02e7d665ea80ac604c7ee3fddacc14bb7e3371a5",
+      "destination": "scripts/youtube-ai-companion/tests/hardening.test.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/providers.test.cjs",
+      "sourceSha256": "bc704d0eab9cf3106a986d9279083992449fa880f4fc2e243d1340c9b5717dbd",
+      "destination": "scripts/youtube-ai-companion/tests/providers.test.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/timestamps.test.cjs",
+      "sourceSha256": "b7ae790e96b89953b61ad96e66b7c072ff2f1e1f3905703ec942a6740918ad6b",
+      "destination": "scripts/youtube-ai-companion/tests/timestamps.test.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/transcript.test.cjs",
+      "sourceSha256": "9828343ce913de9c90eac02780b6ba8ee2b16ed08785a423f9e554bb0464ed2e",
+      "destination": "scripts/youtube-ai-companion/tests/transcript.test.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/browser/companion.spec.cjs",
+      "sourceSha256": "1bfed52027194d7e6c482bcc9083e1fd94ebb88bca3eb5bb41106e5664c69087",
+      "destination": "scripts/youtube-ai-companion/tests/browser/companion.spec.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/browser/consent.spec.cjs",
+      "sourceSha256": "8829c299273a75f8b195a7766b1e71bcde9c541fbc7ef89bfcb35935b1e86da3",
+      "destination": "scripts/youtube-ai-companion/tests/browser/consent.spec.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/browser/features.spec.cjs",
+      "sourceSha256": "69ee7e2d4bc33fdc60f4f1189b469a544a492def6c5de66a956f018b0f6bae78",
+      "destination": "scripts/youtube-ai-companion/tests/browser/features.spec.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/browser/lifecycle.spec.cjs",
+      "sourceSha256": "b0aad1b486d728287c592232c50c8b878a719608c97bae0e751b33fc17d90c29",
+      "destination": "scripts/youtube-ai-companion/tests/browser/lifecycle.spec.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/browser/revoke.spec.cjs",
+      "sourceSha256": "e025e7704251a8840ee8788ecd242754ba2a184a10326de5f137da068585c162",
+      "destination": "scripts/youtube-ai-companion/tests/browser/revoke.spec.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/browser/sidebar.spec.cjs",
+      "sourceSha256": "c3fa0f30adaf61f0e8596d4743f8a746ef725914b63ff14ccae33812e0ba620f",
+      "destination": "scripts/youtube-ai-companion/tests/browser/sidebar.spec.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/browser/tasks.spec.cjs",
+      "sourceSha256": "9c8e9e937cba7b5f6e41a7cab5c75b7d2c52ffe7394afa0abc632213f8cb7a0a",
+      "destination": "scripts/youtube-ai-companion/tests/browser/tasks.spec.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "tests/browser/transcript-dom.spec.cjs",
+      "sourceSha256": "b49d51163686b56c776899162328b6c7993da8c6c620a0dc2a1034140840a509",
+      "destination": "scripts/youtube-ai-companion/tests/browser/transcript-dom.spec.cjs",
+      "sourceTracked": false
+    },
+    {
+      "sourcePath": "scripts/install.cjs",
+      "sourceSha256": "f5628629ee1954a3794d8c04a592d8f3f2914da1eebdca5810ca236449b4bfc7",
+      "destination": "scripts/youtube-ai-companion/scripts/install.cjs",
+      "sourceTracked": false
+    }
+  ],
+  "library": {
+    "sourceRepository": "https://github.com/chirag127/yt-core-lib",
+    "sourceCommit": "bd6fe4dd17f1e25c3b1a3133604b6465bb0de2a2",
+    "files": [
+      {
+        "sourcePath": "yt-core-lib-1.2.0.js",
+        "sourceSha256": "0662caec8a0e72c860e5562a95b640e9d68c3577b5c73c4b4d76eb11d91e2fd4",
+        "destination": "lib/yt-core/yt-core-lib-1.2.0.js"
+      },
+      {
+        "sourcePath": "yt-core-lib-1.3.0.js",
+        "sourceSha256": "78f835a6ca0a6338400a710ec0a456f49549815528abc18f370a765070f128e3",
+        "destination": "lib/yt-core/yt-core-lib-1.3.0.js"
+      },
+      {
+        "sourcePath": "yt-core-lib-1.4.0.js",
+        "sourceSha256": "0453af7c09d2fe3761b659385eb7a1bd32f360a8767ab10d59bd9802b94a3c3c",
+        "destination": "lib/yt-core/yt-core-lib-1.4.0.js"
+      },
+      {
+        "sourcePath": "yt-core-lib.js",
+        "sourceSha256": "0453af7c09d2fe3761b659385eb7a1bd32f360a8767ab10d59bd9802b94a3c3c",
+        "destination": "lib/yt-core/yt-core-lib.js"
+      }
+    ]
+  },
+  "unavailableCheckouts": [
+    "account-selfbot-userscript",
+    "altcha-auto-bypass-userscript",
+    "anti-adblock-defuser-userscript",
+    "antiadblock-defeat-userscript",
+    "awswaf-auto-bypass-userscript"
+  ]
+}
