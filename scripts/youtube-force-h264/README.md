@@ -44,17 +44,3 @@ With those hidden, YouTube's adaptive-format picker falls back to `avc1` (H.264)
 ## License
 
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/youtube-force-h264-userscript.md`](../../../../../docs/okf/scripts/youtube-force-h264-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.

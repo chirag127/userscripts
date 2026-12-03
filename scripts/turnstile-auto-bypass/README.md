@@ -40,7 +40,7 @@ Settings are per host, stored with `GM_setValue`. Toggling reloads the tab.
 
 ## Credits
 
-Technique builds on [AutoFlare](https://gist.github.com/Meterel/1941f0c156f5f86aafdbddf5f19da42e) by Meterel (shadow-root hook + trusted-event spoofing). Upstream references are vendored as submodules in [`refs/`](../../refs).
+Technique builds on [AutoFlare](https://gist.github.com/Meterel/1941f0c156f5f86aafdbddf5f19da42e) by Meterel (shadow-root hook + trusted-event spoofing). Upstream references are vendored as submodules in [`fork/`](../../fork).
 
 ## License
 
