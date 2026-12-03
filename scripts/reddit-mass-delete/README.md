@@ -4,7 +4,7 @@
 
 Finds your own comments and posts inside a subreddit and date range, shows a dry-run plan, then deletes them — or overwrites the text first — through Reddit's `/api/delete`.
 
-> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). One repo, one script.
+> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). Maintained in the central userscripts repository.
 
 ## ✨ What it does
 
@@ -43,22 +43,8 @@ Destructive: this deletes **your real content**. Always dry-run first and start 
 
 ## 🧠 Docs
 
-Endpoint notes, rules and test steps: [AGENTS.md](AGENTS.md). Knowledge bundle: [okf/index.md](../../../../../docs/okf/index.md).
+See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## 📄 License
 
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/reddit-mass-delete-userscript.md`](../../../../../docs/okf/scripts/reddit-mass-delete-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.

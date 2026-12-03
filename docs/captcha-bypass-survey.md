@@ -7,8 +7,8 @@ What exists, what it costs, what we took. Only free/no-key projects are listed; 
 | Project | Stack | Technique | Used |
 |---|---|---|---|
 | [Meterel/AutoFlare](https://gist.github.com/Meterel/1941f0c156f5f86aafdbddf5f19da42e) | userscript | Hooks `attachShadow`, fires a `PointerEvent("click")` on the checkbox inside the closed shadow root, proxies `isTrusted` | **Base of `turnstile-auto-bypass`** |
-| [Iruko233/Turnstile-Slip](https://github.com/Iruko233/Turnstile-Slip) (fork: [`fork/Turnstile-Slip`](../../fork/Turnstile-Slip)) | Node + Chrome, MIT-ish | Puppeteer, humanised `mouse.click` on the widget box, polls `cf_clearance`, fast mode | click timing, retry cadence |
-| [Theyka/Turnstile-Solver](https://github.com/Theyka/Turnstile-Solver) (fork: [`fork/Turnstile-Solver`](../../fork/Turnstile-Solver)) | Python + patchright | Multi-threaded browser, API wrapper | backoff shape |
+| [Iruko233/Turnstile-Slip](https://github.com/Iruko233/Turnstile-Slip) (fork: [`fork/Turnstile-Slip`](https://github.com/chirag127/Turnstile-Slip)) | Node + Chrome, MIT-ish | Puppeteer, humanised `mouse.click` on the widget box, polls `cf_clearance`, fast mode | click timing, retry cadence |
+| [Theyka/Turnstile-Solver](https://github.com/Theyka/Turnstile-Solver) (fork: [`fork/Turnstile-Solver`](https://github.com/chirag127/Turnstile-Solver)) | Python + patchright | Multi-threaded browser, API wrapper | backoff shape |
 | [CircuitSavage/cloudflare-turnstile-reversed](https://github.com/CircuitSavage/cloudflare-turnstile-reversed) | Python | Challenge-bundle RE, capture toolkit | request-flow reference |
 | [SolveGate/playwright-turnstile](https://github.com/SolveGate/playwright-turnstile) | TypeScript | Widget/sitekey discovery, token injection helpers | selectors |
 
