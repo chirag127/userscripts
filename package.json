@@ -10,8 +10,8 @@
 	"scripts": {
 		"validate": "node scripts/validate-userscripts.mjs",
 		"build": "node scripts/build-catalog.mjs",
-		"test": "node --test tests/",
-		"lint": "node scripts/validate-userscripts.mjs && node --test tests/ && node --check scripts/build-catalog.mjs"
+		"test": "node --test \"tests/*.test.mjs\"",
+		"lint": "node scripts/validate-userscripts.mjs && node --test \"tests/*.test.mjs\" && node --check scripts/build-catalog.mjs"
 	},
 	"devDependencies": {
 		"jsdom": "^27.4.0"
