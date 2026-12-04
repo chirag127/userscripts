@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 // Validate every scripts/<name>/<name>.user.js has a well-formed ==UserScript==
 // metadata block with the required keys. Stdlib only — runs in CI with no install.
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { scriptInventory, installUrl } from './script-inventory.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SCRIPTS = join(ROOT, "scripts");
 const REQUIRED = ["@name", "@version", "@match", "@license", "@downloadURL"];
 
 // Parse the ==UserScript== block into { key: [values...] }. Returns null if absent.
@@ -22,20 +22,18 @@ export function parseMetadata(src) {
 }
 
 function userScriptFiles() {
-	const out = [];
-	for (const dir of readdirSync(SCRIPTS)) {
-		const abs = join(SCRIPTS, dir);
-		if (!statSync(abs).isDirectory()) continue;
-		for (const f of readdirSync(abs)) {
-			if (f.endsWith(".user.js")) out.push(join(abs, f));
-		}
-	}
-	return out.sort();
+	return scriptInventory().map(entry => join(ROOT, entry.path, entry.file)).sort();
 }
 
 function main() {
 	const files = userScriptFiles();
 	const errors = [];
+	for (const entry of scriptInventory()) {
+		const meta = parseMetadata(readFileSync(join(ROOT, entry.path, entry.file), 'utf8'));
+		for (const key of ['@downloadURL', '@updateURL']) {
+			if (meta?.[key]?.[0] !== installUrl(entry)) errors.push(`${entry.slug}: ${key} must target ${installUrl(entry)}`);
+		}
+	}
 	for (const file of files) {
 		const rel = file.slice(ROOT.length + 1).replaceAll("\\", "/");
 		const meta = parseMetadata(readFileSync(file, "utf8"));

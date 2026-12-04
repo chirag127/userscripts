@@ -6,9 +6,9 @@ import { resolve, dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { Script } from 'node:vm';
 import { parseMetadata } from '../scripts/validate-userscripts.mjs';
+import { scriptInventory, installUrl } from '../scripts/script-inventory.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const manifest = JSON.parse(readFileSync(join(root, 'docs/migration-manifest.json'), 'utf8'));
 const raw = 'https://raw.githubusercontent.com/chirag127/userscripts/main/';
 // Node propagates its test-child marker; nested CLI suites must start a fresh runner.
 const childEnv = { ...process.env };
@@ -16,15 +16,16 @@ delete childEnv.NODE_TEST_CONTEXT;
 
 test('migrated scripts are installable from canonical paths with available pinned dependencies', () => {
   const destinations = new Set();
-  for (const entry of manifest.scripts) {
+  for (const repository of scriptInventory()) {
+    const entry = { destination: `${repository.path}/${repository.file}` };
     assert.ok(!destinations.has(entry.destination), entry.destination);
     destinations.add(entry.destination);
     const file = resolve(root, entry.destination);
     const source = readFileSync(file, 'utf8');
     assert.doesNotThrow(() => new Script(source), entry.destination);
     const meta = parseMetadata(source);
-    assert.equal(meta['@downloadURL'][0], raw + entry.destination);
-    assert.equal(meta['@updateURL'][0], raw + entry.destination);
+    assert.equal(meta['@downloadURL'][0], installUrl(repository));
+    assert.equal(meta['@updateURL'][0], installUrl(repository));
     assert.ok(existsSync(join(dirname(file), 'README.md')), entry.destination);
     for (const requirement of meta['@require'] || []) {
       if (requirement.startsWith(raw)) {

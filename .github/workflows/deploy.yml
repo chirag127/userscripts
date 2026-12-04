@@ -18,6 +18,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      - name: Initialize owned script repositories
+        run: git submodule update --init --jobs 8 -- scripts/
+
       - uses: actions/setup-node@v6
         with:
           node-version: '22'

@@ -7,3 +7,315 @@
 [submodule "fork/Turnstile-Solver"]
 	path = fork/Turnstile-Solver
 	url = https://github.com/chirag127/Turnstile-Solver.git
+[submodule "scripts/add-code-copy-buttons"]
+	path = scripts/add-code-copy-buttons
+	url = https://github.com/chirag127/add-code-copy-buttons-userscript.git
+	branch = main
+[submodule "scripts/ai-chat-auto-continue"]
+	path = scripts/ai-chat-auto-continue
+	url = https://github.com/chirag127/ai-chat-auto-continue-userscript.git
+	branch = main
+[submodule "scripts/altcha-auto-bypass"]
+	path = scripts/altcha-auto-bypass
+	url = https://github.com/chirag127/altcha-auto-bypass-userscript.git
+	branch = main
+[submodule "scripts/anti-hijack-guard"]
+	path = scripts/anti-hijack-guard
+	url = https://github.com/chirag127/anti-hijack-guard-userscript.git
+	branch = main
+[submodule "scripts/auto-reject-cookies"]
+	path = scripts/auto-reject-cookies
+	url = https://github.com/chirag127/auto-reject-cookies-userscript.git
+	branch = main
+[submodule "scripts/awswaf-auto-bypass"]
+	path = scripts/awswaf-auto-bypass
+	url = https://github.com/chirag127/awswaf-auto-bypass-userscript.git
+	branch = main
+[submodule "scripts/bot-signal-spoofer"]
+	path = scripts/bot-signal-spoofer
+	url = https://github.com/chirag127/bot-signal-spoofer-userscript.git
+	branch = main
+[submodule "scripts/captcha-autopilot"]
+	path = scripts/captcha-autopilot
+	url = https://github.com/chirag127/captcha-autopilot-userscript.git
+	branch = main
+[submodule "scripts/captcha-solver"]
+	path = scripts/captcha-solver
+	url = https://github.com/chirag127/captcha-solver-userscript.git
+	branch = main
+[submodule "scripts/cf-turnstile-auto"]
+	path = scripts/cf-turnstile-auto
+	url = https://github.com/chirag127/cf-turnstile-auto-userscript.git
+	branch = main
+[submodule "scripts/copy-email-links"]
+	path = scripts/copy-email-links
+	url = https://github.com/chirag127/copy-email-links-userscript.git
+	branch = main
+[submodule "scripts/copy-highlighted-links"]
+	path = scripts/copy-highlighted-links
+	url = https://github.com/chirag127/copy-highlighted-links-userscript.git
+	branch = main
+[submodule "scripts/coupon-stack"]
+	path = scripts/coupon-stack
+	url = https://github.com/chirag127/coupon-stack-userscript.git
+	branch = main
+[submodule "scripts/expand-shortlinks"]
+	path = scripts/expand-shortlinks
+	url = https://github.com/chirag127/expand-shortlinks-userscript.git
+	branch = main
+[submodule "scripts/fake-filler"]
+	path = scripts/fake-filler
+	url = https://github.com/chirag127/fake-filler-userscript.git
+	branch = main
+[submodule "scripts/funcaptcha-auto-bypass"]
+	path = scripts/funcaptcha-auto-bypass
+	url = https://github.com/chirag127/funcaptcha-auto-bypass-userscript.git
+	branch = main
+[submodule "scripts/geetest-auto-bypass"]
+	path = scripts/geetest-auto-bypass
+	url = https://github.com/chirag127/geetest-auto-bypass-userscript.git
+	branch = main
+[submodule "scripts/gh-bulk-unfollow"]
+	path = scripts/gh-bulk-unfollow
+	url = https://github.com/chirag127/gh-bulk-unfollow-userscript.git
+	branch = main
+[submodule "scripts/gh-my-issues"]
+	path = scripts/gh-my-issues
+	url = https://github.com/chirag127/gh-my-issues-userscript.git
+	branch = main
+[submodule "scripts/gh-my-pull-requests"]
+	path = scripts/gh-my-pull-requests
+	url = https://github.com/chirag127/gh-my-pull-requests-userscript.git
+	branch = main
+[submodule "scripts/greasyfork-plus"]
+	path = scripts/greasyfork-plus
+	url = https://github.com/chirag127/greasyfork-plus-userscript.git
+	branch = main
+[submodule "scripts/hcaptcha-auto-bypass"]
+	path = scripts/hcaptcha-auto-bypass
+	url = https://github.com/chirag127/hcaptcha-auto-bypass-userscript.git
+	branch = main
+[submodule "scripts/ig-reel-downloader"]
+	path = scripts/ig-reel-downloader
+	url = https://github.com/chirag127/ig-reel-downloader-userscript.git
+	branch = main
+[submodule "scripts/ig-story-viewer"]
+	path = scripts/ig-story-viewer
+	url = https://github.com/chirag127/ig-story-viewer-userscript.git
+	branch = main
+[submodule "scripts/ig-unfollow-nonfollowers"]
+	path = scripts/ig-unfollow-nonfollowers
+	url = https://github.com/chirag127/ig-unfollow-nonfollowers-userscript.git
+	branch = main
+[submodule "scripts/li-connection-export"]
+	path = scripts/li-connection-export
+	url = https://github.com/chirag127/li-connection-export-userscript.git
+	branch = main
+[submodule "scripts/li-viewed-capture"]
+	path = scripts/li-viewed-capture
+	url = https://github.com/chirag127/li-viewed-capture-userscript.git
+	branch = main
+[submodule "scripts/li-withdraw-invites"]
+	path = scripts/li-withdraw-invites
+	url = https://github.com/chirag127/li-withdraw-invites-userscript.git
+	branch = main
+[submodule "scripts/link-klipper"]
+	path = scripts/link-klipper
+	url = https://github.com/chirag127/link-klipper-userscript.git
+	branch = main
+[submodule "scripts/metered-paywall-reset"]
+	path = scripts/metered-paywall-reset
+	url = https://github.com/chirag127/metered-paywall-reset-userscript.git
+	branch = main
+[submodule "scripts/open-links-in-selection"]
+	path = scripts/open-links-in-selection
+	url = https://github.com/chirag127/open-links-in-selection-userscript.git
+	branch = main
+[submodule "scripts/paywall-bypass"]
+	path = scripts/paywall-bypass
+	url = https://github.com/chirag127/paywall-bypass-userscript.git
+	branch = main
+[submodule "scripts/per-site-scratchpad"]
+	path = scripts/per-site-scratchpad
+	url = https://github.com/chirag127/per-site-scratchpad-userscript.git
+	branch = main
+[submodule "scripts/pip-hotkey"]
+	path = scripts/pip-hotkey
+	url = https://github.com/chirag127/pip-hotkey-userscript.git
+	branch = main
+[submodule "scripts/read-aloud"]
+	path = scripts/read-aloud
+	url = https://github.com/chirag127/read-aloud-userscript.git
+	branch = main
+[submodule "scripts/recaptcha-auto-bypass"]
+	path = scripts/recaptcha-auto-bypass
+	url = https://github.com/chirag127/recaptcha-auto-bypass-userscript.git
+	branch = main
+[submodule "scripts/reddit-force-old"]
+	path = scripts/reddit-force-old
+	url = https://github.com/chirag127/reddit-force-old-userscript.git
+	branch = main
+[submodule "scripts/reddit-mass-delete"]
+	path = scripts/reddit-mass-delete
+	url = https://github.com/chirag127/reddit-mass-delete-userscript.git
+	branch = main
+[submodule "scripts/region-select"]
+	path = scripts/region-select
+	url = https://github.com/chirag127/region-select-userscript.git
+	branch = main
+[submodule "scripts/reopen-recent-urls"]
+	path = scripts/reopen-recent-urls
+	url = https://github.com/chirag127/reopen-recent-urls-userscript.git
+	branch = main
+[submodule "scripts/search-reddit-button"]
+	path = scripts/search-reddit-button
+	url = https://github.com/chirag127/search-reddit-button-userscript.git
+	branch = main
+[submodule "scripts/serp-open-articles"]
+	path = scripts/serp-open-articles
+	url = https://github.com/chirag127/serp-open-articles-userscript.git
+	branch = main
+[submodule "scripts/serp-oriz-highlight"]
+	path = scripts/serp-oriz-highlight
+	url = https://github.com/chirag127/serp-oriz-highlight-userscript.git
+	branch = main
+[submodule "scripts/stereo-to-mono"]
+	path = scripts/stereo-to-mono
+	url = https://github.com/chirag127/stereo-to-mono-userscript.git
+	branch = main
+[submodule "scripts/tiktok-compression-bypass"]
+	path = scripts/tiktok-compression-bypass
+	url = https://github.com/chirag127/tiktok-compression-bypass-userscript.git
+	branch = main
+[submodule "scripts/tiktok-india-unlock"]
+	path = scripts/tiktok-india-unlock
+	url = https://github.com/chirag127/tiktok-india-unlock-userscript.git
+	branch = main
+[submodule "scripts/tiktok-live-chat"]
+	path = scripts/tiktok-live-chat
+	url = https://github.com/chirag127/tiktok-live-chat-userscript.git
+	branch = main
+[submodule "scripts/tiktok-seek-controls"]
+	path = scripts/tiktok-seek-controls
+	url = https://github.com/chirag127/tiktok-seek-controls-userscript.git
+	branch = main
+[submodule "scripts/top1000repos-hide"]
+	path = scripts/top1000repos-hide
+	url = https://github.com/chirag127/top1000repos-hide-userscript.git
+	branch = main
+[submodule "scripts/turnstile-auto-bypass"]
+	path = scripts/turnstile-auto-bypass
+	url = https://github.com/chirag127/turnstile-auto-bypass-userscript.git
+	branch = main
+[submodule "scripts/udemy-complete-all"]
+	path = scripts/udemy-complete-all
+	url = https://github.com/chirag127/udemy-complete-all-userscript.git
+	branch = main
+[submodule "scripts/url-cleaner"]
+	path = scripts/url-cleaner
+	url = https://github.com/chirag127/web-url-cleaner-userscript.git
+	branch = main
+[submodule "scripts/video-speed-controller"]
+	path = scripts/video-speed-controller
+	url = https://github.com/chirag127/video-speed-controller-userscript.git
+	branch = main
+[submodule "scripts/x-mass-unfollow"]
+	path = scripts/x-mass-unfollow
+	url = https://github.com/chirag127/x-mass-unfollow-userscript.git
+	branch = main
+[submodule "scripts/x-media-harvest"]
+	path = scripts/x-media-harvest
+	url = https://github.com/chirag127/x-media-harvest-userscript.git
+	branch = main
+[submodule "scripts/x-not-interested"]
+	path = scripts/x-not-interested
+	url = https://github.com/chirag127/x-not-interested-userscript.git
+	branch = main
+[submodule "scripts/x-tabsync-notes"]
+	path = scripts/x-tabsync-notes
+	url = https://github.com/chirag127/x-tabsync-notes-userscript.git
+	branch = main
+[submodule "scripts/x-thread-export"]
+	path = scripts/x-thread-export
+	url = https://github.com/chirag127/x-thread-export-userscript.git
+	branch = main
+[submodule "scripts/x-tweet-deleter"]
+	path = scripts/x-tweet-deleter
+	url = https://github.com/chirag127/x-tweet-deleter-userscript.git
+	branch = main
+[submodule "scripts/youtube-ai-companion"]
+	path = scripts/youtube-ai-companion
+	url = https://github.com/chirag127/youtube-ai-companion-userscript.git
+	branch = main
+[submodule "scripts/youtube-codec-info"]
+	path = scripts/youtube-codec-info
+	url = https://github.com/chirag127/youtube-codec-info-userscript.git
+	branch = main
+[submodule "scripts/youtube-copy-context"]
+	path = scripts/youtube-copy-context
+	url = https://github.com/chirag127/youtube-copy-context-userscript.git
+	branch = main
+[submodule "scripts/youtube-force-480p"]
+	path = scripts/youtube-force-480p
+	url = https://github.com/chirag127/youtube-force-480p-userscript.git
+	branch = main
+[submodule "scripts/youtube-force-h264"]
+	path = scripts/youtube-force-h264
+	url = https://github.com/chirag127/youtube-force-h264-userscript.git
+	branch = main
+[submodule "scripts/youtube-hide-shorts"]
+	path = scripts/youtube-hide-shorts
+	url = https://github.com/chirag127/youtube-hide-shorts-userscript.git
+	branch = main
+[submodule "scripts/youtube-no-autoplay"]
+	path = scripts/youtube-no-autoplay
+	url = https://github.com/chirag127/youtube-no-autoplay-userscript.git
+	branch = main
+[submodule "scripts/yt-bookmarks"]
+	path = scripts/yt-bookmarks
+	url = https://github.com/chirag127/yt-bookmarks-userscript.git
+	branch = main
+[submodule "scripts/yt-highest-quality"]
+	path = scripts/yt-highest-quality
+	url = https://github.com/chirag127/yt-highest-quality-userscript.git
+	branch = main
+[submodule "scripts/yt-hotkeys"]
+	path = scripts/yt-hotkeys
+	url = https://github.com/chirag127/yt-hotkeys-userscript.git
+	branch = main
+[submodule "scripts/yt-multiselect"]
+	path = scripts/yt-multiselect
+	url = https://github.com/chirag127/yt-multiselect-userscript.git
+	branch = main
+[submodule "scripts/yt-playlist-decay"]
+	path = scripts/yt-playlist-decay
+	url = https://github.com/chirag127/yt-playlist-decay-userscript.git
+	branch = main
+[submodule "scripts/yt-playlist-filter"]
+	path = scripts/yt-playlist-filter
+	url = https://github.com/chirag127/yt-playlist-filter-userscript.git
+	branch = main
+[submodule "scripts/yt-playlist-notes"]
+	path = scripts/yt-playlist-notes
+	url = https://github.com/chirag127/yt-playlist-notes-userscript.git
+	branch = main
+[submodule "scripts/yt-playlist-prune"]
+	path = scripts/yt-playlist-prune
+	url = https://github.com/chirag127/yt-playlist-prune-userscript.git
+	branch = main
+[submodule "scripts/yt-playlist-series-gap"]
+	path = scripts/yt-playlist-series-gap
+	url = https://github.com/chirag127/yt-playlist-series-gap-userscript.git
+	branch = main
+[submodule "scripts/yt-playlist-stats"]
+	path = scripts/yt-playlist-stats
+	url = https://github.com/chirag127/yt-playlist-stats-userscript.git
+	branch = main
+[submodule "scripts/yt-queue-restore"]
+	path = scripts/yt-queue-restore
+	url = https://github.com/chirag127/yt-queue-restore-userscript.git
+	branch = main
+[submodule "scripts/yt-series-forge"]
+	path = scripts/yt-series-forge
+	url = https://github.com/chirag127/yt-series-forge-userscript.git
+	branch = main
