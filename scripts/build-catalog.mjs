@@ -8,20 +8,18 @@
 import {
 	copyFileSync,
 	mkdirSync,
-	readdirSync,
 	readFileSync,
 	rmSync,
-	statSync,
 	writeFileSync,
 } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseMetadata } from "./validate-userscripts.mjs";
+import { scriptInventory, installUrl } from "./script-inventory.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SCRIPTS = join(ROOT, "scripts");
 const DIST = join(ROOT, "dist");
-const RAW = "https://raw.githubusercontent.com/chirag127/userscripts/main";
 const REPO = "https://github.com/chirag127/userscripts";
 
 const esc = (s = "") =>
@@ -37,11 +35,10 @@ const attr = (s) => esc(s).replaceAll("`", "&#96;");
 // ---- collect ---------------------------------------------------------------
 function collect() {
 	const items = [];
-	for (const dir of readdirSync(SCRIPTS)) {
+	for (const entry of scriptInventory()) {
+		const dir = entry.slug;
 		const abs = join(SCRIPTS, dir);
-		if (!statSync(abs).isDirectory()) continue;
-		const jsName = readdirSync(abs).find((f) => f.endsWith(".user.js"));
-		if (!jsName) continue;
+		const jsName = entry.file;
 		const src = readFileSync(join(abs, jsName), "utf8");
 		const meta = parseMetadata(src) || {};
 		const first = (k) => meta[k]?.[0] || "";
@@ -59,8 +56,9 @@ function collect() {
 			matches: meta["@match"] || meta["@include"] || [],
 			grants: (meta["@grant"] || []).filter((g) => g !== "none"),
 			runAt: first("@run-at"),
-			installUrl: first("@downloadURL") || `${RAW}/scripts/${dir}/${jsName}`,
-			folderUrl: `${REPO}/tree/main/scripts/${dir}`,
+			installUrl: installUrl(entry),
+			folderUrl: entry.repository,
+			readmeBase: `${entry.repository}/blob/${entry.branch}/`,
 			loc: src.split("\n").length,
 			readme,
 		});
@@ -360,7 +358,15 @@ ${HIRE_ME}
 ${themeToggleScript()}
 (function(){
   var md=document.getElementById('md').textContent;
-  if(md&&window.marked){document.getElementById('readme').innerHTML=marked.parse(md);}
+  if(md&&window.marked){
+    const container=document.getElementById('readme');
+    container.innerHTML=marked.parse(md);
+    const base=${JSON.stringify(it.readmeBase)};
+    for(const link of container.querySelectorAll('a[href]')){
+      const href=link.getAttribute('href');
+      if(href&&!href.startsWith('#')) link.href=new URL(href,base).href;
+    }
+  }
 })();
 </script>
 </body></html>`;

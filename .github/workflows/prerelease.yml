@@ -14,6 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      - name: Initialize owned script repositories
+        run: git submodule update --init --jobs 8 -- scripts/
+
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
@@ -26,7 +29,7 @@ jobs:
       - name: Package userscripts bundle
         run: |
           mkdir -p out
-          zip -j out/userscripts-all.zip scripts/*/*.user.js
+          zip -j out/userscripts-all.zip dist/scripts/*/*.user.js
           (cd dist && zip -r ../out/catalog-site.zip .)
 
       - name: Compute tag
@@ -47,4 +50,4 @@ jobs:
           files: |
             out/userscripts-all.zip
             out/catalog-site.zip
-            scripts/*/*.user.js
+            dist/scripts/*/*.user.js
