@@ -650,15 +650,6 @@
       "archived": true
     },
     {
-      "slug": "yt-playlist-notes",
-      "path": "scripts/yt-playlist-notes",
-      "file": "yt-playlist-notes.user.js",
-      "repository": "https://github.com/chirag127/yt-playlist-notes-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
-    },
-    {
       "slug": "yt-playlist-prune",
       "path": "scripts/yt-playlist-prune",
       "file": "yt-playlist-prune.user.js",
