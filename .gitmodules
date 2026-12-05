@@ -295,10 +295,6 @@
 	path = scripts/yt-playlist-filter
 	url = https://github.com/chirag127/yt-playlist-filter-userscript.git
 	branch = main
-[submodule "scripts/yt-playlist-notes"]
-	path = scripts/yt-playlist-notes
-	url = https://github.com/chirag127/yt-playlist-notes-userscript.git
-	branch = main
 [submodule "scripts/yt-playlist-prune"]
 	path = scripts/yt-playlist-prune
 	url = https://github.com/chirag127/yt-playlist-prune-userscript.git
