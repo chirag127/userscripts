@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "scripts": [
     {
+      "slug": "account-selfbot",
+      "path": "scripts/account-selfbot",
+      "file": "account-selfbot.user.js",
+      "repository": "https://github.com/chirag127/account-selfbot-userscript",
+      "branch": "main",
+      "reused": false,
+      "archived": false
+    },
+    {
       "slug": "add-code-copy-buttons",
       "path": "scripts/add-code-copy-buttons",
       "file": "add-code-copy-buttons.user.js",
@@ -29,10 +38,28 @@
       "archived": true
     },
     {
+      "slug": "anti-adblock-defuser",
+      "path": "scripts/anti-adblock-defuser",
+      "file": "anti-adblock-defuser.user.js",
+      "repository": "https://github.com/chirag127/anti-adblock-defuser-userscript",
+      "branch": "main",
+      "reused": false,
+      "archived": false
+    },
+    {
       "slug": "anti-hijack-guard",
       "path": "scripts/anti-hijack-guard",
       "file": "anti-hijack-guard.user.js",
       "repository": "https://github.com/chirag127/anti-hijack-guard-userscript",
+      "branch": "main",
+      "reused": false,
+      "archived": false
+    },
+    {
+      "slug": "antiadblock-defeat",
+      "path": "scripts/antiadblock-defeat",
+      "file": "antiadblock-defeat.user.js",
+      "repository": "https://github.com/chirag127/antiadblock-defeat-userscript",
       "branch": "main",
       "reused": false,
       "archived": false
@@ -65,31 +92,13 @@
       "archived": true
     },
     {
-      "slug": "captcha-autopilot",
-      "path": "scripts/captcha-autopilot",
-      "file": "captcha-autopilot.user.js",
-      "repository": "https://github.com/chirag127/captcha-autopilot-userscript",
+      "slug": "captcha-auto-bypass",
+      "path": "scripts/captcha-auto-bypass",
+      "file": "captcha-auto-bypass.user.js",
+      "repository": "https://github.com/chirag127/captcha-auto-bypass-userscript",
       "branch": "main",
-      "reused": true,
-      "archived": true
-    },
-    {
-      "slug": "captcha-solver",
-      "path": "scripts/captcha-solver",
-      "file": "captcha-solver.user.js",
-      "repository": "https://github.com/chirag127/captcha-solver-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
-    },
-    {
-      "slug": "cf-turnstile-auto",
-      "path": "scripts/cf-turnstile-auto",
-      "file": "cf-turnstile-auto.user.js",
-      "repository": "https://github.com/chirag127/cf-turnstile-auto-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
+      "reused": false,
+      "archived": false
     },
     {
       "slug": "copy-email-links",
@@ -137,24 +146,6 @@
       "archived": false
     },
     {
-      "slug": "funcaptcha-auto-bypass",
-      "path": "scripts/funcaptcha-auto-bypass",
-      "file": "funcaptcha-auto-bypass.user.js",
-      "repository": "https://github.com/chirag127/funcaptcha-auto-bypass-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
-    },
-    {
-      "slug": "geetest-auto-bypass",
-      "path": "scripts/geetest-auto-bypass",
-      "file": "geetest-auto-bypass.user.js",
-      "repository": "https://github.com/chirag127/geetest-auto-bypass-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
-    },
-    {
       "slug": "gh-bulk-unfollow",
       "path": "scripts/gh-bulk-unfollow",
       "file": "gh-bulk-unfollow.user.js",
@@ -186,15 +177,6 @@
       "path": "scripts/greasyfork-plus",
       "file": "greasyfork-plus.user.js",
       "repository": "https://github.com/chirag127/greasyfork-plus-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
-    },
-    {
-      "slug": "hcaptcha-auto-bypass",
-      "path": "scripts/hcaptcha-auto-bypass",
-      "file": "hcaptcha-auto-bypass.user.js",
-      "repository": "https://github.com/chirag127/hcaptcha-auto-bypass-userscript",
       "branch": "main",
       "reused": true,
       "archived": true
@@ -317,15 +299,6 @@
       "archived": false
     },
     {
-      "slug": "recaptcha-auto-bypass",
-      "path": "scripts/recaptcha-auto-bypass",
-      "file": "recaptcha-auto-bypass.user.js",
-      "repository": "https://github.com/chirag127/recaptcha-auto-bypass-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
-    },
-    {
       "slug": "reddit-force-old",
       "path": "scripts/reddit-force-old",
       "file": "reddit-force-old.user.js",
@@ -441,15 +414,6 @@
       "branch": "main",
       "reused": false,
       "archived": false
-    },
-    {
-      "slug": "turnstile-auto-bypass",
-      "path": "scripts/turnstile-auto-bypass",
-      "file": "turnstile-auto-bypass.user.js",
-      "repository": "https://github.com/chirag127/turnstile-auto-bypass-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
     },
     {
       "slug": "udemy-complete-all",
@@ -723,6 +687,38 @@
     {
       "slug": "youtube-reaction-shortcuts",
       "replacement": "yt-hotkeys"
+    },
+    {
+      "slug": "captcha-autopilot",
+      "replacement": "captcha-auto-bypass"
+    },
+    {
+      "slug": "captcha-solver",
+      "replacement": "captcha-auto-bypass"
+    },
+    {
+      "slug": "cf-turnstile-auto",
+      "replacement": "captcha-auto-bypass"
+    },
+    {
+      "slug": "funcaptcha-auto-bypass",
+      "replacement": "captcha-auto-bypass"
+    },
+    {
+      "slug": "geetest-auto-bypass",
+      "replacement": "captcha-auto-bypass"
+    },
+    {
+      "slug": "hcaptcha-auto-bypass",
+      "replacement": "captcha-auto-bypass"
+    },
+    {
+      "slug": "recaptcha-auto-bypass",
+      "replacement": "captcha-auto-bypass"
+    },
+    {
+      "slug": "turnstile-auto-bypass",
+      "replacement": "captcha-auto-bypass"
     }
   ]
 }

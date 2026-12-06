@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { JSDOM } from 'jsdom'
 
 const SRC = readFileSync(
-  new URL('../scripts/turnstile-auto-bypass/turnstile-auto-bypass.user.js', import.meta.url),
+  new URL('../scripts/captcha-auto-bypass/captcha-auto-bypass.user.js', import.meta.url),
   'utf8'
 )
 
