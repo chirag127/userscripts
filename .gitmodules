@@ -35,18 +35,6 @@
 	path = scripts/bot-signal-spoofer
 	url = https://github.com/chirag127/bot-signal-spoofer-userscript.git
 	branch = main
-[submodule "scripts/captcha-autopilot"]
-	path = scripts/captcha-autopilot
-	url = https://github.com/chirag127/captcha-autopilot-userscript.git
-	branch = main
-[submodule "scripts/captcha-solver"]
-	path = scripts/captcha-solver
-	url = https://github.com/chirag127/captcha-solver-userscript.git
-	branch = main
-[submodule "scripts/cf-turnstile-auto"]
-	path = scripts/cf-turnstile-auto
-	url = https://github.com/chirag127/cf-turnstile-auto-userscript.git
-	branch = main
 [submodule "scripts/copy-email-links"]
 	path = scripts/copy-email-links
 	url = https://github.com/chirag127/copy-email-links-userscript.git
@@ -67,14 +55,6 @@
 	path = scripts/fake-filler
 	url = https://github.com/chirag127/fake-filler-userscript.git
 	branch = main
-[submodule "scripts/funcaptcha-auto-bypass"]
-	path = scripts/funcaptcha-auto-bypass
-	url = https://github.com/chirag127/funcaptcha-auto-bypass-userscript.git
-	branch = main
-[submodule "scripts/geetest-auto-bypass"]
-	path = scripts/geetest-auto-bypass
-	url = https://github.com/chirag127/geetest-auto-bypass-userscript.git
-	branch = main
 [submodule "scripts/gh-bulk-unfollow"]
 	path = scripts/gh-bulk-unfollow
 	url = https://github.com/chirag127/gh-bulk-unfollow-userscript.git
@@ -90,10 +70,6 @@
 [submodule "scripts/greasyfork-plus"]
 	path = scripts/greasyfork-plus
 	url = https://github.com/chirag127/greasyfork-plus-userscript.git
-	branch = main
-[submodule "scripts/hcaptcha-auto-bypass"]
-	path = scripts/hcaptcha-auto-bypass
-	url = https://github.com/chirag127/hcaptcha-auto-bypass-userscript.git
 	branch = main
 [submodule "scripts/ig-reel-downloader"]
 	path = scripts/ig-reel-downloader
@@ -147,10 +123,6 @@
 	path = scripts/read-aloud
 	url = https://github.com/chirag127/read-aloud-userscript.git
 	branch = main
-[submodule "scripts/recaptcha-auto-bypass"]
-	path = scripts/recaptcha-auto-bypass
-	url = https://github.com/chirag127/recaptcha-auto-bypass-userscript.git
-	branch = main
 [submodule "scripts/reddit-force-old"]
 	path = scripts/reddit-force-old
 	url = https://github.com/chirag127/reddit-force-old-userscript.git
@@ -202,10 +174,6 @@
 [submodule "scripts/top1000repos-hide"]
 	path = scripts/top1000repos-hide
 	url = https://github.com/chirag127/top1000repos-hide-userscript.git
-	branch = main
-[submodule "scripts/turnstile-auto-bypass"]
-	path = scripts/turnstile-auto-bypass
-	url = https://github.com/chirag127/turnstile-auto-bypass-userscript.git
 	branch = main
 [submodule "scripts/udemy-complete-all"]
 	path = scripts/udemy-complete-all
@@ -327,7 +295,7 @@
 	path = scripts/anti-adblock-defuser
 	url = https://github.com/chirag127/anti-adblock-defuser-userscript.git
 	branch = main
-[submodule "scripts/web-url-cleaner"]
-	path = scripts/web-url-cleaner
-	url = https://github.com/chirag127/web-url-cleaner-userscript.git
+[submodule "scripts/captcha-auto-bypass"]
+	path = scripts/captcha-auto-bypass
+	url = https://github.com/chirag127/captcha-auto-bypass-userscript.git
 	branch = main
