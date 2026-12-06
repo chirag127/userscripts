@@ -315,3 +315,19 @@
 	path = scripts/yt-series-forge
 	url = https://github.com/chirag127/yt-series-forge-userscript.git
 	branch = main
+[submodule "scripts/account-selfbot"]
+	path = scripts/account-selfbot
+	url = https://github.com/chirag127/account-selfbot-userscript.git
+	branch = main
+[submodule "scripts/antiadblock-defeat"]
+	path = scripts/antiadblock-defeat
+	url = https://github.com/chirag127/antiadblock-defeat-userscript.git
+	branch = main
+[submodule "scripts/anti-adblock-defuser"]
+	path = scripts/anti-adblock-defuser
+	url = https://github.com/chirag127/anti-adblock-defuser-userscript.git
+	branch = main
+[submodule "scripts/web-url-cleaner"]
+	path = scripts/web-url-cleaner
+	url = https://github.com/chirag127/web-url-cleaner-userscript.git
+	branch = main
