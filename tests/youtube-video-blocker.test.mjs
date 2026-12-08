@@ -216,3 +216,28 @@ test('Escape closes the panel and navigation events trigger a rescan', t => {
   app.w.document.dispatchEvent(new app.w.Event('yt-navigate-finish'));
   assert.equal(app.w.document.querySelector('ytd-video-renderer').hasAttribute('data-ytvb-hidden'), true);
 });
+
+test('channel name comes from the named link even when an empty avatar link comes first', t => {
+  const html =
+    '<ytd-rich-item-renderer><a id="avatar-link" href="/@avatarfirst"><img alt=""></a>' +
+    '<a id="thumbnail" href="/watch?v=fffffffffff"></a><a id="video-title" title="Clip">Clip</a>' +
+    '<ytd-channel-name><a href="/@avatarfirst">Avatar First</a></ytd-channel-name></ytd-rich-item-renderer>';
+  const app = boot(t, { html, stored: { channels: ['Avatar First'], keywords: [], videoIds: [] } });
+  const el = app.w.document.querySelector('ytd-rich-item-renderer');
+  const info = app.core.extractInfo(el);
+  assert.equal(info.channelName, 'Avatar First');
+  assert.equal(info.channelHandle, '@avatarfirst');
+  app.scan();
+  assert.equal(el.hasAttribute('data-ytvb-hidden'), true, 'name rule hides the card');
+  assert.match(el.querySelector('button.ytvb-block-btn').getAttribute('aria-label'), /Avatar First/);
+});
+
+test('channel name falls back to channel-name text when no link has text', t => {
+  const html =
+    '<ytd-video-renderer><a href="/channel/UCzzz"></a><a id="thumbnail" href="/watch?v=ggggggggggg"></a>' +
+    '<a id="video-title" title="T">T</a><div id="channel-name"><span id="text">Plain Name</span></div></ytd-video-renderer>';
+  const app = boot(t, { html });
+  const info = app.core.extractInfo(app.w.document.querySelector('ytd-video-renderer'));
+  assert.equal(info.channelName, 'Plain Name');
+  assert.equal(info.channelId, 'UCzzz');
+});
