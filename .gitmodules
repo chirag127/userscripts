@@ -299,3 +299,7 @@
 	path = scripts/captcha-auto-bypass
 	url = https://github.com/chirag127/captcha-auto-bypass-userscript.git
 	branch = main
+[submodule "scripts/youtube-video-blocker"]
+	path = scripts/youtube-video-blocker
+	url = https://github.com/chirag127/youtube-video-blocker-userscript.git
+	branch = main

@@ -560,6 +560,15 @@
       "archived": false
     },
     {
+      "slug": "youtube-video-blocker",
+      "path": "scripts/youtube-video-blocker",
+      "file": "youtube-video-blocker.user.js",
+      "repository": "https://github.com/chirag127/youtube-video-blocker-userscript",
+      "branch": "main",
+      "reused": false,
+      "archived": false
+    },
+    {
       "slug": "yt-bookmarks",
       "path": "scripts/yt-bookmarks",
       "file": "yt-bookmarks.user.js",
