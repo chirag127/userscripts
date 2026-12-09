@@ -1,0 +1,4152 @@
+{
+  "$schema": "https://raw.githubusercontent.com/chirag127/project-pages/main/schema/site.config.schema.json",
+  "site": {
+    "title": "Userscripts",
+    "description": "Small, single-purpose browser userscripts for YouTube, X, GitHub and other sites. Each one has install steps, supported sites and a privacy policy.",
+    "url": "https://userscripts.oriz.in",
+    "repoUrl": "https://github.com/chirag127/userscripts"
+  },
+  "projects": [
+    {
+      "slug": "account-selfbot",
+      "name": "Account Self-Bot",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/account-selfbot-userscript",
+      "summary": "Bulk-delete your own Discord messages and bulk-unfollow (Discord/Twitter/X) at a human pace with a built-in delay. Own-accounts-only, low ban-risk. No UI floater — settings open from the right-click context menu only.",
+      "path": "scripts/account-selfbot",
+      "homepage": "https://github.com/chirag127/account-selfbot-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/account-selfbot-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/account-selfbot-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings",
+            "location": "The browser's localStorage for each site where you change them, on your device"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://discord.com/*, https://*.discord.com/*, https://x.com/*, https://twitter.com/*, *://*/*."
+          }
+        ],
+        "notes": "It clicks the site's own delete and unfollow buttons. The site receives those actions as if you clicked them."
+      },
+      "details": {
+        "scriptFile": "account-selfbot.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/account-selfbot-userscript/main/account-selfbot.user.js"
+      }
+    },
+    {
+      "slug": "add-code-copy-buttons",
+      "name": "Add copy buttons to <pre><code> blocks",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/add-code-copy-buttons-userscript",
+      "summary": "Inject a small \"copy\" button on every code block so you can grab the snippet without hand-selecting. One click copies innerText; button flashes \"copied\" for 1s.",
+      "path": "scripts/add-code-copy-buttons",
+      "homepage": "https://github.com/chirag127/add-code-copy-buttons-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/add-code-copy-buttons-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/add-code-copy-buttons-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_setClipboard",
+            "reason": "Copies text to your clipboard when you ask."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ],
+        "notes": "Code you choose to copy is put on your clipboard."
+      },
+      "details": {
+        "scriptFile": "add-code-copy-buttons.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/add-code-copy-buttons-userscript/main/add-code-copy-buttons.user.js"
+      }
+    },
+    {
+      "slug": "ai-chat-auto-continue",
+      "name": "AI chat — Auto-continue truncated responses",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/ai-chat-auto-continue-userscript",
+      "summary": "Auto-clicks the \"Continue\" button on ChatGPT / Claude / Gemini when a response is cut off by output-token limits, so long generations complete unattended.",
+      "path": "scripts/ai-chat-auto-continue",
+      "homepage": "https://github.com/chirag127/ai-chat-auto-continue-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/ai-chat-auto-continue-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/ai-chat-auto-continue-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://chatgpt.com/*, https://chat.openai.com/*, https://claude.ai/*, https://gemini.google.com/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          }
+        ],
+        "notes": "It clicks the chat site's own Continue button. The site receives that click as if you made it."
+      },
+      "details": {
+        "scriptFile": "ai-chat-auto-continue.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/ai-chat-auto-continue-userscript/main/ai-chat-auto-continue.user.js"
+      }
+    },
+    {
+      "slug": "altcha-auto-bypass",
+      "name": "ALTCHA Proof-of-Work Auto-Bypass",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/altcha-auto-bypass-userscript",
+      "summary": "Clicks the ALTCHA checkbox inside its shadow root and calls widget.verify() so the local proof-of-work runs without you. ScriptCat switch, on by default, no solver API.",
+      "path": "scripts/altcha-auto-bypass",
+      "homepage": "https://github.com/chirag127/altcha-auto-bypass-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/altcha-auto-bypass-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/altcha-auto-bypass-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "The on/off switch",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "unsafeWindow",
+            "reason": "Reads and changes the page's own JavaScript objects, which the script needs to work."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_log",
+            "reason": "Writes debug messages to the userscript manager log."
+          },
+          {
+            "name": "CAT_registerMenuInput",
+            "reason": "Adds an on/off switch or a field in the ScriptCat menu."
+          }
+        ],
+        "notes": "It starts the site's own ALTCHA proof-of-work. The widget then sends its result to that site, as it would after a manual click."
+      },
+      "details": {
+        "scriptFile": "altcha-auto-bypass.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/altcha-auto-bypass-userscript/main/altcha-auto-bypass.user.js"
+      }
+    },
+    {
+      "slug": "antiadblock-defeat",
+      "name": "Anti-AdBlock Defeat",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/antiadblock-defeat-userscript",
+      "summary": "Neutralizes \"turn off your adblocker\" warnings by injecting bait globals and removing blocking overlays. Runs at document-start so it lands before the site's anti-adblock check. No UI floater — settings open from the right-click context menu only.",
+      "path": "scripts/antiadblock-defeat",
+      "homepage": "https://github.com/chirag127/antiadblock-defeat-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/antiadblock-defeat-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/antiadblock-defeat-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings",
+            "location": "The browser's localStorage for each site where you change them, on your device"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "antiadblock-defeat.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/antiadblock-defeat-userscript/main/antiadblock-defeat.user.js"
+      }
+    },
+    {
+      "slug": "anti-adblock-defuser",
+      "name": "Anti-Adblock Defuser",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/anti-adblock-defuser-userscript",
+      "summary": "Beats adblock detectors: pre-sets the flags blockAdBlock and friends read, fakes an ad slot, then removes \"disable your adblocker\" overlays and unfreezes the page. ScriptCat switch, on by default.",
+      "path": "scripts/anti-adblock-defuser",
+      "homepage": "https://github.com/chirag127/anti-adblock-defuser-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/anti-adblock-defuser-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/anti-adblock-defuser-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "The on/off switch",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "unsafeWindow",
+            "reason": "Reads and changes the page's own JavaScript objects, which the script needs to work."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_log",
+            "reason": "Writes debug messages to the userscript manager log."
+          },
+          {
+            "name": "CAT_registerMenuInput",
+            "reason": "Adds an on/off switch or a field in the ScriptCat menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "anti-adblock-defuser.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/anti-adblock-defuser-userscript/main/anti-adblock-defuser.user.js"
+      }
+    },
+    {
+      "slug": "auto-reject-cookies",
+      "name": "Auto-reject cookie banners",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/auto-reject-cookies-userscript",
+      "summary": "Auto-click the \"reject all\" button on cookie consent banners (OneTrust, Cookiebot, TrustArc, Osano, Didomi + generic fallbacks). Why: opt-out is the sane default; manual clicks per site are noise.",
+      "path": "scripts/auto-reject-cookies",
+      "homepage": "https://github.com/chirag127/auto-reject-cookies-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/auto-reject-cookies-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/auto-reject-cookies-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ],
+        "notes": "It clicks the banner's reject button. The site then saves that choice in its own cookie, as after a manual click."
+      },
+      "details": {
+        "scriptFile": "auto-reject-cookies.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/auto-reject-cookies-userscript/main/auto-reject-cookies.user.js"
+      }
+    },
+    {
+      "slug": "awswaf-auto-bypass",
+      "name": "AWS WAF Captcha Auto-Bypass",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/awswaf-auto-bypass-userscript",
+      "summary": "Performs the AWS WAF \"press and hold\" gesture inside the captcha frame with pointer events, retrying until the token appears. ScriptCat switch, on by default, no solver API.",
+      "path": "scripts/awswaf-auto-bypass",
+      "homepage": "https://github.com/chirag127/awswaf-auto-bypass-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/awswaf-auto-bypass-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/awswaf-auto-bypass-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "The on/off switch",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*, https://*.captcha.awswaf.com/*, https://captcha.awswaf.com/*."
+          },
+          {
+            "name": "unsafeWindow",
+            "reason": "Reads and changes the page's own JavaScript objects, which the script needs to work."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_log",
+            "reason": "Writes debug messages to the userscript manager log."
+          },
+          {
+            "name": "CAT_registerMenuInput",
+            "reason": "Adds an on/off switch or a field in the ScriptCat menu."
+          }
+        ],
+        "notes": "It performs the press-and-hold gesture in the AWS WAF frame. The captcha then sends its token to that site, as after a manual try."
+      },
+      "details": {
+        "scriptFile": "awswaf-auto-bypass.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/awswaf-auto-bypass-userscript/main/awswaf-auto-bypass.user.js"
+      }
+    },
+    {
+      "slug": "bot-signal-spoofer",
+      "name": "Bot Signal Spoofer",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/bot-signal-spoofer-userscript",
+      "summary": "Makes an automated browser look human to anti-bot scripts: clears navigator.webdriver, fakes plugins/mimeTypes, chrome runtime, hardware and WebGL strings, and answers permissions.query. ScriptCat switch, on by default.",
+      "path": "scripts/bot-signal-spoofer",
+      "homepage": "https://github.com/chirag127/bot-signal-spoofer-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/bot-signal-spoofer-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/bot-signal-spoofer-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "The on/off switch",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "unsafeWindow",
+            "reason": "Reads and changes the page's own JavaScript objects, which the script needs to work."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_log",
+            "reason": "Writes debug messages to the userscript manager log."
+          },
+          {
+            "name": "CAT_registerMenuInput",
+            "reason": "Adds an on/off switch or a field in the ScriptCat menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "bot-signal-spoofer.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/bot-signal-spoofer-userscript/main/bot-signal-spoofer.user.js"
+      }
+    },
+    {
+      "slug": "captcha-auto-bypass",
+      "name": "Captcha Auto-Bypass",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/captcha-auto-bypass-userscript",
+      "summary": "One script for Cloudflare Turnstile, reCAPTCHA v2/v3, hCaptcha, Arkose FunCaptcha and GeeTest sliders: ticks checkboxes with fake-trusted pointer events inside their frames, calls execute() for invisible widgets, fires token change events, drags sliders, reloads stuck interstitials, plus an optional AI vision solver for text/grid CAPTCHAs. Every module is a menu toggle, on by default.",
+      "path": "scripts/captcha-auto-bypass",
+      "homepage": "https://github.com/chirag127/captcha-auto-bypass-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/captcha-auto-bypass-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/captcha-auto-bypass-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "CAPTCHA images and their instruction text",
+            "purpose": "Sent to your AI endpoint only when you set an AI key and run the AI solver, or turn on auto-solve (off by default)"
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Module on/off switches",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          },
+          {
+            "data": "A reload counter for stuck challenge pages",
+            "location": "The browser's sessionStorage for the site, cleared when the tab closes"
+          },
+          {
+            "data": "AI solver settings: AI key, endpoint, model, 2captcha key and auto-solve switch",
+            "location": "The browser's localStorage for the site where you set them, on your device. The site's own scripts can read localStorage"
+          },
+          {
+            "data": "A shared AI key, endpoint and model that other scripts can read",
+            "location": "The browser's localStorage for the site where you set them, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "The CAPTCHA image, its instruction and your AI key",
+            "recipient": "The OpenAI-compatible endpoint you set (default api.openai.com)",
+            "purpose": "Reads text or picks grid tiles, only when the AI solver runs"
+          },
+          {
+            "data": "Your 2captcha key and the page site key",
+            "recipient": "2captcha.com",
+            "purpose": "Creates a solver task, only when you choose the 2captcha relay"
+          }
+        ],
+        "retention": "Settings stay in localStorage until you clear site data or change them. The reload counter ends with the tab.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*, https://challenges.cloudflare.com/*, https://*.challenges.cloudflare.com/*, https://*.turnstile.com/*, https://www.google.com/recaptcha/*, https://recaptcha.net/recaptcha/*, https://*.recaptcha.net/*, https://*.gstatic.com/recaptcha/*, https://newassets.hcaptcha.com/*, https://hcaptcha.com/*, https://*.hcaptcha.com/*, https://*.arkoselabs.com/*, https://*.geetest.com/*."
+          },
+          {
+            "name": "unsafeWindow",
+            "reason": "Reads and changes the page's own JavaScript objects, which the script needs to work."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_log",
+            "reason": "Writes debug messages to the userscript manager log."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "CAT_registerMenuInput",
+            "reason": "Adds an on/off switch or a field in the ScriptCat menu."
+          },
+          {
+            "name": "CAT_unregisterMenuInput",
+            "reason": "Removes a ScriptCat menu switch."
+          }
+        ],
+        "notes": "Checkbox and slider modules work inside the challenge frames and send nothing themselves. The challenge sends its token to the site, as after a manual solve."
+      },
+      "details": {
+        "scriptFile": "captcha-auto-bypass.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/captcha-auto-bypass-userscript/main/captcha-auto-bypass.user.js"
+      }
+    },
+    {
+      "slug": "copy-email-links",
+      "name": "Copy email links",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/copy-email-links-userscript",
+      "summary": "When you click a mailto: link, copy the email address to your clipboard instead of opening the OS mail client. Toast confirms the copy. Replaces the closed-source \"Copy email links\" Chrome extension (ocffkcplakjlhbaadfcokiiflaelnaib).",
+      "path": "scripts/copy-email-links",
+      "homepage": "https://github.com/chirag127/copy-email-links-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/copy-email-links-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/copy-email-links-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ],
+        "notes": "The email address you click is copied to your clipboard."
+      },
+      "details": {
+        "scriptFile": "copy-email-links.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/copy-email-links-userscript/main/copy-email-links.user.js"
+      }
+    },
+    {
+      "slug": "copy-highlighted-links",
+      "name": "Copy highlighted links",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/copy-highlighted-links-userscript",
+      "summary": "Copy URLs of every link found in the current text selection to the clipboard (one per line). Tampermonkey menu command — same behavior as the \"Copy Highlighted Links\" Chrome extension by CraftedIntuition, plus plain-text URL detection.",
+      "path": "scripts/copy-highlighted-links",
+      "homepage": "https://github.com/chirag127/copy-highlighted-links-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/copy-highlighted-links-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/copy-highlighted-links-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_setClipboard",
+            "reason": "Copies text to your clipboard when you ask."
+          }
+        ],
+        "notes": "Link addresses in your selection are copied to your clipboard when you run the menu command."
+      },
+      "details": {
+        "scriptFile": "copy-highlighted-links.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/copy-highlighted-links-userscript/main/copy-highlighted-links.user.js"
+      }
+    },
+    {
+      "slug": "coupon-stack",
+      "name": "Coupon & Referral Stack",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/coupon-stack-userscript",
+      "summary": "Finds the promo / coupon / referral box on any retailer page, tries your code pool (gray \"new-customer-only\" codes and coloured retailer-margin promo codes), and stacks the best pair when the site allows two slots. Local only, no server.",
+      "path": "scripts/coupon-stack",
+      "homepage": "https://github.com/chirag127/coupon-stack-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/coupon-stack-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/coupon-stack-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your coupon and referral code pool",
+            "location": "The browser's localStorage for each retailer site, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Coupon codes from your pool",
+            "recipient": "The retailer site you are on",
+            "purpose": "Typed into the site's own promo box to test them"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "coupon-stack.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/coupon-stack-userscript/main/coupon-stack.user.js"
+      }
+    },
+    {
+      "slug": "fake-filler",
+      "name": "Fake Filler",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/fake-filler-userscript",
+      "summary": "Fill every form input/textarea/select on the page with realistic dummy data via a hotkey (Ctrl+Shift+F) or the userscript menu. Replaces the \"Fake Filler\" Chrome extension for quick form testing.",
+      "path": "scripts/fake-filler",
+      "homepage": "https://github.com/chirag127/fake-filler-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/fake-filler-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/fake-filler-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ],
+        "notes": "It fills form fields with made-up data. It does not submit the form."
+      },
+      "details": {
+        "scriptFile": "fake-filler.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/fake-filler-userscript/main/fake-filler.user.js"
+      }
+    },
+    {
+      "slug": "reddit-force-old",
+      "name": "Force old.reddit.com",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/reddit-force-old-userscript",
+      "summary": "Redirect new Reddit (www/sh/bare) to old.reddit.com. Old UI loads faster, no infinite-scroll, saner comment threading.",
+      "path": "scripts/reddit-force-old",
+      "homepage": "https://github.com/chirag127/reddit-force-old-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/reddit-force-old-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/reddit-force-old-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.reddit.com/*, https://sh.reddit.com/*, https://reddit.com/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "reddit-force-old.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/reddit-force-old-userscript/main/reddit-force-old.user.js"
+      }
+    },
+    {
+      "slug": "gh-bulk-unfollow",
+      "name": "GitHub Bulk Unfollow",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/gh-bulk-unfollow-userscript",
+      "summary": "Review everyone you follow on GitHub in a dry-run queue, then bulk-unfollow with a hard cap, whitelist and 3 parallel POSTs using the page's authenticity_token.",
+      "path": "scripts/gh-bulk-unfollow",
+      "homepage": "https://github.com/chirag127/gh-bulk-unfollow-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/gh-bulk-unfollow-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/gh-bulk-unfollow-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "The list of accounts you follow on GitHub",
+            "purpose": "Builds the review queue. It is kept only in the open page."
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Your settings, whitelist and limits",
+            "location": "The browser's localStorage for github.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Requests for your following pages, and unfollow requests for the accounts you approve",
+            "recipient": "github.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://github.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "gh-bulk-unfollow.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/gh-bulk-unfollow-userscript/main/gh-bulk-unfollow.user.js"
+      }
+    },
+    {
+      "slug": "gh-my-issues",
+      "name": "GitHub: My Issues Button",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/gh-my-issues-userscript",
+      "summary": "Adds a \"My issues\" button to GitHub's header that opens all issues involving your account.",
+      "path": "scripts/gh-my-issues",
+      "homepage": "https://github.com/chirag127/gh-my-issues-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/gh-my-issues-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/gh-my-issues-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://github.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "gh-my-issues.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/gh-my-issues-userscript/main/gh-my-issues.user.js"
+      }
+    },
+    {
+      "slug": "gh-my-pull-requests",
+      "name": "GitHub: My Pull Requests Button",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/gh-my-pull-requests-userscript",
+      "summary": "Adds a \"My pull requests\" button to GitHub's header that opens all pull requests involving your account.",
+      "path": "scripts/gh-my-pull-requests",
+      "homepage": "https://github.com/chirag127/gh-my-pull-requests-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/gh-my-pull-requests-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/gh-my-pull-requests-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://github.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "gh-my-pull-requests.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/gh-my-pull-requests-userscript/main/gh-my-pull-requests.user.js"
+      }
+    },
+    {
+      "slug": "greasyfork-plus",
+      "name": "GreasyFork Plus",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/greasyfork-plus-userscript",
+      "summary": "A faster, clearer GreasyFork: inline code viewer with diff, install tracking, library/stat links, filtering and sorting on listing pages, author stats, and a compact dark UI.",
+      "path": "scripts/greasyfork-plus",
+      "homepage": "https://github.com/chirag127/greasyfork-plus-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/greasyfork-plus-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/greasyfork-plus-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Which script pages you open on GreasyFork, with a count and time",
+            "purpose": "Shows install tracking on listing pages"
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Script pages you viewed (up to 4000, oldest dropped first)",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          },
+          {
+            "data": "The source of the last script you viewed",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          },
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "The viewed list keeps the newest 4000 entries. Other data stays until you remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://greasyfork.org/*, https://sleazyfork.org/*, https://greasyfork.org.cn/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_openInTab",
+            "reason": "Opens links in new tabs when you ask."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "greasyfork-plus.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/greasyfork-plus-userscript/main/greasyfork-plus.user.js"
+      }
+    },
+    {
+      "slug": "ig-reel-downloader",
+      "name": "Instagram: Reel & Post Downloader",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/ig-reel-downloader-userscript",
+      "summary": "Lists every media URL in the current reel or post through Instagram's media info API, with resolution and type, so you can copy or download each file plus a sidecar JSON carrying caption and author.",
+      "path": "scripts/ig-reel-downloader",
+      "homepage": "https://github.com/chirag127/ig-reel-downloader-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/ig-reel-downloader-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/ig-reel-downloader-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Media addresses, caption and author of the post you open",
+            "purpose": "Shown in the panel and saved to your computer only when you download"
+          }
+        ],
+        "dataStored": [],
+        "dataSent": [
+          {
+            "data": "A media info request for the current post",
+            "recipient": "instagram.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          },
+          {
+            "data": "Requests for the media files you download",
+            "recipient": "Instagram's media servers, without your cookies",
+            "purpose": "Downloads the files"
+          }
+        ],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.instagram.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "ig-reel-downloader.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/ig-reel-downloader-userscript/main/ig-reel-downloader.user.js"
+      }
+    },
+    {
+      "slug": "ig-story-viewer",
+      "name": "Instagram: Story Viewer",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/ig-story-viewer-userscript",
+      "summary": "Opens any public profile's story without following it: resolves the account through Instagram's web_profile_info API, plays the reel_media items in a tray with arrow/J/K navigation, and downloads each item.",
+      "path": "scripts/ig-story-viewer",
+      "homepage": "https://github.com/chirag127/ig-story-viewer-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/ig-story-viewer-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/ig-story-viewer-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Story items of the public profile you open",
+            "purpose": "Shown in the viewer tray"
+          }
+        ],
+        "dataStored": [],
+        "dataSent": [
+          {
+            "data": "Profile and story requests for the account you open",
+            "recipient": "instagram.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          },
+          {
+            "data": "A seen receipt for each story item",
+            "recipient": "instagram.com, using your signed-in session",
+            "purpose": "Only when you tick \"mark seen\" (off by default)"
+          },
+          {
+            "data": "Requests for the media files you download",
+            "recipient": "Instagram's media servers, without your cookies",
+            "purpose": "Downloads the files"
+          }
+        ],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.instagram.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "ig-story-viewer.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/ig-story-viewer-userscript/main/ig-story-viewer.user.js"
+      }
+    },
+    {
+      "slug": "ig-unfollow-nonfollowers",
+      "name": "Instagram: Unfollow Non-Followers",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/ig-unfollow-nonfollowers-userscript",
+      "summary": "Lists every account you follow that does not follow you back, keeps a whitelist, and bulk-unfollows through Instagram's own friendships API with a dry run, a hard cap, 3 paced workers and a live log.",
+      "path": "scripts/ig-unfollow-nonfollowers",
+      "homepage": "https://github.com/chirag127/ig-unfollow-nonfollowers-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/ig-unfollow-nonfollowers-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/ig-unfollow-nonfollowers-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Your followers and following lists",
+            "purpose": "Finds accounts that do not follow you back. Kept only in the open page."
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Your whitelist, unfollow cap and panel size and position",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Requests for your follower lists, and unfollow requests for the accounts you approve",
+            "recipient": "instagram.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.instagram.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "ig-unfollow-nonfollowers.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/ig-unfollow-nonfollowers-userscript/main/ig-unfollow-nonfollowers.user.js"
+      }
+    },
+    {
+      "slug": "link-klipper",
+      "name": "Link Klipper (userscript)",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/link-klipper-userscript",
+      "summary": "Extract every link on the current page and export as CSV download or plain-text clipboard. Captures <a href> + <img src>. Userscript replacement for the \"Link Klipper\" Chrome extension by Codebox.in.",
+      "path": "scripts/link-klipper",
+      "homepage": "https://github.com/chirag127/link-klipper-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/link-klipper-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/link-klipper-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Link and image addresses on the current page",
+            "purpose": "Exported to a CSV file you save, or to your clipboard"
+          }
+        ],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_setClipboard",
+            "reason": "Copies text to your clipboard when you ask."
+          },
+          {
+            "name": "GM_download",
+            "reason": "Saves the export file to your computer."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "link-klipper.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/link-klipper-userscript/main/link-klipper.user.js"
+      }
+    },
+    {
+      "slug": "li-connection-export",
+      "name": "LinkedIn Connection Export",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/li-connection-export-userscript",
+      "summary": "Exports your LinkedIn connections to CSV or JSON with name, headline and profile URL, paging the Voyager API and deduping by profile id.",
+      "path": "scripts/li-connection-export",
+      "homepage": "https://github.com/chirag127/li-connection-export-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/li-connection-export-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/li-connection-export-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Names, headlines and profile addresses of your connections",
+            "purpose": "Exported to a CSV or JSON file you save, or to your clipboard"
+          }
+        ],
+        "dataStored": [],
+        "dataSent": [
+          {
+            "data": "Requests for your connection list",
+            "recipient": "linkedin.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          }
+        ],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.linkedin.com/mynetwork/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "li-connection-export.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/li-connection-export-userscript/main/li-connection-export.user.js"
+      }
+    },
+    {
+      "slug": "li-viewed-capture",
+      "name": "LinkedIn Viewed Capture",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/li-viewed-capture-userscript",
+      "summary": "Captures your \"who viewed your profile\" list before LinkedIn truncates it, paging and deduping, then exports CSV or JSON.",
+      "path": "scripts/li-viewed-capture",
+      "homepage": "https://github.com/chirag127/li-viewed-capture-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/li-viewed-capture-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/li-viewed-capture-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "The \"who viewed your profile\" list shown on the page",
+            "purpose": "Exported to a CSV or JSON file you save, or to your clipboard"
+          }
+        ],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.linkedin.com/me/profile-views/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "li-viewed-capture.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/li-viewed-capture-userscript/main/li-viewed-capture.user.js"
+      }
+    },
+    {
+      "slug": "li-withdraw-invites",
+      "name": "LinkedIn Withdraw Invites",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/li-withdraw-invites-userscript",
+      "summary": "Withdraws pending LinkedIn invitations in bulk with a dry-run list, live progress and a per-invite log.",
+      "path": "scripts/li-withdraw-invites",
+      "homepage": "https://github.com/chirag127/li-withdraw-invites-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/li-withdraw-invites-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/li-withdraw-invites-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.linkedin.com/mynetwork/*."
+          }
+        ],
+        "notes": "It clicks LinkedIn's own Withdraw buttons for the invites you confirm."
+      },
+      "details": {
+        "scriptFile": "li-withdraw-invites.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/li-withdraw-invites-userscript/main/li-withdraw-invites.user.js"
+      }
+    },
+    {
+      "slug": "metered-paywall-reset",
+      "name": "Metered Paywall Reset",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/metered-paywall-reset-userscript",
+      "summary": "Read the full text behind a metered paywall from the page's own JSON-LD articleBody, the AMP copy, or a public archive — and reset the meter cookie. No login, no server, no build.",
+      "path": "scripts/metered-paywall-reset",
+      "homepage": "https://github.com/chirag127/metered-paywall-reset-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/metered-paywall-reset-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/metered-paywall-reset-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [
+          {
+            "data": "A request for the AMP copy of the article",
+            "recipient": "The same site, without your cookies",
+            "purpose": "Reads the article text"
+          },
+          {
+            "data": "The article address",
+            "recipient": "archive.ph or the Wayback Machine (web.archive.org)",
+            "purpose": "Only when you choose an archive option"
+          }
+        ],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          }
+        ],
+        "notes": "Reset deletes the site's own cookies and metering keys in its localStorage and sessionStorage."
+      },
+      "details": {
+        "scriptFile": "metered-paywall-reset.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/metered-paywall-reset-userscript/main/metered-paywall-reset.user.js"
+      }
+    },
+    {
+      "slug": "open-links-in-selection",
+      "name": "Open all links in selection",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/open-links-in-selection-userscript",
+      "summary": "Tampermonkey menu command — opens every link found in the current text selection in new tabs. Catches both <a href> elements AND plain-text URLs (http://, https://, www.).",
+      "path": "scripts/open-links-in-selection",
+      "homepage": "https://github.com/chirag127/open-links-in-selection-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/open-links-in-selection-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/open-links-in-selection-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "open-links-in-selection.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/open-links-in-selection-userscript/main/open-links-in-selection.user.js"
+      }
+    },
+    {
+      "slug": "paywall-bypass",
+      "name": "Paywall Bypass",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/paywall-bypass-userscript",
+      "summary": "Bypasses metered/hard paywalls: reads the articleBody JSON-LD the page already ships, falls back to AMP, then archive.ph / Wayback Machine. No UI floater — settings open from the right-click context menu only.",
+      "path": "scripts/paywall-bypass",
+      "homepage": "https://github.com/chirag127/paywall-bypass-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/paywall-bypass-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/paywall-bypass-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings",
+            "location": "The browser's localStorage for each site where you change them, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "A request for the AMP copy of the article",
+            "recipient": "The same site, without your cookies",
+            "purpose": "Reads the article text"
+          },
+          {
+            "data": "The article address",
+            "recipient": "archive.ph or the Wayback Machine (web.archive.org)",
+            "purpose": "Only when you choose an archive link"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "paywall-bypass.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/paywall-bypass-userscript/main/paywall-bypass.user.js"
+      }
+    },
+    {
+      "slug": "per-site-scratchpad",
+      "name": "Per-domain persistent scratchpad",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/per-site-scratchpad-userscript",
+      "summary": "Fixed-position textarea per hostname. Notes persist across page loads via GM storage. Toggle from menu, Esc to close. Useful for jotting selectors, TODOs, or credentials-in-progress without a second tab.",
+      "path": "scripts/per-site-scratchpad",
+      "homepage": "https://github.com/chirag127/per-site-scratchpad-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/per-site-scratchpad-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/per-site-scratchpad-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "The notes you type for each site, and whether the pad is open",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Notes stay until you delete them or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "per-site-scratchpad.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/per-site-scratchpad-userscript/main/per-site-scratchpad.user.js"
+      }
+    },
+    {
+      "slug": "pip-hotkey",
+      "name": "Picture-in-Picture Hotkey",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/pip-hotkey-userscript",
+      "summary": "Toggle Picture-in-Picture on the largest/active <video> with a hotkey (Alt+P) or the userscript menu. Replaces Google's \"Picture-in-Picture Extension\".",
+      "path": "scripts/pip-hotkey",
+      "homepage": "https://github.com/chirag127/pip-hotkey-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/pip-hotkey-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/pip-hotkey-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "pip-hotkey.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/pip-hotkey-userscript/main/pip-hotkey.user.js"
+      }
+    },
+    {
+      "slug": "expand-shortlinks",
+      "name": "Preview shortlinks on hover",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/expand-shortlinks-userscript",
+      "summary": "Hover a bit.ly / t.co / tinyurl / etc. link and see the resolved destination in a tooltip before clicking. Avoids opening blind shorteners that may point to malware or trackers.",
+      "path": "scripts/expand-shortlinks",
+      "homepage": "https://github.com/chirag127/expand-shortlinks-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/expand-shortlinks-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/expand-shortlinks-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "The on/off switch and a cache of shortlinks with their resolved addresses",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "The shortlink address you hover, and each redirect step",
+            "recipient": "The link shortener host (for example bit.ly or t.co)",
+            "purpose": "Follows the redirect to find the destination. The host sees your IP address and may see its own cookies."
+          }
+        ],
+        "retention": "Cached results are reused for 7 days, then refreshed. They stay in storage until you remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "expand-shortlinks.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/expand-shortlinks-userscript/main/expand-shortlinks.user.js"
+      }
+    },
+    {
+      "slug": "read-aloud",
+      "name": "Read Aloud",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/read-aloud-userscript",
+      "summary": "Free browser/OS speech for articles, selections or pasted text. Natural voice preference, paragraph seeking, sleep timer and private preferences. No API key.",
+      "path": "scripts/read-aloud",
+      "homepage": "https://github.com/chirag127/read-aloud-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/read-aloud-userscript"
+        }
+      ],
+      "changelogFile": "scripts/read-aloud/CHANGELOG.md",
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/read-aloud-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          },
+          {
+            "data": "Your reading position for a page, only if you turn on \"remember paragraph\"",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "The text being read, only with a remote or automatic voice",
+            "recipient": "Your browser or voice vendor",
+            "purpose": "Speech synthesis. Local voices stay on your device. The script itself sends nothing."
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://*/*, http://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "read-aloud.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/read-aloud-userscript/main/read-aloud.user.js"
+      }
+    },
+    {
+      "slug": "reddit-mass-delete",
+      "name": "Reddit: Mass Delete",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/reddit-mass-delete-userscript",
+      "summary": "Finds your own comments and posts by subreddit and date range, shows a dry-run plan, then deletes them through Reddit's /api/delete with optional overwrite first, 3 paced workers and a per-item retry log.",
+      "path": "scripts/reddit-mass-delete",
+      "homepage": "https://github.com/chirag127/reddit-mass-delete-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/reddit-mass-delete-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/reddit-mass-delete-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Your own posts and comments in the range you pick",
+            "purpose": "Builds the dry-run list. Kept only in the open page."
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Your filters: subreddit, date range, kind and mode",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Requests for your posts and comments, optional overwrite edits, and delete requests for the items you confirm",
+            "recipient": "reddit.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.reddit.com/*, https://old.reddit.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "reddit-mass-delete.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/reddit-mass-delete-userscript/main/reddit-mass-delete.user.js"
+      }
+    },
+    {
+      "slug": "region-select",
+      "name": "Region & Geo Unlock",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/region-select-userscript",
+      "summary": "Override the region a site reads from its own cookie on any host that trusts a client-side signal, with a per-site cookie table, an IP-locked \"you need a proxy\" notice, and dry-run → apply → reset. No proxy, no tunnel.",
+      "path": "scripts/region-select",
+      "homepage": "https://github.com/chirag127/region-select-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/region-select-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/region-select-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "The region cookie values you apply",
+            "location": "The site's own cookies in your browser"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "The region cookies you apply",
+            "recipient": "The site you are on, sent by your browser with each request",
+            "purpose": "Makes the site show the region you chose"
+          }
+        ],
+        "retention": "Applied cookies stay until you use reset or clear site data.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          }
+        ],
+        "notes": "Reset restores the previous cookie values and clears stale region keys in the site's localStorage and sessionStorage."
+      },
+      "details": {
+        "scriptFile": "region-select.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/region-select-userscript/main/region-select.user.js"
+      }
+    },
+    {
+      "slug": "reopen-recent-urls",
+      "name": "Reopen recent URLs (cross-tab history)",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/reopen-recent-urls-userscript",
+      "summary": "Keep a rolling ring-buffer of the last 30 URLs you closed across all tabs. Menu command opens an overlay listing them; click any to reopen in a new tab. Survives tab-close and browser restart via GM_setValue.",
+      "path": "scripts/reopen-recent-urls",
+      "homepage": "https://github.com/chirag127/reopen-recent-urls-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/reopen-recent-urls-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/reopen-recent-urls-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Address, title and time of each page you leave, on every site",
+            "purpose": "Lets you reopen recently closed pages"
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "The last 30 closed pages",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Only the 30 newest entries are kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_openInTab",
+            "reason": "Opens links in new tabs when you ask."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "reopen-recent-urls.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/reopen-recent-urls-userscript/main/reopen-recent-urls.user.js"
+      }
+    },
+    {
+      "slug": "anti-hijack-guard",
+      "name": "Restore right-click + selection + hotkeys",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/anti-hijack-guard-userscript",
+      "summary": "Neutralises pages that block right-click, text selection, copy/cut, drag, and keyboard shortcuts. Stops the hijack at document-start before the host page's handlers register.",
+      "path": "scripts/anti-hijack-guard",
+      "homepage": "https://github.com/chirag127/anti-hijack-guard-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/anti-hijack-guard-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/anti-hijack-guard-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "anti-hijack-guard.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/anti-hijack-guard-userscript/main/anti-hijack-guard.user.js"
+      }
+    },
+    {
+      "slug": "search-reddit-button",
+      "name": "SERP — Toggle site:reddit.com button",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/search-reddit-button-userscript",
+      "summary": "One-click button to add/remove `site:reddit.com` from the current search query on Google, DuckDuckGo, and Bing. For when you want real answers, not SEO chum.",
+      "path": "scripts/search-reddit-button",
+      "homepage": "https://github.com/chirag127/search-reddit-button-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/search-reddit-button-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/search-reddit-button-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.google.com/search*, https://duckduckgo.com/*, https://www.bing.com/search*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "search-reddit-button.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/search-reddit-button-userscript/main/search-reddit-button.user.js"
+      }
+    },
+    {
+      "slug": "serp-oriz-highlight",
+      "name": "SERP: highlight oriz-recommended sites",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/serp-oriz-highlight-userscript",
+      "summary": "Adds a small gold star to search-result rows on Google, DuckDuckGo, and Bing when the hostname appears in Chirag's curated 2026 links directory at links.oriz.in. Hover shows why the site is recommended, its tier (free/signup/freemium), and whether it matches our stack.",
+      "path": "scripts/serp-oriz-highlight",
+      "homepage": "https://github.com/chirag127/serp-oriz-highlight-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/serp-oriz-highlight-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/serp-oriz-highlight-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "A cached copy of the links.oriz.in site list and the time it was fetched",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "A request for the public site list. Your searches are not sent.",
+            "recipient": "links.oriz.in",
+            "purpose": "Downloads the list of recommended sites. The host sees your IP address."
+          }
+        ],
+        "retention": "The cached list is refreshed after 24 hours.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.google.com/search*, https://www.google.co.in/search*, https://duckduckgo.com/*, https://duckduckgo.com/?*, https://www.bing.com/search*."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM.xmlHttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent (newer manager API)."
+          },
+          {
+            "name": "GM.getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM.setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: links.oriz.in."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "serp-oriz-highlight.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/serp-oriz-highlight-userscript/main/serp-oriz-highlight.user.js"
+      }
+    },
+    {
+      "slug": "serp-open-articles",
+      "name": "SERP: open all article results",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/serp-open-articles-userscript",
+      "summary": "Add a button to search engine result pages that opens all article-type results in new tabs. Skips videos, social, shopping, maps. Deduplicates by URL. Caps at 10 tabs by default with a confirmation dialog above 5.",
+      "path": "scripts/serp-open-articles",
+      "homepage": "https://github.com/chirag127/serp-open-articles-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/serp-open-articles-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/serp-open-articles-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.google.com/search*, https://www.bing.com/search*, https://duckduckgo.com/*, https://search.brave.com/search*, https://www.startpage.com/do/search*, https://kagi.com/search*."
+          },
+          {
+            "name": "GM_openInTab",
+            "reason": "Opens links in new tabs when you ask."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "serp-open-articles.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/serp-open-articles-userscript/main/serp-open-articles.user.js"
+      }
+    },
+    {
+      "slug": "stereo-to-mono",
+      "name": "StereoToMono",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/stereo-to-mono-userscript",
+      "summary": "Convert stereo audio to mono on any page. Auto-detects playing <video> and <audio> elements. Toggle via Tampermonkey menu.",
+      "path": "scripts/stereo-to-mono",
+      "homepage": "https://github.com/chirag127/stereo-to-mono-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/stereo-to-mono-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/stereo-to-mono-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "stereo-to-mono.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/stereo-to-mono-userscript/main/stereo-to-mono.user.js"
+      }
+    },
+    {
+      "slug": "url-cleaner",
+      "name": "Strip URL tracking params",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/web-url-cleaner-userscript",
+      "summary": "Strip utm_*, fbclid, gclid, mc_eid, msclkid etc. from the address bar on load and from URLs copied to clipboard. No more tracking-tagged links pasted into chats.",
+      "path": "scripts/url-cleaner",
+      "homepage": "https://github.com/chirag127/web-url-cleaner-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/web-url-cleaner-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/web-url-cleaner-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "url-cleaner.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/web-url-cleaner-userscript/main/url-cleaner.user.js"
+      }
+    },
+    {
+      "slug": "x-tabsync-notes",
+      "name": "TabSync Notes",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/x-tabsync-notes-userscript",
+      "summary": "Cross-tab scratch notes and clipboard sharing. Save the current page or selected text as a note from any tab, and see it appear live in every other open tab through ScriptCat's cross-tab storage events. Copy, pin, delete, export. Lives in the ScriptCat menu, shows a panel on demand, and never touches the page when idle.",
+      "path": "scripts/x-tabsync-notes",
+      "homepage": "https://github.com/chirag127/x-tabsync-notes-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/x-tabsync-notes-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/x-tabsync-notes-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "The page address, title or selected text you save as a note",
+            "purpose": "Saved as a note you can reuse in other tabs"
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Your notes and settings",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Notes stay until you delete them or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://*/*, http://*/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_setValues",
+            "reason": "Saves several notes at once."
+          },
+          {
+            "name": "GM_listValues",
+            "reason": "Lists its saved notes."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_addValueChangeListener",
+            "reason": "Notices changes saved from other tabs."
+          },
+          {
+            "name": "GM_removeValueChangeListener",
+            "reason": "Stops listening for changes from other tabs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_unregisterMenuCommand",
+            "reason": "Removes or updates its menu commands."
+          },
+          {
+            "name": "GM_notification",
+            "reason": "Shows a desktop notification when a note arrives."
+          },
+          {
+            "name": "GM_setClipboard",
+            "reason": "Copies text to your clipboard when you ask."
+          },
+          {
+            "name": "GM_addStyle",
+            "reason": "Adds styles to the page."
+          },
+          {
+            "name": "CAT_registerMenuInput",
+            "reason": "Adds an on/off switch or a field in the ScriptCat menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "x-tabsync-notes.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-tabsync-notes-userscript/main/x-tabsync-notes.user.js"
+      }
+    },
+    {
+      "slug": "tiktok-compression-bypass",
+      "name": "TikTok Compression Bypass",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/tiktok-compression-bypass-userscript",
+      "summary": "Lists every stream TikTok actually requested for the current video and lets you switch to the highest-bitrate one, capturing new variants as the player fetches them.",
+      "path": "scripts/tiktok-compression-bypass",
+      "homepage": "https://github.com/chirag127/tiktok-compression-bypass-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/tiktok-compression-bypass-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/tiktok-compression-bypass-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.tiktok.com/*."
+          }
+        ],
+        "notes": "It watches the stream addresses TikTok's own player requests. It sends no requests itself."
+      },
+      "details": {
+        "scriptFile": "tiktok-compression-bypass.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-compression-bypass-userscript/main/tiktok-compression-bypass.user.js"
+      }
+    },
+    {
+      "slug": "tiktok-india-unlock",
+      "name": "TikTok India Unlock",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/tiktok-india-unlock-userscript",
+      "summary": "Opens any TikTok link through a working mirror when tiktok.com is blocked or region-gated, with a saved mirror list and one-click handoff.",
+      "path": "scripts/tiktok-india-unlock",
+      "homepage": "https://github.com/chirag127/tiktok-india-unlock-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/tiktok-india-unlock-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/tiktok-india-unlock-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your mirror list",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "The TikTok video ID and user name",
+            "recipient": "The mirror site you open (for example urlebird.com, tikwm.com, ssstik.io or one you add)",
+            "purpose": "Opens the video on that mirror, only when you choose it"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.tiktok.com/*, https://urlebird.com/*, https://tikwm.com/*, https://ssstik.io/*, https://www.tiktokv.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "tiktok-india-unlock.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-india-unlock-userscript/main/tiktok-india-unlock.user.js"
+      }
+    },
+    {
+      "slug": "tiktok-live-chat",
+      "name": "TikTok Live Chat Log",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/tiktok-live-chat-userscript",
+      "summary": "Records live chat into a filterable, exportable log with pause, per-user filter and gift tracking.",
+      "path": "scripts/tiktok-live-chat",
+      "homepage": "https://github.com/chirag127/tiktok-live-chat-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/tiktok-live-chat-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/tiktok-live-chat-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Live chat messages and gifts shown on the page",
+            "purpose": "Builds the log. It is kept in the open page and exported only when you ask."
+          }
+        ],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "The log ends when you close the page, unless you export it.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.tiktok.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "tiktok-live-chat.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-live-chat-userscript/main/tiktok-live-chat.user.js"
+      }
+    },
+    {
+      "slug": "tiktok-seek-controls",
+      "name": "TikTok Seek Controls",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/tiktok-seek-controls-userscript",
+      "summary": "Arrow-key seeking, J/K/L style jumps, speed steps and frame nudges on TikTok, with a small on-screen readout.",
+      "path": "scripts/tiktok-seek-controls",
+      "homepage": "https://github.com/chirag127/tiktok-seek-controls-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/tiktok-seek-controls-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/tiktok-seek-controls-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.tiktok.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "tiktok-seek-controls.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-seek-controls-userscript/main/tiktok-seek-controls.user.js"
+      }
+    },
+    {
+      "slug": "top1000repos-hide",
+      "name": "Top1000Repos Hide Repositories",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/top1000repos-hide-userscript",
+      "summary": "Clear native hide controls and opt-in secret Gist sync, including restores.",
+      "path": "scripts/top1000repos-hide",
+      "homepage": "https://github.com/chirag127/top1000repos-hide-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/top1000repos-hide-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/top1000repos-hide-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "The repositories you hide and the sync state",
+            "location": "The browser's localStorage for top1000repos.com, on your device"
+          },
+          {
+            "data": "Sync settings: on/off, a GitHub token and a Gist ID",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Your hidden repository list with a device ID, and your GitHub token for authentication",
+            "recipient": "api.github.com (a secret Gist in your account)",
+            "purpose": "Syncs hidden repositories, only when you turn on sync (off by default)"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://top1000repos.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: api.github.com."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "top1000repos-hide.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/top1000repos-hide-userscript/main/top1000repos-hide.user.js"
+      }
+    },
+    {
+      "slug": "udemy-complete-all",
+      "name": "Udemy Complete All Lectures",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/udemy-complete-all-userscript",
+      "summary": "One click marks every remaining lecture, quiz and lab in a Udemy course (or TCS Global Udemy) as complete, through the app's own completion API. No watching, no downloading.",
+      "path": "scripts/udemy-complete-all",
+      "homepage": "https://github.com/chirag127/udemy-complete-all-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/udemy-complete-all-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/udemy-complete-all-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "The course ID for each course page",
+            "location": "The browser's localStorage for udemy.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Requests for the course outline, and completion requests for each remaining item",
+            "recipient": "udemy.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.udemy.com/course/*, https://tcsglobal.udemy.com/course/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "udemy-complete-all.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/udemy-complete-all-userscript/main/udemy-complete-all.user.js"
+      }
+    },
+    {
+      "slug": "video-speed-controller",
+      "name": "Video Speed Controller",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/video-speed-controller-userscript",
+      "summary": "Control playback speed of any HTML5 <video>/<audio> with keyboard shortcuts (S slower, D faster, R reset, Z rewind 5s, X advance 5s) plus a draggable on-video speed overlay. Replaces the \"Video Speed Controller\" Chrome extension.",
+      "path": "scripts/video-speed-controller",
+      "homepage": "https://github.com/chirag127/video-speed-controller-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/video-speed-controller-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/video-speed-controller-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your shortcut keys, overlay switch and last speed",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on *://*/*."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "video-speed-controller.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/video-speed-controller-userscript/main/video-speed-controller.user.js"
+      }
+    },
+    {
+      "slug": "x-not-interested",
+      "name": "X — Not interested quick button",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/x-not-interested-userscript",
+      "summary": "Mark an X post Not interested and automatically choose This post isn't relevant.",
+      "path": "scripts/x-not-interested",
+      "homepage": "https://github.com/chirag127/x-not-interested-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/x-not-interested-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/x-not-interested-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://x.com/*, https://www.x.com/*, https://twitter.com/*, https://www.twitter.com/*."
+          }
+        ],
+        "notes": "It clicks X's own Not interested menu items."
+      },
+      "details": {
+        "scriptFile": "x-not-interested.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-not-interested-userscript/main/x-not-interested.user.js"
+      }
+    },
+    {
+      "slug": "x-mass-unfollow",
+      "name": "X Mass Unfollow",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/x-mass-unfollow-userscript",
+      "summary": "Bulk-unfollow accounts on X from a reviewable dry-run queue: whitelist, protected/mutual skip rules, hard cap, 3 parallel workers against friendships/destroy.",
+      "path": "scripts/x-mass-unfollow",
+      "homepage": "https://github.com/chirag127/x-mass-unfollow-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/x-mass-unfollow-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/x-mass-unfollow-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "The accounts you follow",
+            "purpose": "Builds the dry-run queue. Kept only in the open page."
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Your settings, whitelist and limits",
+            "location": "The browser's localStorage for x.com or twitter.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Requests for your following list, and unfollow requests for the accounts you approve",
+            "recipient": "x.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://x.com/*, https://twitter.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "x-mass-unfollow.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-mass-unfollow-userscript/main/x-mass-unfollow.user.js"
+      }
+    },
+    {
+      "slug": "x-media-harvest",
+      "name": "X Media Harvest",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/x-media-harvest-userscript",
+      "summary": "Harvest every image and video URL from an X profile, thread or search into a deduped preview, verify the links, then export a URL list and JSON manifest.",
+      "path": "scripts/x-media-harvest",
+      "homepage": "https://github.com/chirag127/x-media-harvest-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/x-media-harvest-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/x-media-harvest-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Image and video addresses from the profile, thread or search you open",
+            "purpose": "Exported as a URL list or JSON file when you ask"
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Your settings, whitelist and limits",
+            "location": "The browser's localStorage for x.com or twitter.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Timeline and search requests for the page you harvest",
+            "recipient": "x.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          },
+          {
+            "data": "A check request for each media address",
+            "recipient": "X's media servers, without your cookies",
+            "purpose": "Verifies the links, only when you ask"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://x.com/*, https://twitter.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "x-media-harvest.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-media-harvest-userscript/main/x-media-harvest.user.js"
+      }
+    },
+    {
+      "slug": "x-thread-export",
+      "name": "X Thread Export",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/x-thread-export-userscript",
+      "summary": "Walk any X thread from a single tweet URL, preview every post, then export author/text/time/media URLs as clean Markdown and JSON using the page's own session.",
+      "path": "scripts/x-thread-export",
+      "homepage": "https://github.com/chirag127/x-thread-export-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/x-thread-export-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/x-thread-export-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Author, text, time and media addresses of the posts in the thread",
+            "purpose": "Exported as Markdown or JSON when you ask"
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Your settings, whitelist and limits",
+            "location": "The browser's localStorage for x.com or twitter.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Requests for the thread you choose",
+            "recipient": "x.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://x.com/*, https://twitter.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "x-thread-export.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-thread-export-userscript/main/x-thread-export.user.js"
+      }
+    },
+    {
+      "slug": "x-tweet-deleter",
+      "name": "X Tweet Deleter",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/x-tweet-deleter-userscript",
+      "summary": "Delete your own X posts by date range and keyword: scan your timeline into a dry-run list, confirm once, then delete 3 at a time with retry and a per-tweet log.",
+      "path": "scripts/x-tweet-deleter",
+      "homepage": "https://github.com/chirag127/x-tweet-deleter-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/x-tweet-deleter-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/x-tweet-deleter-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Your own posts in the date range and keywords you pick",
+            "purpose": "Builds the dry-run list. Kept only in the open page."
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Your settings, whitelist and limits",
+            "location": "The browser's localStorage for x.com or twitter.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Requests for your timeline, and delete requests for the posts you confirm",
+            "recipient": "x.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://x.com/*, https://twitter.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "x-tweet-deleter.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-tweet-deleter-userscript/main/x-tweet-deleter.user.js"
+      }
+    },
+    {
+      "slug": "youtube-copy-context",
+      "name": "YouTube — Copy Title + Channel + URL as markdown",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/youtube-copy-context-userscript",
+      "summary": "Ctrl+Shift+Y copies the current video as a markdown link with title, channel, and a timestamped URL. Shortcut remappable via menu.",
+      "path": "scripts/youtube-copy-context",
+      "homepage": "https://github.com/chirag127/youtube-copy-context-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/youtube-copy-context-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/youtube-copy-context-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your shortcut key",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/watch*, https://m.youtube.com/watch*."
+          },
+          {
+            "name": "GM_setClipboard",
+            "reason": "Copies text to your clipboard when you ask."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ],
+        "notes": "The video title, channel and address are copied to your clipboard when you press the shortcut."
+      },
+      "details": {
+        "scriptFile": "youtube-copy-context.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-copy-context-userscript/main/youtube-copy-context.user.js"
+      }
+    },
+    {
+      "slug": "youtube-hide-shorts",
+      "name": "YouTube — Hide Shorts everywhere",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/youtube-hide-shorts-userscript",
+      "summary": "Hides Shorts shelves + sidebar entry, and redirects /shorts/<id> to /watch?v=<id> so Shorts play as regular videos.",
+      "path": "scripts/youtube-hide-shorts",
+      "homepage": "https://github.com/chirag127/youtube-hide-shorts-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/youtube-hide-shorts-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/youtube-hide-shorts-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*, https://m.youtube.com/*."
+          },
+          {
+            "name": "GM_addStyle",
+            "reason": "Adds styles to the page."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "youtube-hide-shorts.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-hide-shorts-userscript/main/youtube-hide-shorts.user.js"
+      }
+    },
+    {
+      "slug": "youtube-no-autoplay",
+      "name": "YouTube — No autoplay + no end cards",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/youtube-no-autoplay-userscript",
+      "summary": "Kills autoplay, hides end-card overlays, and auto-dismisses the \"Video paused. Continue watching?\" modal. Stops YouTube from stealing your next hour.",
+      "path": "scripts/youtube-no-autoplay",
+      "homepage": "https://github.com/chirag127/youtube-no-autoplay-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/youtube-no-autoplay-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/youtube-no-autoplay-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings for this script",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*, https://m.youtube.com/*."
+          },
+          {
+            "name": "GM_addStyle",
+            "reason": "Adds styles to the page."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "youtube-no-autoplay.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-no-autoplay-userscript/main/youtube-no-autoplay.user.js"
+      }
+    },
+    {
+      "slug": "youtube-video-blocker",
+      "name": "YouTube — Video blocker",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/youtube-video-blocker-userscript",
+      "summary": "Block YouTube videos by channel name, handle or ID, title keyword or regex, and video ID. Hides matches on Home, Search, Subscriptions, the watch sidebar and Shorts shelves.",
+      "path": "scripts/youtube-video-blocker",
+      "homepage": "https://github.com/chirag127/youtube-video-blocker-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/youtube-video-blocker-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/youtube-video-blocker-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your block lists",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. Without a manager storage API it uses The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*, https://m.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_addValueChangeListener",
+            "reason": "Notices changes saved from other tabs."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "youtube-video-blocker.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-video-blocker-userscript/main/youtube-video-blocker.user.js"
+      }
+    },
+    {
+      "slug": "youtube-ai-companion",
+      "name": "YouTube AI Companion",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/youtube-ai-companion-userscript",
+      "summary": "Transcript-grounded summaries, chat, and reviewed AI segment suggestions.",
+      "path": "scripts/youtube-ai-companion",
+      "homepage": "https://github.com/chirag127/youtube-ai-companion-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/youtube-ai-companion-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/youtube-ai-companion-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "The video transcript and your questions",
+            "purpose": "Used for summaries, answers and segment suggestions"
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "AI provider list, optional API key per endpoint, category colours and the playback owner",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "The transcript, your question and the API key for that endpoint",
+            "recipient": "The AI providers you enable (default a local g4f server at localhost:1337). Fallback may send the same request to more than one enabled provider.",
+            "purpose": "Only after you tick the sharing consent box and pick an AI action"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: localhost, 127.0.0.1."
+          }
+        ],
+        "notes": "This script is a development preview."
+      },
+      "details": {
+        "scriptFile": "youtube-ai-companion.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-ai-companion-userscript/main/youtube-ai-companion.user.js"
+      }
+    },
+    {
+      "slug": "youtube-codec-info",
+      "name": "YouTube Codec Info Overlay",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/youtube-codec-info-userscript",
+      "summary": "Shows the active video codec, resolution, and decode status as an overlay on YouTube so you can verify H.264 is being used and see why the VM renders static. Diagnostic tool.",
+      "path": "scripts/youtube-codec-info",
+      "homepage": "https://github.com/chirag127/youtube-codec-info-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/youtube-codec-info-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/youtube-codec-info-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*, https://m.youtube.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "youtube-codec-info.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-codec-info-userscript/main/youtube-codec-info.user.js"
+      }
+    },
+    {
+      "slug": "youtube-force-h264",
+      "name": "YouTube Force H.264",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/youtube-force-h264-userscript",
+      "summary": "Forces YouTube to serve H.264 (AVC) instead of VP9/AV1 by hiding non-H.264 codec support from the player. No extension, no GPU needed — works in headless VMs.",
+      "path": "scripts/youtube-force-h264",
+      "homepage": "https://github.com/chirag127/youtube-force-h264-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/youtube-force-h264-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/youtube-force-h264-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*, https://m.youtube.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "youtube-force-h264.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-force-h264-userscript/main/youtube-force-h264.user.js"
+      }
+    },
+    {
+      "slug": "youtube-force-480p",
+      "name": "YouTube Force Max Resolution",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/youtube-force-480p-userscript",
+      "summary": "Caps YouTube video quality at 480p so the VM/software decoder never has to handle 1080p VP9/AV1 frames it cannot render. Works without a GPU.",
+      "path": "scripts/youtube-force-480p",
+      "homepage": "https://github.com/chirag127/youtube-force-480p-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/youtube-force-480p-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/youtube-force-480p-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*, https://m.youtube.com/*."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "youtube-force-480p.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-force-480p-userscript/main/youtube-force-480p.user.js"
+      }
+    },
+    {
+      "slug": "yt-highest-quality",
+      "name": "YouTube Highest Quality",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-highest-quality-userscript",
+      "summary": "Always play YouTube at the highest quality the video and connection allow. Sets the persistent player preference once, then keeps each new video at max as it loads. No menu clicking, no per-video babysitting.",
+      "path": "scripts/yt-highest-quality",
+      "homepage": "https://github.com/chirag127/yt-highest-quality-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-highest-quality-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-highest-quality-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "No data is kept.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          }
+        ],
+        "notes": "It picks the highest quality in YouTube's own settings menu. YouTube saves that choice as your account preference, as after a manual change."
+      },
+      "details": {
+        "scriptFile": "yt-highest-quality.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-highest-quality-userscript/main/yt-highest-quality.user.js"
+      }
+    },
+    {
+      "slug": "yt-multiselect",
+      "name": "YouTube Multiselect (API)",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-multiselect-userscript",
+      "summary": "Select videos with checkboxes on ANY YouTube page (search, playlist, subscriptions, channel, home) and bulk Save to Watch Later / playlist, queue, like, unlike, not interested, unsubscribe, hide watched, shift-range select, filter-select, export, copy, load entire page - powered by YouTube's InnerTube API. No per-video menu clicking.",
+      "path": "scripts/yt-multiselect",
+      "homepage": "https://github.com/chirag127/yt-multiselect-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-multiselect-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-multiselect-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your settings",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Save, like, unlike, not interested, unsubscribe and similar requests for the videos you select",
+            "recipient": "youtube.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ],
+        "notes": "Copy and export put the selected video addresses on your clipboard or in a CSV file you save."
+      },
+      "details": {
+        "scriptFile": "yt-multiselect.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-multiselect-userscript/main/yt-multiselect.user.js"
+      }
+    },
+    {
+      "slug": "yt-bookmarks",
+      "name": "YT Bookmarks",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-bookmarks-userscript",
+      "summary": "Named timestamps on any YouTube video, kept in synced storage. Click one to jump there, delete the ones you no longer need.",
+      "path": "scripts/yt-bookmarks",
+      "homepage": "https://github.com/chirag127/yt-bookmarks-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-bookmarks-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-bookmarks-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your named timestamps for each video",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          },
+          {
+            "data": "Shared YouTube script settings, including an AI endpoint, model and API key if you enter them",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "A test prompt and the API key you entered, only when you click Test connection",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Checks that the shared AI settings work"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          },
+          {
+            "name": "@require",
+            "reason": "Loads the shared YouTube core library: https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "yt-bookmarks.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-bookmarks-userscript/main/yt-bookmarks.user.js"
+      }
+    },
+    {
+      "slug": "yt-hotkeys",
+      "name": "YT Hotkeys",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-hotkeys-userscript",
+      "summary": "Six rebindable YouTube reaction and navigation shortcuts, with a legacy shortcut preset and one Settings menu.",
+      "path": "scripts/yt-hotkeys",
+      "homepage": "https://github.com/chirag127/yt-hotkeys-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-hotkeys-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-hotkeys-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Your key bindings and a start-up record",
+            "location": "The browser's localStorage for youtube.com, on your device"
+          },
+          {
+            "data": "Shared YouTube script settings, including an AI endpoint, model and API key if you enter them",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "A test prompt and the API key you entered, only when you click Test connection",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Checks that the shared AI settings work"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*, https://m.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          },
+          {
+            "name": "@require",
+            "reason": "Loads the shared YouTube core library: https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.2.0.js."
+          }
+        ],
+        "notes": "It clicks YouTube's own like, dislike and navigation buttons."
+      },
+      "details": {
+        "scriptFile": "yt-hotkeys.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-hotkeys-userscript/main/yt-hotkeys.user.js"
+      }
+    },
+    {
+      "slug": "yt-playlist-decay",
+      "name": "YT Playlist Decay",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-playlist-decay-userscript",
+      "summary": "Scores each playlist row for how likely you are to ever watch it — deep in the list, long, on a big playlist — and ranks the worst offenders. Read-only.",
+      "path": "scripts/yt-playlist-decay",
+      "homepage": "https://github.com/chirag127/yt-playlist-decay-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-playlist-decay-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-playlist-decay-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Shared YouTube script settings, including an AI endpoint, model and API key if you enter them",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "A test prompt and the API key you entered, only when you click Test connection",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Checks that the shared AI settings work"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          },
+          {
+            "name": "@require",
+            "reason": "Loads the shared YouTube core library: https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "yt-playlist-decay.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-decay-userscript/main/yt-playlist-decay.user.js"
+      }
+    },
+    {
+      "slug": "yt-playlist-filter",
+      "name": "YT Playlist Filter",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-playlist-filter-userscript",
+      "summary": "Live filter over playlist rows on /playlist and in the watch-page playlist panel. Escape clears.",
+      "path": "scripts/yt-playlist-filter",
+      "homepage": "https://github.com/chirag127/yt-playlist-filter-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-playlist-filter-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-playlist-filter-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Shared YouTube script settings, including an AI endpoint, model and API key if you enter them",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "A test prompt and the API key you entered, only when you click Test connection",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Checks that the shared AI settings work"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          },
+          {
+            "name": "@require",
+            "reason": "Loads the shared YouTube core library: https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "yt-playlist-filter.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-filter-userscript/main/yt-playlist-filter.user.js"
+      }
+    },
+    {
+      "slug": "yt-playlist-prune",
+      "name": "YT Playlist Prune",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-playlist-prune-userscript",
+      "summary": "Detect unavailable playlist rows and duplicate video IDs. Never removes anything.",
+      "path": "scripts/yt-playlist-prune",
+      "homepage": "https://github.com/chirag127/yt-playlist-prune-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-playlist-prune-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-playlist-prune-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Shared YouTube script settings, including an AI endpoint, model and API key if you enter them",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "A test prompt and the API key you entered, only when you click Test connection",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Checks that the shared AI settings work"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          },
+          {
+            "name": "@require",
+            "reason": "Loads the shared YouTube core library: https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "yt-playlist-prune.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-prune-userscript/main/yt-playlist-prune.user.js"
+      }
+    },
+    {
+      "slug": "yt-playlist-series-gap",
+      "name": "YT Playlist Series Gap",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-playlist-series-gap-userscript",
+      "summary": "Reads episode numbers from playlist titles and reports missing and duplicate episodes within each range.",
+      "path": "scripts/yt-playlist-series-gap",
+      "homepage": "https://github.com/chirag127/yt-playlist-series-gap-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-playlist-series-gap-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-playlist-series-gap-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Shared YouTube script settings, including an AI endpoint, model and API key if you enter them",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "A test prompt and the API key you entered, only when you click Test connection",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Checks that the shared AI settings work"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          },
+          {
+            "name": "@require",
+            "reason": "Loads the shared YouTube core library: https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "yt-playlist-series-gap.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-series-gap-userscript/main/yt-playlist-series-gap.user.js"
+      }
+    },
+    {
+      "slug": "yt-playlist-stats",
+      "name": "YT Playlist Stats",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-playlist-stats-userscript",
+      "summary": "Playlist duration totals, watch time at 1.25x/1.5x/2x, a finish-by clock time, channel mix, and an optional API deep scan.",
+      "path": "scripts/yt-playlist-stats",
+      "homepage": "https://github.com/chirag127/yt-playlist-stats-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-playlist-stats-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-playlist-stats-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Shared YouTube script settings, including an AI endpoint, model and API key if you enter them",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Playlist requests, only when you run the optional deep scan",
+            "recipient": "youtube.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          },
+          {
+            "data": "A test prompt and the API key you entered, only when you click Test connection",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Checks that the shared AI settings work"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          },
+          {
+            "name": "@require",
+            "reason": "Loads the shared YouTube core library: https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "yt-playlist-stats.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-stats-userscript/main/yt-playlist-stats.user.js"
+      }
+    },
+    {
+      "slug": "yt-queue-restore",
+      "name": "YT Queue Restore",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-queue-restore-userscript",
+      "summary": "A hover +Q button on feed and search video cards that adds the video to Watch Later in one click. Off by default.",
+      "path": "scripts/yt-queue-restore",
+      "homepage": "https://github.com/chirag127/yt-queue-restore-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-queue-restore-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-queue-restore-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Shared YouTube script settings, including an AI endpoint, model and API key if you enter them",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "An add-to-Watch-Later request for the video you click",
+            "recipient": "youtube.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          },
+          {
+            "data": "A test prompt and the API key you entered, only when you click Test connection",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Checks that the shared AI settings work"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          },
+          {
+            "name": "@require",
+            "reason": "Loads the shared YouTube core library: https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "yt-queue-restore.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-queue-restore-userscript/main/yt-queue-restore.user.js"
+      }
+    },
+    {
+      "slug": "yt-series-forge",
+      "name": "YT Series Forge",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/yt-series-forge-userscript",
+      "summary": "Builds quality-ranked series playlists with one final AI decision and explicit write confirmation; also reports missing and duplicate episode numbers in loaded playlist rows, read-only.",
+      "path": "scripts/yt-series-forge",
+      "homepage": "https://github.com/chirag127/yt-series-forge-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/yt-series-forge-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/yt-series-forge-userscript/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Forge settings and search queries, and an optional TMDB key",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          },
+          {
+            "data": "Shared YouTube script settings, including an AI endpoint, model and API key if you enter them",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "Search, channel and playlist requests, and playlist create and edit requests after you confirm a write",
+            "recipient": "youtube.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          },
+          {
+            "data": "The series name",
+            "recipient": "api.tvmaze.com and graphql.anilist.co",
+            "purpose": "Looks up the episode list"
+          },
+          {
+            "data": "The series name and your TMDB key",
+            "recipient": "api.themoviedb.org",
+            "purpose": "Optional third episode source, only when you enter a TMDB key"
+          },
+          {
+            "data": "Channel names and IDs, video IDs, titles, durations and view counts, and your API key",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Makes the final playlist plan, only when AI is set up"
+          },
+          {
+            "data": "A test prompt and the API key you entered, only when you click Test connection",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "Checks that the shared AI settings work"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: api.tvmaze.com, graphql.anilist.co, api.themoviedb.org, *. The wildcard lets it reach hosts you configure. Your manager may ask you first."
+          },
+          {
+            "name": "@require",
+            "reason": "Loads the shared YouTube core library: https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "yt-series-forge.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-series-forge-userscript/main/yt-series-forge.user.js"
+      }
+    },
+    {
+      "slug": "yt-core",
+      "name": "YouTube shared core (yt-core)",
+      "type": "library",
+      "repoUrl": "https://github.com/chirag127/userscripts",
+      "summary": "Shared library for the YouTube userscripts: synced storage, one AI key, InnerTube reads and writes, and small UI helpers. Load it with @require.",
+      "path": "lib/yt-core",
+      "license": "MIT",
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/userscripts/issues",
+        "dataCollected": [],
+        "dataStored": [
+          {
+            "data": "Settings under the 'ytk.' prefix, including an AI endpoint, model and API key if entered",
+            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers. A copy is also written to The browser's localStorage for youtube.com, on your device"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "InnerTube requests made for the script that loads it",
+            "recipient": "youtube.com, using your signed-in session",
+            "purpose": "Does the action you asked for, the same way the site does when you click"
+          },
+          {
+            "data": "Prompts from the script that loads it, and your API key",
+            "recipient": "The AI endpoint you set (default api.openai.com)",
+            "purpose": "AI features, only when an API key and model are set"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script.",
+        "permissions": [
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Deletes saved data it no longer needs."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends AI requests to the endpoint you set."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          }
+        ],
+        "notes": "The library runs only inside the scripts that load it. Those scripts must grant the same permissions."
+      },
+      "details": {
+        "language": "js",
+        "quickStart": "// @require https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js",
+        "requirements": [
+          "A userscript manager with GM_getValue, GM_setValue, GM_deleteValue, GM_xmlhttpRequest and GM_registerMenuCommand"
+        ]
+      }
+    }
+  ]
+}
