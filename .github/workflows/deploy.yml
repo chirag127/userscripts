@@ -1,8 +1,7 @@
 name: deploy
 
 on:
-  push:
-    branches: [main]
+  # Disabled on push 2026-12-09: site.yml now deploys the Starlight project site to this Pages project.
   workflow_dispatch: {}
 
 permissions:
