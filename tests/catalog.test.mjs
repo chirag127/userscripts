@@ -30,6 +30,15 @@ test('catalog includes every script, canonical install links, and shared footer'
   }
   assert.ok(index.includes('mailto:chirag@oriz.in'));
   assert.ok(index.includes('/x-not-interested-userscript/main/x-not-interested.user.js'));
+  assert.ok(index.includes('href="./install.html"'), 'catalog links to the install guide');
+  const install = read('dist/install.html');
+  assert.ok(install.includes('# Userscript install guide'), 'install page embeds docs/install-guide.md');
+  assert.ok(install.includes('class="hire-me wrap"'));
+  const installDom = new JSDOM(install);
+  for (const script of installDom.window.document.querySelectorAll('script:not([src]):not([type="text/markdown"])')) {
+    assert.doesNotThrow(() => new Script(script.textContent), 'install.html');
+  }
+  installDom.window.close();
   execFileSync(process.execPath, ['scripts/build-catalog.mjs'], { cwd:root });
   assert.equal(read('README.md'), before, 'catalog generation must be idempotent');
 });

@@ -52,7 +52,7 @@ The overlay sits at the bottom-left and does not block clicks, so you can click 
 
 The repository has two identical files. Install `youtube-codec-info.user.js` from the [install link](https://raw.githubusercontent.com/chirag127/youtube-codec-info-userscript/main/youtube-codec-info.user.js). The other file, `youtube-codec-info-userscript.user.js`, is a copy under an old name.
 
-For help setting up a userscript manager, see the [userscript install guide](https://github.com/chirag127/userscript-install-guide).
+For help setting up a userscript manager, see the [userscript install guide](https://chirag127.github.io/userscripts/install.html).
 
 ## Report a bug
 

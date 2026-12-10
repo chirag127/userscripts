@@ -8,7 +8,7 @@ description: Step-by-step install, the settings dialog, every sync option, and e
 ## Install
 
 1. Install a userscript manager. Follow the guide at
-   <https://github.com/chirag127/userscript-install-guide>.
+   <https://chirag127.github.io/userscripts/install.html>.
 2. Open
    <https://raw.githubusercontent.com/chirag127/top1000repos-hide-userscript/main/top1000repos-hide.user.js>.
 3. Confirm the install in your userscript manager.

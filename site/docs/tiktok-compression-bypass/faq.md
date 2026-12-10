@@ -51,4 +51,4 @@ No. It uses `@grant none`, so it runs with normal page privileges and no userscr
 
 ## Which userscript managers can I use?
 
-The project names ScriptCat, Tampermonkey and Violentmonkey. See the [install guide](https://github.com/chirag127/userscript-install-guide).
+The project names ScriptCat, Tampermonkey and Violentmonkey. See the [install guide](https://chirag127.github.io/userscripts/install.html).

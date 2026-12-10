@@ -17,6 +17,7 @@ This repo collects browser userscripts for YouTube, X, GitHub, and other sites, 
 - **Cloudflare catalog:** [userscripts-f41.pages.dev](https://userscripts-f41.pages.dev)
 - **GitHub Pages catalog:** [chirag127.github.io/userscripts](https://chirag127.github.io/userscripts/)
 - **Repo:** https://github.com/chirag127/userscripts
+- **Install guide:** [docs/install-guide.md](./docs/install-guide.md), also served as [install.html](https://chirag127.github.io/userscripts/install.html)
 - Each script lives in [`scripts/<name>/<name>.user.js`](./scripts/) with its own `README.md`
 
 ⭐ **If this is useful, please star the repo — it helps others find it.**
@@ -65,7 +66,7 @@ package.json                    # scripts: validate, build, lint
 
 ## Install a userscript
 
-1. Install a userscript manager: [ScriptCat](https://scriptcat.org/), [Tampermonkey](https://www.tampermonkey.net/), or [Violentmonkey](https://violentmonkey.github.io/)
+1. Install a userscript manager: [ScriptCat](https://scriptcat.org/), [Tampermonkey](https://www.tampermonkey.net/), or [Violentmonkey](https://violentmonkey.github.io/). The [install guide](./docs/install-guide.md) ([web page](https://chirag127.github.io/userscripts/install.html)) covers setup, updates, troubleshooting and writing your own script
 2. Open [the catalog](https://userscripts-f41.pages.dev) (or the table below) and click **install** next to any script
 3. Your manager prompts to install and will auto-update it from the script's independent repository
 
