@@ -47,9 +47,9 @@ The script makes no network requests of its own. It only opens a new tab to a mi
 
 On purpose. The shortcut is ignored while focus is in an input or textarea, so it does not fire while you type.
 
-## Why are there two .user.js files in the repo?
+## Which file do I install?
 
-`tiktok-india-unlock.user.js` and `tiktok-india-unlock-userscript.user.js` are identical copies. Install from the link in the README, which points to `tiktok-india-unlock.user.js`.
+Install `tiktok-india-unlock.user.js`, from the link in the README. It is the only script file in the repository.
 
 ## Is it free?
 

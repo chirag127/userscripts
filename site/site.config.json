@@ -264,7 +264,7 @@
       "name": "Anti-AdBlock Defeat",
       "type": "userscript",
       "repoUrl": "https://github.com/chirag127/antiadblock-defeat-userscript",
-      "summary": "Neutralizes \"turn off your adblocker\" warnings by injecting bait globals and removing blocking overlays. Runs at document-start so it lands before the site's anti-adblock check. No UI floater — settings open from the right-click context menu only.",
+      "summary": "Neutralizes \"turn off your adblocker\" warnings: pre-sets the flags adblock detectors read, plants bait globals and fake ad slots, removes blocking overlays and unfreezes page scrolling. Runs at document-start, before the site's check. No UI floater: settings and a per-site switch open from the right-click context menu only.",
       "path": "scripts/antiadblock-defeat",
       "homepage": "https://github.com/chirag127/antiadblock-defeat-userscript",
       "license": "MIT",
@@ -300,10 +300,13 @@
         "features": [
           "Runs at document-start, before most anti-adblock checks fire",
           "Plants bait globals (adblock, blockAds, adBlock, adblocker, adBlocker, adBlock_) as no-op functions when they are undefined",
-          "Adds a visible 1x1 fake ad element (#adblock-check) so size-based checks pass",
+          "Pre-sets detector flags such as canRunAds, adblockDetected, adBlockDetected and isAdBlockActive, and stubs adsbygoogle.push",
+          "Adds a 1x1 #adblock-check element and an off-screen 300x250 #ad-banner bait slot so size-based checks pass",
           "Removes block classes such as adblock-detected and blocked-by-adblock from <body> on DOMContentLoaded",
-          "Removes full-page adblock warning modals and overlays",
-          "Right-click menu toggles bait globals, class stripping, overlay hiding and all-sites mode",
+          "Removes named adblock modals, and removes looser adblock-named elements only when their text mentions adblockers and they cover the page",
+          "Undoes inline overflow and position scroll locks on <html> and <body> after it removes an overlay",
+          "Right-click menu with a per-site on/off switch plus toggles for bait globals, class stripping, overlay hiding and all-sites mode",
+          "On a site you switched off, the browser menu comes back; Alt+right-click opens the script menu to turn it back on",
           "Runs in the top frame only (@noframes) and in the page's main world (@grant none)"
         ]
       },
@@ -373,78 +376,6 @@
         ]
       },
       "docsDir": "site/docs/auto-reject-cookies"
-    },
-    {
-      "slug": "awswaf-auto-bypass",
-      "name": "AWS WAF Captcha Auto-Bypass",
-      "type": "userscript",
-      "repoUrl": "https://github.com/chirag127/awswaf-auto-bypass-userscript",
-      "summary": "Performs the AWS WAF \"press and hold\" gesture inside the captcha frame with pointer events, retrying until the token appears. ScriptCat switch, on by default, no solver API.",
-      "path": "scripts/awswaf-auto-bypass",
-      "homepage": "https://github.com/chirag127/awswaf-auto-bypass-userscript",
-      "license": "MIT",
-      "storeLinks": [
-        {
-          "store": "github",
-          "label": "Source on GitHub",
-          "url": "https://github.com/chirag127/awswaf-auto-bypass-userscript"
-        }
-      ],
-      "legal": {
-        "lastUpdated": "2026-12-09",
-        "contact": "https://github.com/chirag127/awswaf-auto-bypass-userscript/issues",
-        "dataCollected": [],
-        "dataStored": [
-          {
-            "data": "The on/off switch",
-            "location": "Your userscript manager's storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
-          }
-        ],
-        "dataSent": [],
-        "retention": "Saved data stays until you change it or remove the script.",
-        "permissions": [
-          {
-            "name": "Site access",
-            "reason": "Runs on *://*/*, https://*.captcha.awswaf.com/*, https://captcha.awswaf.com/*."
-          },
-          {
-            "name": "unsafeWindow",
-            "reason": "Reads and changes the page's own JavaScript objects, which the script needs to work."
-          },
-          {
-            "name": "GM_getValue",
-            "reason": "Reads its saved settings or data."
-          },
-          {
-            "name": "GM_setValue",
-            "reason": "Saves its settings or data."
-          },
-          {
-            "name": "GM_log",
-            "reason": "Writes debug messages to the userscript manager log."
-          },
-          {
-            "name": "CAT_registerMenuInput",
-            "reason": "Adds an on/off switch or a field in the ScriptCat menu."
-          }
-        ],
-        "notes": "It performs the press-and-hold gesture in the AWS WAF frame. The captcha then sends its token to that site, as after a manual try."
-      },
-      "details": {
-        "scriptFile": "awswaf-auto-bypass.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/awswaf-auto-bypass-userscript/main/awswaf-auto-bypass.user.js",
-        "features": [
-          "Finds the AWS WAF \"press and hold\" button or the .aws-waf-captcha-button element",
-          "Fires pointerover, pointerdown and pointerup at the button center",
-          "Makes at most 6 tries per page load, started every 2.5 seconds",
-          "Runs in captcha.awswaf.com frames and in any child frame that contains a hold button",
-          "Per-site switch, on by default, stored as on:<site>",
-          "ScriptCat menu entry \"Auto-bypass on <site>\" in the top frame; the page reloads after a change",
-          "Logs a note when a picture puzzle appears; puzzles stay manual",
-          "Falls back to window when unsafeWindow is missing and wraps GM_log in try/catch"
-        ]
-      },
-      "docsDir": "site/docs/awswaf-auto-bypass"
     },
     {
       "slug": "bot-signal-spoofer",
@@ -3720,6 +3651,116 @@
         ]
       },
       "docsDir": "site/docs/youtube-ai-companion"
+    },
+    {
+      "slug": "youtube-ai-navigator",
+      "name": "YouTube AI Navigator",
+      "type": "userscript",
+      "repoUrl": "https://github.com/chirag127/youtube-ai-navigator-userscript",
+      "summary": "AI summaries, key insights, FAQ, chat, comment analysis and smart segments with SponsorBlock for YouTube, in a full-page view that opens only from the menu or Alt+Shift+Y. Bring your own Gemini key or use a keyless provider.",
+      "path": "scripts/youtube-ai-navigator",
+      "homepage": "https://github.com/chirag127/youtube-ai-navigator-userscript",
+      "license": "MIT",
+      "storeLinks": [
+        {
+          "store": "github",
+          "label": "Source on GitHub",
+          "url": "https://github.com/chirag127/youtube-ai-navigator-userscript"
+        }
+      ],
+      "legal": {
+        "lastUpdated": "2026-12-11",
+        "contact": "https://github.com/chirag127/youtube-ai-navigator-userscript/issues",
+        "dataCollected": [
+          {
+            "data": "Video metadata, the transcript, comments and your questions",
+            "purpose": "Used for AI summaries, chat and segments"
+          }
+        ],
+        "dataStored": [
+          {
+            "data": "Settings, API keys, sharing consent, analysis history and the per-video cache",
+            "location": "Your userscript manager's GM storage on your device. Managers with sync, such as ScriptCat cloud sync, may copy it to your other browsers"
+          }
+        ],
+        "dataSent": [
+          {
+            "data": "The transcript, video metadata, comments and your questions",
+            "recipient": "The AI providers you enable: generativelanguage.googleapis.com (Gemini), text.pollinations.ai, the shared yt-core endpoint, a local g4f server at localhost and any custom endpoints. Fallback may send the same request to more than one enabled provider.",
+            "purpose": "Only after you tick the sharing consent box and start an AI action"
+          },
+          {
+            "data": "A 4-character SHA-256 prefix of the video ID",
+            "recipient": "sponsor.ajay.app (SponsorBlock and DeArrow)",
+            "purpose": "Looks up community segments and titles without sending the full video ID"
+          },
+          {
+            "data": "The video title or artist",
+            "recipient": "genius.com, wikidata.org, datamuse.com, musicbrainz.org, openlibrary.org, open-meteo.com and semanticscholar.org; themoviedb.org, igdb.com, newsdata.io and factchecktools.googleapis.com only when you save a key for them",
+            "purpose": "Reference context and lyrics"
+          },
+          {
+            "data": "The video audio stream",
+            "recipient": "Google Gemini",
+            "purpose": "Speech to text, only if you turn it on"
+          }
+        ],
+        "retention": "Saved data stays until you change it or remove the script; the cache expires after 24 hours.",
+        "permissions": [
+          {
+            "name": "Site access",
+            "reason": "Runs on https://www.youtube.com/* and https://m.youtube.com/*."
+          },
+          {
+            "name": "GM_getValue",
+            "reason": "Reads its saved settings or data."
+          },
+          {
+            "name": "GM_setValue",
+            "reason": "Saves its settings or data."
+          },
+          {
+            "name": "GM_deleteValue",
+            "reason": "Removes saved settings, history or cache entries."
+          },
+          {
+            "name": "GM_xmlhttpRequest",
+            "reason": "Sends network requests to the hosts listed under data sent."
+          },
+          {
+            "name": "GM_registerMenuCommand",
+            "reason": "Adds its commands to the userscript manager menu."
+          },
+          {
+            "name": "GM_getResourceText",
+            "reason": "Loads the bundled Basecoat CSS for its own view."
+          },
+          {
+            "name": "unsafeWindow",
+            "reason": "Reads YouTube's own player data."
+          },
+          {
+            "name": "@connect",
+            "reason": "Allowed request hosts: generativelanguage.googleapis.com, text.pollinations.ai, api.openai.com, localhost, 127.0.0.1, sponsor.ajay.app, genius.com, www.wikidata.org, api.datamuse.com, musicbrainz.org, api.themoviedb.org, api.igdb.com, newsdata.io, factchecktools.googleapis.com, api.semanticscholar.org, openlibrary.org, geocoding-api.open-meteo.com, api.open-meteo.com, googlevideo.com, plus * for custom endpoints."
+          }
+        ]
+      },
+      "details": {
+        "scriptFile": "youtube-ai-navigator.user.js",
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-ai-navigator-userscript/main/youtube-ai-navigator.user.js",
+        "features": [
+          "AI summary, key insights and FAQ with clickable [MM:SS] timestamps",
+          "Multi-turn chat grounded in the transcript, saved per video",
+          "Comment analysis with sentiment, spam and question labels",
+          "AI segments merged with SponsorBlock, with player markers, a title category label and opt-in per-category skip or speed-up",
+          "Transcript from caption tracks, the YouTube transcript panel, Genius lyrics or opt-in Gemini audio, plus VTT, SRT and JSON import",
+          "DeArrow community titles and reference APIs (Wikidata, Datamuse, MusicBrainz, OpenLibrary and more)",
+          "Searchable history and a per-video cache with JSON export and import",
+          "Gemini bring-your-own-key, shared yt-core settings, keyless Pollinations and a local g4f fallback",
+          "Nothing is injected on the page: it opens only from the manager menu or Alt+Shift+Y"
+        ]
+      },
+      "docsDir": "site/docs/youtube-ai-navigator"
     },
     {
       "slug": "youtube-codec-info",

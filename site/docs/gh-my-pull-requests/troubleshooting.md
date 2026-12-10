@@ -26,7 +26,7 @@ The script watches the page and adds the link back when it is missing. If it sta
 
 ## I see two buttons
 
-This should not happen. The script checks for the id `chirag-my-pull-requests-link` before adding a link. Check that you have not installed the script twice, for example once under each file name: `gh-my-pull-requests.user.js` and `gh-my-pull-requests-userscript.user.js`. Keep only `gh-my-pull-requests.user.js`.
+This should not happen. The script checks for the id `chirag-my-pull-requests-link` before adding a link. Check that you have not installed the script twice, for example an old copy under the former name `gh-my-pull-requests-userscript.user.js`. Keep only `gh-my-pull-requests.user.js`.
 
 ## The script does not update
 

@@ -65,15 +65,6 @@
       "archived": false
     },
     {
-      "slug": "awswaf-auto-bypass",
-      "path": "scripts/awswaf-auto-bypass",
-      "file": "awswaf-auto-bypass.user.js",
-      "repository": "https://github.com/chirag127/awswaf-auto-bypass-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
-    },
-    {
       "slug": "bot-signal-spoofer",
       "path": "scripts/bot-signal-spoofer",
       "file": "bot-signal-spoofer.user.js",
@@ -488,6 +479,15 @@
       "archived": true
     },
     {
+      "slug": "youtube-ai-navigator",
+      "path": "scripts/youtube-ai-navigator",
+      "file": "youtube-ai-navigator.user.js",
+      "repository": "https://github.com/chirag127/youtube-ai-navigator-userscript",
+      "branch": "main",
+      "reused": false,
+      "archived": false
+    },
+    {
       "slug": "youtube-codec-info",
       "path": "scripts/youtube-codec-info",
       "file": "youtube-codec-info.user.js",
@@ -718,6 +718,10 @@
     {
       "slug": "paywall-bypass",
       "replacement": "metered-paywall-reset"
+    },
+    {
+      "slug": "awswaf-auto-bypass",
+      "replacement": "captcha-auto-bypass"
     }
   ]
 }

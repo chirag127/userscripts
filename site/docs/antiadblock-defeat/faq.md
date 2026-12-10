@@ -19,7 +19,11 @@ There is none on the page. The script adds no floating button or panel. Right-cl
 
 ## Why did my normal right-click menu disappear?
 
-While the script is enabled, it takes over the right-click event on every page and shows its own menu instead. To get the browser menu back on a site, set `enabled` to `false` for that site. See the usage page for the console command.
+While the script is on for a site, it takes over the right-click event and shows its own menu instead. To get the browser menu back on that site, right-click and choose the first row, `On <site>: ON`. It switches the script off for that site (the `enabled` setting) and reloads the page.
+
+## How do I turn a site back on?
+
+On a site you switched off, a normal right-click shows the browser menu. Hold Alt and right-click to open the script menu, then choose `On <site>: OFF` to turn it back on.
 
 ## I changed a setting, but nothing happened. Why?
 
@@ -27,7 +31,7 @@ Settings apply on the next page load. Reload the page after you change one.
 
 ## Does the "All sites" toggle do anything?
 
-Not in version 1.0.1. The toggle is saved, but the scope check always returns true. The script runs on every site either way.
+Not in version 1.1.0. The toggle is saved, but the scope check always returns true. The script runs on every site either way.
 
 ## Are my settings shared across sites?
 
@@ -51,4 +55,4 @@ No. The script uses `@noframes`, so it runs only in the top-level page.
 
 ## How do I know it is running?
 
-Open the browser console. You should see `[Anti-AdBlock Defeat] planted bait globals + fake ad element`. In the console, `typeof window.adblock` should return `"function"`.
+Open the browser console. You should see `[Anti-AdBlock Defeat] planted bait globals + fake ad elements`. In the console, `typeof window.adblock` should return `"function"`.

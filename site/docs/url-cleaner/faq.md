@@ -51,4 +51,4 @@ No. You control it from the userscript manager menu.
 
 ## There are two script files. Which one should I install?
 
-Install `url-cleaner.user.js`. It is the main file. `web-url-cleaner-userscript.user.js` is a byte-identical copy kept for older installs. The landing page still points to the older name.
+Install `url-cleaner.user.js`. It is the main file. `web-url-cleaner-userscript.user.js` is a byte-identical legacy copy. Since version 0.1.1 both files update from `url-cleaner.user.js`, so older installs move to the main file on their next update.

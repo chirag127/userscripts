@@ -49,6 +49,6 @@ The project names ScriptCat, Tampermonkey and Violentmonkey.
 
 The `@updateURL` and `@downloadURL` headers point at the raw file on the `main` branch. Your manager checks there for new versions.
 
-## Why are there two script files in the repository?
+## Which file do I install?
 
-The script was renamed from `gh-my-pull-requests-userscript.user.js` to `gh-my-pull-requests.user.js`. The old name is kept as an identical copy. Install `gh-my-pull-requests.user.js`.
+Install `gh-my-pull-requests.user.js`. The script was renamed from `gh-my-pull-requests-userscript.user.js`, and the old copy has been removed from the repository.

@@ -51,6 +51,6 @@ The panel lists only the latest 250 rows, newest first. The exports and Copy inc
 
 No. Closing the panel keeps the rows in memory. Open it again with the chip or Alt+V and they are still there, until the page reloads.
 
-## Why are there two .user.js files in the repository?
+## Which file do I install?
 
-`li-viewed-capture.user.js` is the product and the install and update address. `li-viewed-capture-userscript.user.js` is a byte-identical copy. Install the first one.
+Install `li-viewed-capture.user.js`. It is the only script file in the repository and the install and update address.

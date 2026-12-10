@@ -27,10 +27,6 @@
 	path = scripts/auto-reject-cookies
 	url = https://github.com/chirag127/auto-reject-cookies-userscript.git
 	branch = main
-[submodule "scripts/awswaf-auto-bypass"]
-	path = scripts/awswaf-auto-bypass
-	url = https://github.com/chirag127/awswaf-auto-bypass-userscript.git
-	branch = main
 [submodule "scripts/bot-signal-spoofer"]
 	path = scripts/bot-signal-spoofer
 	url = https://github.com/chirag127/bot-signal-spoofer-userscript.git
@@ -294,4 +290,8 @@
 [submodule "scripts/youtube-video-blocker"]
 	path = scripts/youtube-video-blocker
 	url = https://github.com/chirag127/youtube-video-blocker-userscript.git
+	branch = main
+[submodule "scripts/youtube-ai-navigator"]
+	path = scripts/youtube-ai-navigator
+	url = https://github.com/chirag127/youtube-ai-navigator-userscript.git
 	branch = main
