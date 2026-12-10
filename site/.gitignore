@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.source/
+content/generated/
+data/generated/
+public/pagefind/
+public/news/
+public/llms.txt
+public/llms-full.txt
+public/robots.txt
+public/sitemap*.xml
+next-env.d.ts
+*.tsbuildinfo

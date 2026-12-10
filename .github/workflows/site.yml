@@ -1,15 +1,18 @@
-# Build the combined project site with chirag127/project-pages and deploy it to Cloudflare Pages.
-# Secrets and setup: docs/deploy.md in chirag127/project-pages.
+# Build the userscripts.oriz.in site (site/: Next.js 16 static export + Fumadocs + oriz-kit shell)
+# and deploy it to the existing Cloudflare Pages project "userscripts" (custom domain userscripts.oriz.in).
 name: Project site
 
 on:
   push:
     branches: [main]
     paths:
-      - site/site.config.json
-      - site/docs/**
-      - site/news/**
+      - site/**
       - scripts/**
+      - .github/workflows/site.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - site/**
       - .github/workflows/site.yml
   workflow_dispatch:
 
@@ -17,15 +20,52 @@ permissions:
   contents: read
   deployments: write
 
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   site:
-    uses: chirag127/project-pages/.github/workflows/deploy-site.yml@main
-    with:
-      project-name: userscripts
-      config: site/site.config.json
-      production-branch: main
-      # The userscript pages read each script's metadata from its submodule.
-      submodules: "true"
-    secrets:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Page dates come from git history; the userscript pages read each script from its submodule.
+          fetch-depth: 0
+          submodules: true
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: site/package.json
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: pnpm
+          cache-dependency-path: site/pnpm-lock.yaml
+
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm content
+        env:
+          # Read-only: GitHub releases for changelogs and open issues for roadmaps.
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
+      - run: pnpm build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Speed budget (300 KB gzip first-load JS per docs page)
+        run: pnpm check:budget
+
+      - name: Deploy to Cloudflare Pages
+        if: github.event_name != 'pull_request'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: pnpm dlx wrangler@4.173.0 pages deploy out --project-name=userscripts --branch=main --commit-hash=${{ github.sha }} --commit-dirty=true
