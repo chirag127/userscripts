@@ -1,21 +1,22 @@
-# AGENTS.md — userscripts
+# Userscripts collection
 
-Curated collection of atomic userscripts (`scripts/<name>/<name>.user.js`) plus the static catalog site deployed to `userscripts.oriz.in`.
+This repository maintains independently versioned userscripts and the static install catalog.
 
-## Commands
+## Development
 
-- `pnpm run validate` — validates `==UserScript==` headers (`node scripts/validate-userscripts.mjs`).
-- `pnpm run build` — builds the static catalog into `dist/` (`node scripts/build-catalog.mjs`).
-- `pnpm test` — runs JSDOM/Node tests (`node --test tests/`).
-- `pnpm run lint` — runs validation, tests, and syntax check on `scripts/build-catalog.mjs`.
+- `pnpm run validate` checks userscript metadata; `pnpm test` runs the Node test suite; `pnpm run build` regenerates the catalog; `pnpm run lint` combines metadata validation, tests, and catalog-builder syntax checking. These commands are defined in `package.json`.
+- Each registered `scripts/<name>/` repository owns its changes. Commit and push intended child changes before updating the collection gitlink, when publication is requested.
+- Use `.gitmodules` and `docs/script-repositories.json` to identify child repositories and canonical artifacts. Preserve configured fork submodules.
+- Regenerate catalog tables and `dist/` through the build rather than editing generated output.
 
-## Rules
+## UI and compatibility
 
-- Each `scripts/<name>/` is an independently maintained public repository registered in `.gitmodules` and `docs/script-repositories.json`. Commit and push child changes before updating the parent gitlink.
-- Initialize owned scripts with `git submodule update --init --jobs 8 -- scripts/`. Canonical artifacts come from the manifest; other root artifacts may be compatibility filenames.
-- Do not hand-edit generated catalog tables or `dist/` artifacts; regenerate via `pnpm run build`.
-- Preserve `.gitmodules` and `fork/` submodules as configured; verify `pnpm run lint` passes after script or build changes.
+- Do not inject floating launchers or unsolicited panels into publisher pages. Prefer the userscript manager menu, extension toolbar/menu, or an explicit keyboard shortcut unless an on-page control was requested.
+- Open tool interfaces only on explicit user action. Reading views should be full-page. Closing a tool view must restore the original page, focus, and scroll.
+- Preserve existing actions and free functionality. Adding a paid service, API-key requirement, or paid-model dependency to an existing free feature requires user approval.
+- Before installing an update, check menu/shortcut access, absence of unsolicited UI, responsive rendering, page restoration, and existing features. Use the normal installation approval flow; verify installed version, enabled state, and matching source/build. Distinguish automated tests from live-browser checks.
+- Read Aloud keeps free browser/OS speech and playback controls. Voice availability depends on the browser and OS; simulated speech tests do not verify audible playback.
 
-## OKF
+## Why these instructions remain
 
-Repository knowledge bundle: `C:/ws/okf/projects-userscripts.md`.
+The child-first Git sequence protects independent repository history. Generated-output ownership prevents catalog drift. Explicit UI entry points protect publisher pages and user focus. Free-feature and installation approval boundaries prevent unrequested cost or browser changes.
