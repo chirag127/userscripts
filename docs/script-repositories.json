@@ -38,15 +38,6 @@
       "archived": true
     },
     {
-      "slug": "anti-adblock-defuser",
-      "path": "scripts/anti-adblock-defuser",
-      "file": "anti-adblock-defuser.user.js",
-      "repository": "https://github.com/chirag127/anti-adblock-defuser-userscript",
-      "branch": "main",
-      "reused": false,
-      "archived": false
-    },
-    {
       "slug": "anti-hijack-guard",
       "path": "scripts/anti-hijack-guard",
       "file": "anti-hijack-guard.user.js",
@@ -261,15 +252,6 @@
       "branch": "main",
       "reused": false,
       "archived": false
-    },
-    {
-      "slug": "paywall-bypass",
-      "path": "scripts/paywall-bypass",
-      "file": "paywall-bypass.user.js",
-      "repository": "https://github.com/chirag127/paywall-bypass-userscript",
-      "branch": "main",
-      "reused": true,
-      "archived": true
     },
     {
       "slug": "per-site-scratchpad",
@@ -728,6 +710,14 @@
     {
       "slug": "turnstile-auto-bypass",
       "replacement": "captcha-auto-bypass"
+    },
+    {
+      "slug": "anti-adblock-defuser",
+      "replacement": "antiadblock-defeat"
+    },
+    {
+      "slug": "paywall-bypass",
+      "replacement": "metered-paywall-reset"
     }
   ]
 }

@@ -107,10 +107,6 @@
 	path = scripts/open-links-in-selection
 	url = https://github.com/chirag127/open-links-in-selection-userscript.git
 	branch = main
-[submodule "scripts/paywall-bypass"]
-	path = scripts/paywall-bypass
-	url = https://github.com/chirag127/paywall-bypass-userscript.git
-	branch = main
 [submodule "scripts/per-site-scratchpad"]
 	path = scripts/per-site-scratchpad
 	url = https://github.com/chirag127/per-site-scratchpad-userscript.git
@@ -290,10 +286,6 @@
 [submodule "scripts/antiadblock-defeat"]
 	path = scripts/antiadblock-defeat
 	url = https://github.com/chirag127/antiadblock-defeat-userscript.git
-	branch = main
-[submodule "scripts/anti-adblock-defuser"]
-	path = scripts/anti-adblock-defuser
-	url = https://github.com/chirag127/anti-adblock-defuser-userscript.git
 	branch = main
 [submodule "scripts/captcha-auto-bypass"]
 	path = scripts/captcha-auto-bypass
