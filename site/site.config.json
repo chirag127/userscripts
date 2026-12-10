@@ -4,7 +4,8 @@
     "title": "Userscripts",
     "description": "Small, single-purpose browser userscripts for YouTube, X, GitHub and other sites. Each one has install steps, supported sites and a privacy policy.",
     "url": "https://userscripts.oriz.in",
-    "repoUrl": "https://github.com/chirag127/userscripts"
+    "repoUrl": "https://github.com/chirag127/userscripts",
+    "newsDir": "site/news"
   },
   "projects": [
     {
@@ -45,8 +46,18 @@
       },
       "details": {
         "scriptFile": "account-selfbot.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/account-selfbot-userscript/main/account-selfbot.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/account-selfbot-userscript/main/account-selfbot.user.js",
+        "features": [
+          "Bulk delete own messages in the current Discord channel",
+          "Bulk unfollow Discord channels",
+          "Bulk unfollow accounts on X / Twitter",
+          "Dry-run mode on by default; reports counts without acting",
+          "Configurable delay between actions (default 2000 ms, minimum 500 ms) plus 0-499 ms random jitter",
+          "Per-session action cap (default 50, maximum 500)",
+          "Settings and actions open only from a right-click menu on Discord or X; no floating UI"
+        ]
+      },
+      "docsDir": "site/docs/account-selfbot"
     },
     {
       "slug": "add-code-copy-buttons",
@@ -102,8 +113,18 @@
       },
       "details": {
         "scriptFile": "add-code-copy-buttons.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/add-code-copy-buttons-userscript/main/add-code-copy-buttons.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/add-code-copy-buttons-userscript/main/add-code-copy-buttons.user.js",
+        "features": [
+          "Adds a top-right \"copy\" button to each code block",
+          "Finds blocks matching pre code, pre.prettyprint and div.highlight pre",
+          "One click copies the block's innerText with GM_setClipboard",
+          "Button shows \"copied\" for 1 second after a click",
+          "MutationObserver catches code blocks rendered later on single-page apps",
+          "Leaves the page layout alone when a block is already positioned",
+          "Runs at document-idle on all http and https pages"
+        ]
+      },
+      "docsDir": "site/docs/add-code-copy-buttons"
     },
     {
       "slug": "ai-chat-auto-continue",
@@ -155,8 +176,16 @@
       },
       "details": {
         "scriptFile": "ai-chat-auto-continue.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/ai-chat-auto-continue-userscript/main/ai-chat-auto-continue.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/ai-chat-auto-continue-userscript/main/ai-chat-auto-continue.user.js",
+        "features": [
+          "Works on chatgpt.com, chat.openai.com, claude.ai and gemini.google.com",
+          "Finds the button by its text (Continue, Continue generating, Keep going), not by CSS classes",
+          "3 second cooldown between clicks to prevent runaway loops",
+          "Toggle setting persists across reloads",
+          "Single file, no build step"
+        ]
+      },
+      "docsDir": "site/docs/ai-chat-auto-continue"
     },
     {
       "slug": "altcha-auto-bypass",
@@ -216,8 +245,19 @@
       },
       "details": {
         "scriptFile": "altcha-auto-bypass.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/altcha-auto-bypass-userscript/main/altcha-auto-bypass.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/altcha-auto-bypass-userscript/main/altcha-auto-bypass.user.js",
+        "features": [
+          "Detects <altcha-widget> elements on any page",
+          "Calls the widget's own verify() method to start the local proof-of-work",
+          "Clicks the checkbox or button inside the widget's shadow root",
+          "Waits for a value in input[name=\"altcha\"] or input[name=\"altcha-payload\"] to confirm it is solved",
+          "Bounded retries: up to 12 attempts, first after 600 ms, then every 2 s",
+          "MutationObserver starts it when a widget appears after page load",
+          "Per-site on/off switch, on by default, in the ScriptCat menu",
+          "Runs in the top frame only and does nothing on pages without a widget"
+        ]
+      },
+      "docsDir": "site/docs/altcha-auto-bypass"
     },
     {
       "slug": "antiadblock-defeat",
@@ -256,8 +296,18 @@
       },
       "details": {
         "scriptFile": "antiadblock-defeat.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/antiadblock-defeat-userscript/main/antiadblock-defeat.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/antiadblock-defeat-userscript/main/antiadblock-defeat.user.js",
+        "features": [
+          "Runs at document-start, before most anti-adblock checks fire",
+          "Plants bait globals (adblock, blockAds, adBlock, adblocker, adBlocker, adBlock_) as no-op functions when they are undefined",
+          "Adds a visible 1x1 fake ad element (#adblock-check) so size-based checks pass",
+          "Removes block classes such as adblock-detected and blocked-by-adblock from <body> on DOMContentLoaded",
+          "Removes full-page adblock warning modals and overlays",
+          "Right-click menu toggles bait globals, class stripping, overlay hiding and all-sites mode",
+          "Runs in the top frame only (@noframes) and in the page's main world (@grant none)"
+        ]
+      },
+      "docsDir": "site/docs/antiadblock-defeat"
     },
     {
       "slug": "anti-adblock-defuser",
@@ -316,8 +366,16 @@
       },
       "details": {
         "scriptFile": "anti-adblock-defuser.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/anti-adblock-defuser-userscript/main/anti-adblock-defuser.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/anti-adblock-defuser-userscript/main/anti-adblock-defuser.user.js",
+        "features": [
+          "Pre-sets detector globals: canRunAds, canRunAdsAsync, adblockDetected, adBlockDetected, isAdBlockActive",
+          "Replaces adsbygoogle.push with a no-op",
+          "Inserts an off-screen 300x250 bait ad slot (#ad-banner, .adsbox) for size-measuring detectors",
+          "Clears inline overflow: hidden and position: fixed on html and body to restore scrolling",
+          "Per-site on/off switch in the ScriptCat menu, on by default"
+        ]
+      },
+      "docsDir": "site/docs/anti-adblock-defuser"
     },
     {
       "slug": "auto-reject-cookies",
@@ -369,8 +427,20 @@
       },
       "details": {
         "scriptFile": "auto-reject-cookies.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/auto-reject-cookies-userscript/main/auto-reject-cookies.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/auto-reject-cookies-userscript/main/auto-reject-cookies.user.js",
+        "features": [
+          "Clicks reject-all buttons on cookie consent banners automatically",
+          "Vendor selectors for OneTrust, Cookiebot, TrustArc, Osano and Didomi",
+          "Generic fallbacks: id containing \"reject\", aria-label with \"reject\" or \"decline\"",
+          "Text fallback for \"Reject all\", \"Decline all\", \"Only necessary\" and \"Reject non-essential\"",
+          "Clicks only visible elements",
+          "Retries every 500 ms for about 5 seconds to catch banners that load late",
+          "On/off kill switch in the userscript manager menu",
+          "Runs on all sites, with no build step and no dependencies",
+          "Auto-updates through the userscript manager when the version is bumped"
+        ]
+      },
+      "docsDir": "site/docs/auto-reject-cookies"
     },
     {
       "slug": "awswaf-auto-bypass",
@@ -430,8 +500,19 @@
       },
       "details": {
         "scriptFile": "awswaf-auto-bypass.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/awswaf-auto-bypass-userscript/main/awswaf-auto-bypass.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/awswaf-auto-bypass-userscript/main/awswaf-auto-bypass.user.js",
+        "features": [
+          "Finds the AWS WAF \"press and hold\" button or the .aws-waf-captcha-button element",
+          "Fires pointerover, pointerdown and pointerup at the button center",
+          "Makes at most 6 tries per page load, started every 2.5 seconds",
+          "Runs in captcha.awswaf.com frames and in any child frame that contains a hold button",
+          "Per-site switch, on by default, stored as on:<site>",
+          "ScriptCat menu entry \"Auto-bypass on <site>\" in the top frame; the page reloads after a change",
+          "Logs a note when a picture puzzle appears; puzzles stay manual",
+          "Falls back to window when unsafeWindow is missing and wraps GM_log in try/catch"
+        ]
+      },
+      "docsDir": "site/docs/awswaf-auto-bypass"
     },
     {
       "slug": "bot-signal-spoofer",
@@ -490,8 +571,19 @@
       },
       "details": {
         "scriptFile": "bot-signal-spoofer.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/bot-signal-spoofer-userscript/main/bot-signal-spoofer.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/bot-signal-spoofer-userscript/main/bot-signal-spoofer.user.js",
+        "features": [
+          "Sets navigator.webdriver to false",
+          "Adds 3 PDF viewer plugins when navigator.plugins is empty",
+          "Adds a window.chrome runtime stub when it is missing",
+          "Sets hardwareConcurrency and deviceMemory to 8 when missing or low",
+          "Answers permissions.query for notifications with the real permission",
+          "Replaces SwiftShader WebGL vendor and renderer strings with Intel values",
+          "Deletes __driver_evaluate and similar driver properties from document",
+          "Per-site on/off switch in the ScriptCat menu, on by default"
+        ]
+      },
+      "docsDir": "site/docs/bot-signal-spoofer"
     },
     {
       "slug": "captcha-auto-bypass",
@@ -587,8 +679,22 @@
       },
       "details": {
         "scriptFile": "captcha-auto-bypass.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/captcha-auto-bypass-userscript/main/captcha-auto-bypass.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/captcha-auto-bypass-userscript/main/captcha-auto-bypass.user.js",
+        "features": [
+          "Cloudflare Turnstile: clicks the checkbox inside closed shadow roots and calls turnstile.execute()",
+          "Reloads stuck Cloudflare 'Just a moment' pages, at most 3 times per 10 minutes",
+          "reCAPTCHA: ticks the anchor checkbox and calls grecaptcha.execute()",
+          "hCaptcha: ticks the frame checkbox and calls hcaptcha.execute()",
+          "Arkose FunCaptcha: presses Begin/Verify and fires token change events (image puzzles still need a human)",
+          "GeeTest slider: drags the slider with eased, jittered pointer steps",
+          "Optional AI vision solver for text/math CAPTCHAs, reCAPTCHA grids and hCaptcha text, using your own OpenAI-compatible key",
+          "Optional relay to 2captcha with your own key",
+          "Every module is a userscript menu toggle, on by default; AI auto-solve is off by default",
+          "Per-site switches: auto-bypass (on) and auto-submit after the token arrives (off)",
+          "Replaces eight older captcha userscripts"
+        ]
+      },
+      "docsDir": "site/docs/captcha-auto-bypass"
     },
     {
       "slug": "copy-email-links",
@@ -640,8 +746,21 @@
       },
       "details": {
         "scriptFile": "copy-email-links.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/copy-email-links-userscript/main/copy-email-links.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/copy-email-links-userscript/main/copy-email-links.user.js",
+        "features": [
+          "Copies the address of any clicked mailto: link to the clipboard",
+          "Stops the default mail client from opening",
+          "Ctrl, Cmd, Shift or Alt click keeps the browser default mailto behavior",
+          "Strips ?subject= and ?body= so only the bare address is copied (can be turned off)",
+          "Handles links with nested elements and percent-encoded addresses",
+          "Dark or light toast theme",
+          "Settings toggled from the userscript manager menu and kept across page loads",
+          "Clipboard API with a textarea and execCommand fallback",
+          "Works in Tampermonkey, Violentmonkey and ScriptCat",
+          "Auto-updates through @updateURL"
+        ]
+      },
+      "docsDir": "site/docs/copy-email-links"
     },
     {
       "slug": "copy-highlighted-links",
@@ -684,7 +803,18 @@
       },
       "details": {
         "scriptFile": "copy-highlighted-links.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/copy-highlighted-links-userscript/main/copy-highlighted-links.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/copy-highlighted-links-userscript/main/copy-highlighted-links.user.js",
+        "features": [
+          "Copies <a href> links that intersect the current selection",
+          "Detects plain-text http://, https:// and bare www. URLs in the selected text",
+          "Adds https:// to bare www. URLs",
+          "Skips javascript:, mailto: and tel: links",
+          "Handles multi-range selections and selections inside a single link",
+          "Clipboard write tries GM_setClipboard, then navigator.clipboard, then execCommand('copy')",
+          "Runs from the userscript manager menu with access key c",
+          "Works in Tampermonkey, Violentmonkey and ScriptCat",
+          "No settings, no build step, single file"
+        ]
       }
     },
     {
@@ -730,7 +860,19 @@
       },
       "details": {
         "scriptFile": "coupon-stack.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/coupon-stack-userscript/main/coupon-stack.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/coupon-stack-userscript/main/coupon-stack.user.js",
+        "features": [
+          "Detects promo, coupon, voucher and referral fields on any page",
+          "Dry run lists the planned codes and slot count with no page change",
+          "Apply best tries up to 8 codes in slot 1 and stops at the first confirmed one",
+          "Stack pair applies a different-tier code to a second promo slot when the page has one",
+          "Success is read only from visible page text; otherwise it asks you to verify the total",
+          "Code tiers: gray new-customer-only, amber retailer promo, blue referral",
+          "Copy top copies the first pool code to the clipboard",
+          "Alt+H toggles the panel and is ignored while typing in a field",
+          "Works with React and Vue fields through the native value setter",
+          "Single file, no dependencies, @grant none"
+        ]
       }
     },
     {
@@ -770,8 +912,22 @@
       },
       "details": {
         "scriptFile": "fake-filler.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/fake-filler-userscript/main/fake-filler.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/fake-filler-userscript/main/fake-filler.user.js",
+        "features": [
+          "Fill all inputs, textareas and selects on a page in one action",
+          "Userscript menu entry: Fill forms with fake data",
+          "Type-aware values for email, tel, url, number, range, date, month, week, time, datetime-local, color and password",
+          "Number and range values respect min and max",
+          "Name, id, autocomplete, placeholder and aria-label hints pick sensible text (names, phone, zip, city, address, company, username, URL, message)",
+          "Random non-empty option for select elements",
+          "Checkboxes checked at random; exactly one radio checked per name group",
+          "Skips hidden, disabled, readonly, invisible, submit, button, reset, file and image inputs",
+          "Fires input and change events so React, Vue and Angular see the values",
+          "Short toast reports how many fields were filled",
+          "No settings and no build step; data lists are constants in the script"
+        ]
+      },
+      "docsDir": "site/docs/fake-filler"
     },
     {
       "slug": "reddit-force-old",
@@ -822,7 +978,14 @@
       },
       "details": {
         "scriptFile": "reddit-force-old.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/reddit-force-old-userscript/main/reddit-force-old.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/reddit-force-old-userscript/main/reddit-force-old.user.js",
+        "features": [
+          "Redirects www.reddit.com, sh.reddit.com and reddit.com to old.reddit.com",
+          "Runs at document-start, before new Reddit loads",
+          "Menu command 'Toggle force-old' shows the current ON or OFF state",
+          "Toggle state is saved per browser with GM_setValue",
+          "Auto-updates from raw GitHub through the userscript manager"
+        ]
       }
     },
     {
@@ -873,8 +1036,18 @@
       },
       "details": {
         "scriptFile": "gh-bulk-unfollow.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/gh-bulk-unfollow-userscript/main/gh-bulk-unfollow.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/gh-bulk-unfollow-userscript/main/gh-bulk-unfollow.user.js",
+        "features": [
+          "Dry-run queue first; nothing is unfollowed until you confirm once",
+          "Per-run cap (default 50, hard limit 500)",
+          "Whitelist of logins that are never selected",
+          "Untick any row to keep that account; All and None buttons",
+          "Live per-row status and a timestamped log; failures are never silent",
+          "Alt+Shift+F shows or hides the panel, ignored while typing",
+          "Panel can be dragged, resized and collapsed to a chip"
+        ]
+      },
+      "docsDir": "site/docs/gh-bulk-unfollow"
     },
     {
       "slug": "gh-my-issues",
@@ -908,8 +1081,16 @@
       },
       "details": {
         "scriptFile": "gh-my-issues.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/gh-my-issues-userscript/main/gh-my-issues.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/gh-my-issues-userscript/main/gh-my-issues.user.js",
+        "features": [
+          "One My issues link in GitHub's top navigation on every github.com page",
+          "Opens https://github.com/issues, GitHub's own list of issues involving your account",
+          "Falls back through .AppHeader-nav, nav[aria-label=\"Global\"] and header nav to find the header",
+          "Re-attaches after GitHub's client-side navigation using a MutationObserver",
+          "No settings, no permissions (@grant none), no external requests"
+        ]
+      },
+      "docsDir": "site/docs/gh-my-issues"
     },
     {
       "slug": "gh-my-pull-requests",
@@ -943,8 +1124,15 @@
       },
       "details": {
         "scriptFile": "gh-my-pull-requests.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/gh-my-pull-requests-userscript/main/gh-my-pull-requests.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/gh-my-pull-requests-userscript/main/gh-my-pull-requests.user.js",
+        "features": [
+          "One My pull requests link in GitHub's top navigation",
+          "Opens https://github.com/pulls, GitHub's built-in pull request list",
+          "Re-attaches after GitHub client-side navigation via a MutationObserver",
+          "No settings, no permissions (@grant none), no external requests"
+        ]
+      },
+      "docsDir": "site/docs/gh-my-pull-requests"
     },
     {
       "slug": "greasyfork-plus",
@@ -1012,7 +1200,21 @@
       },
       "details": {
         "scriptFile": "greasyfork-plus.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/greasyfork-plus-userscript/main/greasyfork-plus.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/greasyfork-plus-userscript/main/greasyfork-plus.user.js",
+        "features": [
+          "Copy the whole script source to the clipboard, with a line count",
+          "Download the script source as a .user.js file",
+          "Line diff of the current source against a pasted version",
+          "Go to a line in the code view",
+          "Line count shown on the script code page",
+          "Instant filter on listing and search pages (name, author, description, stats)",
+          "Sort listings by name, installs or rating",
+          "\"visited\" badge on scripts you have opened before, stored locally",
+          "Live \"n of m\" result count on listings",
+          "Author page summary: script count, total installs and average rating",
+          "Read-only: never votes, installs, flags or edits anything",
+          "Works on greasyfork.org, sleazyfork.org and greasyfork.org.cn"
+        ]
       }
     },
     {
@@ -1063,8 +1265,19 @@
       },
       "details": {
         "scriptFile": "ig-reel-downloader.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/ig-reel-downloader-userscript/main/ig-reel-downloader.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/ig-reel-downloader-userscript/main/ig-reel-downloader.user.js",
+        "features": [
+          "Automatically detects /p/, /reel/, /reels/, and /tv/ routes during Instagram SPA navigation",
+          "Decodes Instagram shortcodes to numeric media IDs locally using BigInt base64url conversion",
+          "Queries Instagram's /api/v1/media/<id>/info/ endpoint for single posts, reels, and carousels",
+          "Lists each media item with 1-based carousel index, type (video or image), and pixel dimensions",
+          "Selects the highest-resolution image candidate or primary MP4 video version per item",
+          "Copies a single URL, all URLs, or full sidecar JSON to the clipboard with a textarea fallback",
+          "Downloads individual files or all media plus an attribution sidecar JSON (author, caption, timestamp, URLs)",
+          "Provides a draggable, resizable, collapsible panel with Alt+D to download all and Esc to hide"
+        ]
+      },
+      "docsDir": "site/docs/ig-reel-downloader"
     },
     {
       "slug": "ig-story-viewer",
@@ -1119,8 +1332,21 @@
       },
       "details": {
         "scriptFile": "ig-story-viewer.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/ig-story-viewer-userscript/main/ig-story-viewer.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/ig-story-viewer-userscript/main/ig-story-viewer.user.js",
+        "features": [
+          "Resolves a username to a user id through the web_profile_info API",
+          "Fetches the active reel through reels_media, with a reels_tray fallback",
+          "Tray of story items with timestamps and video badges",
+          "Full-screen viewer with previous and next buttons and a progress bar",
+          "Keyboard navigation: Left or J for previous, Right, K or Space for next, D to download, Esc to close",
+          "Per-item download and Download all, blob first with a new-tab fallback",
+          "Optional mark-as-seen, off by default and reset on reload",
+          "Pre-fills the username from profile and /stories/ URLs",
+          "Opens a story automatically on /stories/<user>/ URLs",
+          "Draggable, collapsible panel that can be hidden to a small chip"
+        ]
+      },
+      "docsDir": "site/docs/ig-story-viewer"
     },
     {
       "slug": "ig-unfollow-nonfollowers",
@@ -1178,8 +1404,19 @@
       },
       "details": {
         "scriptFile": "ig-unfollow-nonfollowers.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/ig-unfollow-nonfollowers-userscript/main/ig-unfollow-nonfollowers.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/ig-unfollow-nonfollowers-userscript/main/ig-unfollow-nonfollowers.user.js",
+        "features": [
+          "Pages your following and followers lists through Instagram's friendships API and diffs them locally",
+          "Table of accounts that do not follow you back, with per-row checkboxes",
+          "Persistent whitelist of usernames that are never unfollowed",
+          "One confirm() dialog gates the real unfollow run",
+          "Hard cap per run (default 50, input range 1-500)",
+          "3 concurrent workers with 150-400 ms jitter between requests",
+          "Back-off of 15-25 s on HTTP 429 or 5xx, 2 tries per request",
+          "Pause and Stop controls with a live per-account log and progress bar"
+        ]
+      },
+      "docsDir": "site/docs/ig-unfollow-nonfollowers"
     },
     {
       "slug": "link-klipper",
@@ -1230,8 +1467,22 @@
       },
       "details": {
         "scriptFile": "link-klipper.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/link-klipper-userscript/main/link-klipper.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/link-klipper-userscript/main/link-klipper.user.js",
+        "features": [
+          "Extract all links on a page and download them as a CSV file (url, text, title, type, hostname)",
+          "Copy all extracted URLs to the clipboard, one per line",
+          "Extract links only from the current text selection and copy them",
+          "Captures standalone <img src> URLs and anchors that wrap images (image-link)",
+          "Classifies rows as link, image-link, image, mailto, tel, javascript or anchor",
+          "Hotkey Ctrl+Shift+K (Cmd+Shift+K on Mac) downloads the CSV; skipped while typing in inputs, textareas or contenteditable",
+          "Menu toggles for image capture and for filtering mailto/tel/javascript/hash URLs (in memory, reset on reload)",
+          "Exact-URL de-duplication on by default",
+          "Optional CSS background-image capture via the SETTINGS object (off by default)",
+          "Uses GM_download when available, with a Blob plus UTF-8 BOM fallback for Excel",
+          "Devtools helpers on window.__linkKlipper: csv(), copy(), copyFromSelection(), collect(root), settings"
+        ]
+      },
+      "docsDir": "site/docs/link-klipper"
     },
     {
       "slug": "li-connection-export",
@@ -1276,7 +1527,15 @@
       },
       "details": {
         "scriptFile": "li-connection-export.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/li-connection-export-userscript/main/li-connection-export.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/li-connection-export-userscript/main/li-connection-export.user.js",
+        "features": [
+          "Export connections to CSV (name, headline, url)",
+          "Export connections to JSON (id, name, headline, url)",
+          "Copy all profile URLs to the clipboard",
+          "Pages the Voyager connections API 40 rows per request",
+          "DOM fallback that scrolls the page and reads profile cards",
+          "Draggable panel; single file with no build and no dependencies"
+        ]
       }
     },
     {
@@ -1316,8 +1575,17 @@
       },
       "details": {
         "scriptFile": "li-viewed-capture.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/li-viewed-capture-userscript/main/li-viewed-capture.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/li-viewed-capture-userscript/main/li-viewed-capture.user.js",
+        "features": [
+          "Runs only on the LinkedIn profile-views page",
+          "Collects each /in/ profile link once, deduped by URL without query string",
+          "Reads viewer name and up to two detail lines from the rendered card",
+          "Export to profile-views.csv",
+          "Export to profile-views.json",
+          "Copy all profile URLs to the clipboard"
+        ]
+      },
+      "docsDir": "site/docs/li-viewed-capture"
     },
     {
       "slug": "li-withdraw-invites",
@@ -1352,8 +1620,19 @@
       },
       "details": {
         "scriptFile": "li-withdraw-invites.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/li-withdraw-invites-userscript/main/li-withdraw-invites.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/li-withdraw-invites-userscript/main/li-withdraw-invites.user.js",
+        "features": [
+          "Bulk withdraw of pending sent invitations on linkedin.com/mynetwork pages",
+          "Dry run that lists every invite as 'would withdraw' before any change",
+          "Single confirm() dialog before any account write",
+          "Accepts LinkedIn's Withdraw confirmation dialog automatically",
+          "Per-invite status log (queued, withdrawn, gone)",
+          "Live invite count and status line",
+          "Alt+W ignored while typing in inputs or textareas",
+          "No build, no dependencies, @grant none"
+        ]
+      },
+      "docsDir": "site/docs/li-withdraw-invites"
     },
     {
       "slug": "metered-paywall-reset",
@@ -1399,8 +1678,20 @@
       },
       "details": {
         "scriptFile": "metered-paywall-reset.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/metered-paywall-reset-userscript/main/metered-paywall-reset.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/metered-paywall-reset-userscript/main/metered-paywall-reset.user.js",
+        "features": [
+          "Reads the article text from the page's JSON-LD articleBody (Article, NewsArticle, BlogPosting and related types, over 200 characters)",
+          "Fetches same-origin AMP copies (?amp=1 or &amp=1, /amp, ?outputType=amp) without cookies and extracts the body",
+          "Opens the amp. host in a new tab when no same-origin AMP copy answers",
+          "Archive fallback opens archive.ph newest, the Wayback Machine and an archive.ph search in new tabs",
+          "Reset meter deletes cookies and localStorage/sessionStorage keys whose names match paywall or meter patterns, then reloads",
+          "Clear all site data deletes every JavaScript-visible cookie and storage key for the current site",
+          "Local reader overlay that leaves the original page untouched, closes with Escape",
+          "Reader actions: Copy to clipboard, Download .txt, back to Original",
+          "Panel toggled with Alt+P, guarded so it does not fire while typing"
+        ]
+      },
+      "docsDir": "site/docs/metered-paywall-reset"
     },
     {
       "slug": "open-links-in-selection",
@@ -1438,8 +1729,21 @@
       },
       "details": {
         "scriptFile": "open-links-in-selection.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/open-links-in-selection-userscript/main/open-links-in-selection.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/open-links-in-selection-userscript/main/open-links-in-selection.user.js",
+        "features": [
+          "Opens every link in the current selection in new tabs",
+          "Runs from the userscript manager menu (\"Open all links in selection\", access key o)",
+          "Finds <a href> anchors that intersect the selection, including a selection inside one anchor",
+          "Finds plain-text http://, https:// and bare www. URLs; www. links get an https:// prefix",
+          "Skips javascript:, mailto:, tel: and hash-only links",
+          "Asks for confirmation when 5 or more links are found",
+          "Staggers window.open calls to avoid naive popup blockers",
+          "Opens tabs with noopener and noreferrer",
+          "Works on text in textareas and text inputs (plain-text URLs only)",
+          "Exposes window.__openLinksInSelection for managers without the GM menu API"
+        ]
+      },
+      "docsDir": "site/docs/open-links-in-selection"
     },
     {
       "slug": "paywall-bypass",
@@ -1489,7 +1793,16 @@
       },
       "details": {
         "scriptFile": "paywall-bypass.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/paywall-bypass-userscript/main/paywall-bypass.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/paywall-bypass-userscript/main/paywall-bypass.user.js",
+        "features": [
+          "Read via AMP: fetches the site's public AMP copy (.amp, ?amp or /amp) and extracts the article",
+          "Open archive.ph: opens the newest archive.ph snapshot of the page in a new tab",
+          "Open Wayback Machine: opens the page on web.archive.org in a new tab",
+          "Auto-read: reads JSON-LD automatically on pages that look paywalled",
+          "Renders the article in place with headline, byline and date, replacing the paywall container",
+          "Paywall detection by paywall/metered class and id names and by page text",
+          "Menu can be switched off; alwaysShowMenu setting opens it on every page"
+        ]
       }
     },
     {
@@ -1541,8 +1854,19 @@
       },
       "details": {
         "scriptFile": "per-site-scratchpad.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/per-site-scratchpad-userscript/main/per-site-scratchpad.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/per-site-scratchpad-userscript/main/per-site-scratchpad.user.js",
+        "features": [
+          "One separate note per hostname",
+          "Notes persist across page loads through GM storage",
+          "Auto-save 500 ms after the last keystroke",
+          "Open and close from the userscript manager menu (Toggle scratchpad)",
+          "Esc closes the pad",
+          "Plain textarea with spellcheck off",
+          "No settings, no build step, one JavaScript file",
+          "Works in Tampermonkey, Violentmonkey and ScriptCat"
+        ]
+      },
+      "docsDir": "site/docs/per-site-scratchpad"
     },
     {
       "slug": "pip-hotkey",
@@ -1580,8 +1904,19 @@
       },
       "details": {
         "scriptFile": "pip-hotkey.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/pip-hotkey-userscript/main/pip-hotkey.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/pip-hotkey-userscript/main/pip-hotkey.user.js",
+        "features": [
+          "Alt+P hotkey toggles Picture-in-Picture",
+          "Userscript manager menu entry \"Toggle Picture-in-Picture\"",
+          "Targets the hovered video first",
+          "Falls back to the largest playing video, then the largest video on the page",
+          "Skips videos that set disablePictureInPicture",
+          "Ignores the hotkey while typing in inputs, text areas, selects and editable content",
+          "Uses the standard requestPictureInPicture and exitPictureInPicture browser API",
+          "Works on every site, no configuration, no build step"
+        ]
+      },
+      "docsDir": "site/docs/pip-hotkey"
     },
     {
       "slug": "expand-shortlinks",
@@ -1646,7 +1981,15 @@
       },
       "details": {
         "scriptFile": "expand-shortlinks.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/expand-shortlinks-userscript/main/expand-shortlinks.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/expand-shortlinks-userscript/main/expand-shortlinks.user.js",
+        "features": [
+          "Tooltip with the resolved destination URL on hover",
+          "250 ms hover delay before resolving",
+          "Follows up to 10 redirect hops by reading the Location header",
+          "Results cached for 7 days per shortlink in userscript storage",
+          "Shows (no redirect) when the link does not redirect",
+          "Single file, no build and no dependencies"
+        ]
       }
     },
     {
@@ -1708,8 +2051,23 @@
       },
       "details": {
         "scriptFile": "read-aloud.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/read-aloud-userscript/main/read-aloud.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/read-aloud-userscript/main/read-aloud.user.js",
+        "features": [
+          "Opens only from the userscript manager menu or a shortcut; no floating button or page UI",
+          "Load the page article, the current selection, or pasted text",
+          "Article extraction on a detached copy of the page; the original page is never changed",
+          "Filters navigation, ads, promotions and comments; optional skipping of code, captions and written URLs",
+          "Browser voice picker with language and local or remote labels, plus a language override",
+          "Speed, pitch and volume controls",
+          "Paragraph seeking, highlighting and progress display",
+          "Sleep timer from 1 to 180 minutes",
+          "Optional resume at the last paragraph, matched to the page URL and text",
+          "Shortcuts: Alt+R start or stop, Alt+. pause or resume, Escape close",
+          "Stops playback on navigation and restores focus and scroll on close",
+          "Refuses to read YouTube and video pages as articles; offers selection or paste instead"
+        ]
+      },
+      "docsDir": "site/docs/read-aloud"
     },
     {
       "slug": "reddit-mass-delete",
@@ -1767,8 +2125,21 @@
       },
       "details": {
         "scriptFile": "reddit-mass-delete.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/reddit-mass-delete-userscript/main/reddit-mass-delete.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/reddit-mass-delete-userscript/main/reddit-mass-delete.user.js",
+        "features": [
+          "Reads your comments and posts from Reddit's own listing API",
+          "Filters by subreddit (blank means all) and a From/To date range",
+          "Kind filter: comments, posts, or both",
+          "Queue table with type, subreddit, date and text snippet, per-row checkboxes and all/none",
+          "Hard cap on items per run (default 100)",
+          "Delete mode, or overwrite-then-delete for comments (default text [removed])",
+          "3 concurrent workers with 150-400 ms jitter, pause and stop",
+          "Retry with back-off on HTTP 429 and 5xx, with a timestamped log",
+          "Draggable, resizable, collapsible panel; Alt+R toggles, Escape hides",
+          "Settings persist in userscript manager storage"
+        ]
+      },
+      "docsDir": "site/docs/reddit-mass-delete"
     },
     {
       "slug": "region-select",
@@ -1814,8 +2185,22 @@
       },
       "details": {
         "scriptFile": "region-select.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/region-select-userscript/main/region-select.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/region-select-userscript/main/region-select.user.js",
+        "features": [
+          "Per-site cookie table (KNOWN) for Netflix, Spotify, Amazon, BBC, Disney+ and Vimeo",
+          "Preset region list of 12 countries plus a custom two-letter ISO code",
+          "Dry run shows each planned cookie, its previous value and verify/reload tags with no page change",
+          "Apply writes the region cookies and reloads the page when the entry needs it",
+          "Reset restores the previous cookie values in the same page session",
+          "Clears stale region, country and locale keys from localStorage and sessionStorage on Apply",
+          "IP-lock notice that tells you a proxy is the real fix for IP-gated services",
+          "Detects region-gate wording in page text and shows a gate signal hint",
+          "Alt+G opens the panel on any host; Escape closes it; hotkey ignored while typing",
+          "Globe chip appears only on hosts with a known cookie entry",
+          "Single file, no dependencies, @grant none"
+        ]
+      },
+      "docsDir": "site/docs/region-select"
     },
     {
       "slug": "reopen-recent-urls",
@@ -1875,8 +2260,20 @@
       },
       "details": {
         "scriptFile": "reopen-recent-urls.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/reopen-recent-urls-userscript/main/reopen-recent-urls.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/reopen-recent-urls-userscript/main/reopen-recent-urls.user.js",
+        "features": [
+          "Records the page URL, title and time when you leave a page (beforeunload and pagehide)",
+          "Keeps the 30 most recent URLs in a ring buffer",
+          "Works across all tabs and sites (matches *://*/*)",
+          "Survives browser restart through GM_setValue storage",
+          "Menu command Show recent URLs opens an overlay with title, relative age and URL",
+          "Click an entry to reopen it in a new tab",
+          "Menu command Clear recent URLs wipes the list",
+          "Close the overlay with Esc or a click outside the panel",
+          "Skips about: and chrome: URLs"
+        ]
+      },
+      "docsDir": "site/docs/reopen-recent-urls"
     },
     {
       "slug": "anti-hijack-guard",
@@ -1927,8 +2324,20 @@
       },
       "details": {
         "scriptFile": "anti-hijack-guard.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/anti-hijack-guard-userscript/main/anti-hijack-guard.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/anti-hijack-guard-userscript/main/anti-hijack-guard.user.js",
+        "features": [
+          "Restores the right-click context menu",
+          "Restores text selection",
+          "Restores copy and cut",
+          "Restores drag",
+          "Restores keyboard shortcuts blocked by pages",
+          "Runs at document-start, before page handlers register",
+          "Capture-phase listeners call stopImmediatePropagation so page handlers never see the events",
+          "Neutralises late document.oncontextmenu style assignments by making the setters no-ops",
+          "No build step and no dependencies"
+        ]
+      },
+      "docsDir": "site/docs/anti-hijack-guard"
     },
     {
       "slug": "search-reddit-button",
@@ -1966,8 +2375,17 @@
       },
       "details": {
         "scriptFile": "search-reddit-button.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/search-reddit-button-userscript/main/search-reddit-button.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/search-reddit-button-userscript/main/search-reddit-button.user.js",
+        "features": [
+          "One-click toggle of site:reddit.com on the current search query",
+          "Works on Google (www.google.com/search), DuckDuckGo and Bing (www.bing.com/search)",
+          "Button label and colour show whether the filter is on (+ reddit or − reddit)",
+          "Userscript manager menu command: Toggle site:reddit.com",
+          "Re-adds the button if the results page re-renders and drops it",
+          "Shows the button only when the page has a search query"
+        ]
+      },
+      "docsDir": "site/docs/search-reddit-button"
     },
     {
       "slug": "serp-oriz-highlight",
@@ -2040,8 +2458,19 @@
       },
       "details": {
         "scriptFile": "serp-oriz-highlight.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/serp-oriz-highlight-userscript/main/serp-oriz-highlight.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/serp-oriz-highlight-userscript/main/serp-oriz-highlight.user.js",
+        "features": [
+          "Gold star badge on matching search result titles",
+          "Works on Google (google.com and google.co.in), DuckDuckGo and Bing",
+          "Hover tooltip with site name, review or reason, tier chip and stack-pick flag",
+          "Link from each tooltip to the site's page on links.oriz.in",
+          "Watches for new results loaded while scrolling",
+          "Falls back to the stale cache when the fetch fails",
+          "Escapes directory text before showing it in the tooltip",
+          "No settings UI, no dependencies and no build step"
+        ]
+      },
+      "docsDir": "site/docs/serp-oriz-highlight"
     },
     {
       "slug": "serp-open-articles",
@@ -2092,8 +2521,21 @@
       },
       "details": {
         "scriptFile": "serp-open-articles.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/serp-open-articles-userscript/main/serp-open-articles.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/serp-open-articles-userscript/main/serp-open-articles.user.js",
+        "features": [
+          "Works on Google, Bing, DuckDuckGo, Brave Search, Startpage and Kagi",
+          "Floating top-right button shows the count of matching article results",
+          "Skips video, social, shopping, maps and image-only hosts by URL",
+          "Unwraps Google /url?q= and DuckDuckGo /l/?uddg= redirect links",
+          "Removes duplicate results by exact URL and by host plus path",
+          "Ignores the search engine's own internal links",
+          "Caps tabs per click at 10 by default (maxTabs setting)",
+          "Asks for confirmation before opening 5 or more tabs",
+          "Opens tabs in the background with GM_openInTab, falls back to window.open",
+          "Recounts results when the page changes (infinite scroll, instant results)"
+        ]
+      },
+      "docsDir": "site/docs/serp-open-articles"
     },
     {
       "slug": "stereo-to-mono",
@@ -2131,8 +2573,17 @@
       },
       "details": {
         "scriptFile": "stereo-to-mono.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/stereo-to-mono-userscript/main/stereo-to-mono.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/stereo-to-mono-userscript/main/stereo-to-mono.user.js",
+        "features": [
+          "Downmixes stereo to mono with the Web Audio API (GainNode with channelCount 1, explicit mode)",
+          "Works on <video> and <audio> elements on any page",
+          "Detects media added later through a MutationObserver",
+          "One menu command, 'StereoToMono — Toggle mono', turns mono on and off",
+          "Excludes YouTube embed pages (https://www.youtube.com/embed/*)",
+          "Works with Tampermonkey, Violentmonkey and ScriptCat"
+        ]
+      },
+      "docsDir": "site/docs/stereo-to-mono"
     },
     {
       "slug": "url-cleaner",
@@ -2183,8 +2634,18 @@
       },
       "details": {
         "scriptFile": "url-cleaner.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/web-url-cleaner-userscript/main/url-cleaner.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/web-url-cleaner-userscript/main/url-cleaner.user.js",
+        "features": [
+          "Cleans the address bar on page load with history.replaceState (no reload, no navigation)",
+          "Rewrites a selected http/https URL on copy and cut before it reaches the clipboard",
+          "Case-insensitive parameter matching",
+          "Preserves the URL path, fragment and every non-tracking query parameter",
+          "Two global menu toggles: Clean address bar and Clean copied URLs (both on by default)",
+          "Runs at document-start on every site",
+          "Auto-updates through @updateURL when @version is bumped"
+        ]
+      },
+      "docsDir": "site/docs/url-cleaner"
     },
     {
       "slug": "x-tabsync-notes",
@@ -2280,8 +2741,22 @@
       },
       "details": {
         "scriptFile": "x-tabsync-notes.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/x-tabsync-notes-userscript/main/x-tabsync-notes.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-tabsync-notes-userscript/main/x-tabsync-notes.user.js",
+        "features": [
+          "Save the current page (title and URL) as a note from the userscript menu",
+          "Save selected text, including a selection inside a text field, as a note",
+          "Type a note in the panel and save it with Ctrl+Enter",
+          "Notes sync live across tabs through shared manager storage, with no polling",
+          "Optional system notification when a note arrives from another tab; the acting tab never notifies itself",
+          "Copy one note, copy all notes, or export all notes as JSON to the clipboard",
+          "Pin, unpin, open the source URL in a new tab, and delete notes",
+          "Panel opens only on demand (menu or Alt+Shift+N) and is removed on close",
+          "Draggable panel whose position is remembered across tabs and reloads",
+          "ScriptCat popup toggles: notify on notes from other tabs, and copy a note when captured",
+          "Every stored note is validated on read, so one corrupt record cannot break the panel"
+        ]
+      },
+      "docsDir": "site/docs/x-tabsync-notes"
     },
     {
       "slug": "tiktok-compression-bypass",
@@ -2316,8 +2791,17 @@
       },
       "details": {
         "scriptFile": "tiktok-compression-bypass.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-compression-bypass-userscript/main/tiktok-compression-bypass.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-compression-bypass-userscript/main/tiktok-compression-bypass.user.js",
+        "features": [
+          "Records every /aweme/v1/play/ stream request the page makes, keyed by file_id",
+          "Seeds the list from the browser performance buffer and the current video source",
+          "Shows each variant's ratio parameter and the end of its file_id",
+          "Plays a chosen variant in an overlay video aligned with TikTok's player",
+          "Restore button removes the overlay and shows the original player again",
+          "Rescan button re-reads the performance buffer"
+        ]
+      },
+      "docsDir": "site/docs/tiktok-compression-bypass"
     },
     {
       "slug": "tiktok-india-unlock",
@@ -2374,8 +2858,19 @@
       },
       "details": {
         "scriptFile": "tiktok-india-unlock.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-india-unlock-userscript/main/tiktok-india-unlock.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-india-unlock-userscript/main/tiktok-india-unlock.user.js",
+        "features": [
+          "One-click Open button per mirror row",
+          "Paste any TikTok link and press Enter to open it in the first mirror",
+          "Editable mirror list with {id} and {user} URL templates",
+          "Add custom mirrors with + add mirror",
+          "Mirror list saved in userscript manager storage",
+          "Default mirrors: urlebird (video), tikwm, ssstik, urlebird (profile)",
+          "Open the panel from the manager menu entry Open through a mirror",
+          "Runs on www.tiktok.com, www.tiktokv.com, urlebird.com, tikwm.com and ssstik.io"
+        ]
+      },
+      "docsDir": "site/docs/tiktok-india-unlock"
     },
     {
       "slug": "tiktok-live-chat",
@@ -2414,8 +2909,22 @@
       },
       "details": {
         "scriptFile": "tiktok-live-chat.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-live-chat-userscript/main/tiktok-live-chat.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-live-chat-userscript/main/tiktok-live-chat.user.js",
+        "features": [
+          "Captures new live chat messages with a MutationObserver on the chat container",
+          "Records user name, message text, time and a gift flag for each row",
+          "Highlights gift messages in the log",
+          "Pause and resume capture",
+          "Filter the on-screen list by user or text",
+          "Export all captured rows as CSV (live-chat.csv)",
+          "Export all captured rows as JSON (live-chat.json)",
+          "Copy all rows to the clipboard",
+          "Clear the log",
+          "Open and close the panel with a chat button or Alt+C",
+          "Keeps at most 5000 rows in memory and shows the last 400 matching rows"
+        ]
+      },
+      "docsDir": "site/docs/tiktok-live-chat"
     },
     {
       "slug": "tiktok-seek-controls",
@@ -2462,8 +2971,17 @@
       },
       "details": {
         "scriptFile": "tiktok-seek-controls.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-seek-controls-userscript/main/tiktok-seek-controls.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/tiktok-seek-controls-userscript/main/tiktok-seek-controls.user.js",
+        "features": [
+          "Left and Right arrows seek 5 seconds back or forward",
+          "0 resets speed to 1x",
+          "Short on-screen readout for each action",
+          "Remembers the last speed and re-applies it when TikTok swaps the video element",
+          "Ignores keys while typing in inputs, or when Ctrl or Meta is held",
+          "Small button at the bottom right shows the key list"
+        ]
+      },
+      "docsDir": "site/docs/tiktok-seek-controls"
     },
     {
       "slug": "top1000repos-hide",
@@ -2532,8 +3050,19 @@
       },
       "details": {
         "scriptFile": "top1000repos-hide.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/top1000repos-hide-userscript/main/top1000repos-hide.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/top1000repos-hide-userscript/main/top1000repos-hide.user.js",
+        "features": [
+          "Optional cloud sync of the native repo_id_blacklist list through a secret GitHub Gist (off by default)",
+          "Settings dialog opened from the userscript manager menu command 'Settings…'",
+          "'Create secret Gist and enable sync' asks for confirmation before creating a Gist or uploading data",
+          "One Gist file per browser, so uploads from different devices never overwrite each other",
+          "Per-repository logical clocks with device-ID tie breaking; restore tombstones are kept so unhides propagate",
+          "Sync runs at startup and every 60 seconds; local changes are sampled every second under a Web Lock",
+          "Rejects public Gists, truncated files and malformed data without discarding the local hidden list",
+          "Reloads the page after imported changes, and reloads other open tabs when the hidden list changes"
+        ]
+      },
+      "docsDir": "site/docs/top1000repos-hide"
     },
     {
       "slug": "udemy-complete-all",
@@ -2578,7 +3107,17 @@
       },
       "details": {
         "scriptFile": "udemy-complete-all.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/udemy-complete-all-userscript/main/udemy-complete-all.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/udemy-complete-all-userscript/main/udemy-complete-all.user.js",
+        "features": [
+          "One-click 'Mark all complete' button on Udemy course and course player pages",
+          "Caches the numeric course id from the public landing page in localStorage",
+          "Pages through the full curriculum (chapters, lectures, practice, quizzes, role-plays, graded labs, graded role-plays)",
+          "Reads existing progress first and skips items that are already complete",
+          "Uses Udemy's own completion endpoints for lectures, assignments, graded labs and role-plays",
+          "Quiz fallback that clicks the sidebar completion checkbox when the API call does not stick",
+          "Re-reads progress and reports 'Done: X/Y complete' plus any items still pending",
+          "No build step, no dependencies and no external services (@grant none)"
+        ]
       }
     },
     {
@@ -2630,8 +3169,19 @@
       },
       "details": {
         "scriptFile": "video-speed-controller.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/video-speed-controller-userscript/main/video-speed-controller.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/video-speed-controller-userscript/main/video-speed-controller.user.js",
+        "features": [
+          "R resets speed to 1.0x",
+          "Works on any site with HTML5 video or audio",
+          "Targets the media under the mouse, else the largest playing video",
+          "Menu command to turn the overlay badge on or off",
+          "Shortcuts ignored while typing in inputs, textareas, selects or editable content",
+          "Remembers the last chosen speed and applies it to new media",
+          "Key bindings read from userscript storage (k_slower, k_faster, k_reset, k_rewind, k_advance)",
+          "No network requests"
+        ]
+      },
+      "docsDir": "site/docs/video-speed-controller"
     },
     {
       "slug": "x-not-interested",
@@ -2666,8 +3216,21 @@
       },
       "details": {
         "scriptFile": "x-not-interested.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/x-not-interested-userscript/main/x-not-interested.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-not-interested-userscript/main/x-not-interested.user.js",
+        "features": [
+          "Sad-face Not interested button beside each post's More menu",
+          "Selects Not interested in this post from X's native menu",
+          "Automatically picks This post isn't relevant in the follow-up panel",
+          "Adds buttons to new posts as the feed loads",
+          "Icon-only button on narrow screens, with full accessible label and tooltip",
+          "Never selects Show fewer posts from or another post's feedback",
+          "Shows a notice when the action is unavailable for a post",
+          "Cancels on further pointer or keyboard input, navigation, or post replacement",
+          "Supports straight and curly apostrophes in X's English menu text",
+          "No grants, no direct API requests, top frame only"
+        ]
+      },
+      "docsDir": "site/docs/x-not-interested"
     },
     {
       "slug": "x-mass-unfollow",
@@ -2717,8 +3280,20 @@
       },
       "details": {
         "scriptFile": "x-mass-unfollow.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/x-mass-unfollow-userscript/main/x-mass-unfollow.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-mass-unfollow-userscript/main/x-mass-unfollow.user.js",
+        "features": [
+          "Scans your full following list through X's friends/list endpoint, 200 accounts per page",
+          "Dry-run queue first: nothing is unfollowed until you press Unfollow once to confirm",
+          "Whitelist of handles that are never queued",
+          "Skips protected accounts by default (they would need to re-approve you)",
+          "Skips accounts that follow you back by default",
+          "Per-run cap (default 100, hard cap 1000)",
+          "Per-row checkboxes plus All and None to override the queue",
+          "Pause, Resume and Stop at any time, with live per-row status and a log",
+          "Draggable, resizable panel that collapses to a chip; Alt+Shift+U toggles it, ignored while typing"
+        ]
+      },
+      "docsDir": "site/docs/x-mass-unfollow"
     },
     {
       "slug": "x-media-harvest",
@@ -2773,8 +3348,22 @@
       },
       "details": {
         "scriptFile": "x-media-harvest.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/x-media-harvest-userscript/main/x-media-harvest.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-media-harvest-userscript/main/x-media-harvest.user.js",
+        "features": [
+          "Three sources: profile timeline, conversation thread, or live search",
+          "Uses the same X web API endpoints the site's own page uses, with your signed-in session",
+          "Photos requested at original size (?name=orig)",
+          "Videos and GIFs resolve to the highest-bitrate MP4 variant (optional)",
+          "Dedupes media by URL; each row links back to its source post",
+          "Dry-run preview first, then exactly one confirm to verify",
+          "Optional link verification with parallel HEAD requests (1 to 5 workers, default 3) and a stop button",
+          "Export as clipboard copy, .txt URL list, or JSON manifest",
+          "Configurable item cap (default 300, max 2000) and a 40-page limit per source",
+          "Floating panel that can be dragged, resized and collapsed to a chip",
+          "Read-only against X: never posts, deletes or unfollows"
+        ]
+      },
+      "docsDir": "site/docs/x-media-harvest"
     },
     {
       "slug": "x-thread-export",
@@ -2824,8 +3413,22 @@
       },
       "details": {
         "scriptFile": "x-thread-export.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/x-thread-export-userscript/main/x-thread-export.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-thread-export-userscript/main/x-thread-export.user.js",
+        "features": [
+          "Start from any post URL; the URL field is prefilled from the address bar",
+          "Walks parent posts up to the thread root (up to 40 ancestors)",
+          "Fetches conversation replies with cursor paging (up to 25 pages)",
+          "Falls back to posts rendered on the page when the conversation endpoint fails",
+          "Read-only preview table with the root post highlighted",
+          "Export as Markdown file with author handles and source URLs",
+          "Export as JSON file with id, author, name, time, text, URL, reply-to and media",
+          "Copy the Markdown list to the clipboard",
+          "Keeps best-bitrate MP4 video URLs and original-size photo URLs",
+          "Options for ancestors, replies, media URLs and a post cap (1 to 2000, default 400)",
+          "Alt+Shift+E toggles the panel; ignored while typing in a field"
+        ]
+      },
+      "docsDir": "site/docs/x-thread-export"
     },
     {
       "slug": "x-tweet-deleter",
@@ -2875,8 +3478,23 @@
       },
       "details": {
         "scriptFile": "x-tweet-deleter.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/x-tweet-deleter-userscript/main/x-tweet-deleter.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/x-tweet-deleter-userscript/main/x-tweet-deleter.user.js",
+        "features": [
+          "Filter own posts by From and To date",
+          "Optional keyword substring filter",
+          "Choose whether reposts are included",
+          "Dry-run list first; nothing is deleted on scan",
+          "Untick posts to keep, with All and None buttons",
+          "Exactly one confirm starts deletion",
+          "1 to 5 parallel workers (default 3) with 150-400 ms jitter",
+          "One retry after about 2.2 s on rate limit or server error",
+          "Pause, resume and stop at any time",
+          "Live per-post status and a timestamped log",
+          "Max deletes cap (1-3200, default 200); scan stops at 3200 entries",
+          "Alt+Shift+D shortcut; panel is draggable, resizable and collapsible"
+        ]
+      },
+      "docsDir": "site/docs/x-tweet-deleter"
     },
     {
       "slug": "youtube-copy-context",
@@ -2932,8 +3550,20 @@
       },
       "details": {
         "scriptFile": "youtube-copy-context.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-copy-context-userscript/main/youtube-copy-context.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-copy-context-userscript/main/youtube-copy-context.user.js",
+        "features": [
+          "Ctrl+Shift+Y copies a markdown link: [Title — Channel](URL)",
+          "URL includes t= set to the current playhead position",
+          "Works on www.youtube.com/watch and m.youtube.com/watch",
+          "Shortcut can be changed from the userscript menu",
+          "Menu command resets the shortcut to Ctrl+Shift+Y",
+          "Ctrl also matches Cmd on macOS",
+          "Ignores the shortcut while typing in inputs, textareas or editable fields",
+          "Short toast confirms the copy for 1.5 seconds",
+          "Falls back to the page title or 'Unknown channel' when page elements are missing"
+        ]
+      },
+      "docsDir": "site/docs/youtube-copy-context"
     },
     {
       "slug": "youtube-hide-shorts",
@@ -2988,8 +3618,19 @@
       },
       "details": {
         "scriptFile": "youtube-hide-shorts.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-hide-shorts-userscript/main/youtube-hide-shorts.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-hide-shorts-userscript/main/youtube-hide-shorts.user.js",
+        "features": [
+          "Hides Shorts shelves on Home, Subscriptions and channel pages",
+          "Hides the Shorts entry in the full and mini sidebar guide",
+          "Hides the Shorts tab on channel pages and the Shorts chip in search filters",
+          "Runs at document-start so the redirect happens before the Shorts player mounts",
+          "Re-checks the redirect on YouTube SPA navigation (yt-navigate-finish) and popstate",
+          "Userscript manager menu command to turn the redirect on or off; hiding always applies",
+          "Works on www.youtube.com and m.youtube.com",
+          "No build step, single file, MIT licensed"
+        ]
+      },
+      "docsDir": "site/docs/youtube-hide-shorts"
     },
     {
       "slug": "youtube-no-autoplay",
@@ -3044,7 +3685,13 @@
       },
       "details": {
         "scriptFile": "youtube-no-autoplay.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-no-autoplay-userscript/main/youtube-no-autoplay.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-no-autoplay-userscript/main/youtube-no-autoplay.user.js",
+        "features": [
+          "Turns off the desktop player's autoplay toggle on first load and after each in-app navigation",
+          "Hides end-card and end-screen overlays with CSS",
+          "Auto-dismisses the \"Continue watching?\" dialog by clicking Yes, Continue or Keep watching",
+          "Three toggles in the userscript manager menu, each on by default"
+        ]
       }
     },
     {
@@ -3100,8 +3747,22 @@
       },
       "details": {
         "scriptFile": "youtube-video-blocker.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-video-blocker-userscript/main/youtube-video-blocker.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-video-blocker-userscript/main/youtube-video-blocker.user.js",
+        "features": [
+          "Block by channel name, @handle, channel ID or channel URL",
+          "Block by title keyword or /regex/flags",
+          "Covers Home, Search, Subscriptions, watch sidebar, Shorts shelves and m.youtube.com",
+          "Block channel button on each video card",
+          "Hidden videos reappear when the matching rule is removed",
+          "Full-page settings view opened from the userscript manager menu; Close or Escape restores page, scroll and focus",
+          "One entry per line, with lines starting with \"# \" as comments",
+          "Import lists from pasted JSON or a file, merged into existing lists",
+          "Export lists as JSON by copy to clipboard or file download",
+          "Lists sync across open tabs through GM value change listeners",
+          "Clear Paper high-contrast styling with 48px and 56px targets and visible focus"
+        ]
+      },
+      "docsDir": "site/docs/youtube-video-blocker"
     },
     {
       "slug": "youtube-ai-companion",
@@ -3172,8 +3833,21 @@
       },
       "details": {
         "scriptFile": "youtube-ai-companion.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-ai-companion-userscript/main/youtube-ai-companion.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-ai-companion-userscript/main/youtube-ai-companion.user.js",
+        "features": [
+          "Read cues from YouTube's open transcript panel, or import VTT, SRT or JSON captions",
+          "Summary, chapters, key takeaways, glossary and quiz built from the transcript",
+          "Chat with follow-up questions; earlier turns are kept per video",
+          "Every claim links to the transcript cues that support it",
+          "AI-suggested segments (sponsor, intro, outro and more) shown as colored timeline markers",
+          "Per-category mode: disabled, show only, manual skip after review, or opt-in automatic skip",
+          "Ordered provider fallback for g4f and OpenAI-compatible endpoints, with optional per-endpoint keys",
+          "Rejects unknown evidence IDs, invalid segment bounds, empty and truncated responses",
+          "Explicit sharing consent; cancel and consent reset on video, transcript or provider changes",
+          "Refuses transcripts over 180,000 characters instead of truncating them"
+        ]
+      },
+      "docsDir": "site/docs/youtube-ai-companion"
     },
     {
       "slug": "youtube-codec-info",
@@ -3207,8 +3881,18 @@
       },
       "details": {
         "scriptFile": "youtube-codec-info.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-codec-info-userscript/main/youtube-codec-info.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-codec-info-userscript/main/youtube-codec-info.user.js",
+        "features": [
+          "Small fixed overlay at the bottom-left of YouTube pages",
+          "Shows the real video resolution (videoWidth x videoHeight)",
+          "Shows readyState, paused state and any media error message",
+          "Refreshes every second and starts 2 seconds after page load",
+          "Alt+C removes the overlay (it comes back within about 1 second because the timer keeps running)",
+          "Overlay does not block clicks (pointer-events: none)",
+          "Works on www.youtube.com and m.youtube.com"
+        ]
+      },
+      "docsDir": "site/docs/youtube-codec-info"
     },
     {
       "slug": "youtube-force-h264",
@@ -3242,8 +3926,19 @@
       },
       "details": {
         "scriptFile": "youtube-force-h264.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-force-h264-userscript/main/youtube-force-h264.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-force-h264-userscript/main/youtube-force-h264.user.js",
+        "features": [
+          "Patches MediaSource.isTypeSupported() to report VP8, VP9, AV1 and Opus as unsupported",
+          "Patches HTMLMediaElement.prototype.canPlayType() to return an empty string for those codecs",
+          "Patches MediaCapabilities.prototype.decodingInfo() to return supported: false for those video codecs",
+          "Runs at document-start, before the YouTube player starts",
+          "Works on www.youtube.com and m.youtube.com",
+          "Logs the number of patched codec surfaces to the DevTools console",
+          "No GPU needed; works in VMs with software decoding",
+          "Single file, zero dependencies, @grant none"
+        ]
+      },
+      "docsDir": "site/docs/youtube-force-h264"
     },
     {
       "slug": "youtube-force-480p",
@@ -3277,8 +3972,18 @@
       },
       "details": {
         "scriptFile": "youtube-force-480p.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-force-480p-userscript/main/youtube-force-480p.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/youtube-force-480p-userscript/main/youtube-force-480p.user.js",
+        "features": [
+          "Runs on www.youtube.com and m.youtube.com at document-start",
+          "Patches MediaSource.isTypeSupported to reject matching VP9 (vp09.00.51.08/09) and AV1 type strings above the height cap",
+          "Applies transform: scale(0.5) to video elements taller than MAX_HEIGHT or wider than 854 px",
+          "Cap set by one source constant, MAX_HEIGHT (default 480)",
+          "Single file, zero dependencies, @grant none",
+          "Auto-updates through the userscript manager from the main branch",
+          "Documented limitation: whether the cap takes effect is not verified"
+        ]
+      },
+      "docsDir": "site/docs/youtube-force-480p"
     },
     {
       "slug": "yt-highest-quality",
@@ -3313,8 +4018,21 @@
       },
       "details": {
         "scriptFile": "yt-highest-quality.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-highest-quality-userscript/main/yt-highest-quality.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-highest-quality-userscript/main/yt-highest-quality.user.js",
+        "features": [
+          "Pins the playing video to its highest available resolution with setPlaybackQualityRange(best, best)",
+          "Re-pins after a 400 ms grace period when quality drops below the best level",
+          "Acts only when playback starts (state 1), so it uses the final quality list",
+          "Skips the write when the video is already at the best level, so no quality thrashing",
+          "Finds the player with a MutationObserver that follows YouTube's SPA navigation, not a timer",
+          "WeakSet guard stops listeners from stacking on the same player",
+          "Optional button in the player control bar sets the account-wide quality preference via the real settings menu",
+          "Abandons the menu attempt if any expected element is missing, and shows the result in the button tooltip",
+          "Single file, no dependencies, no build, @grant none",
+          "Debug logs go to console.debug with the prefix [yt-hq]"
+        ]
+      },
+      "docsDir": "site/docs/yt-highest-quality"
     },
     {
       "slug": "yt-multiselect",
@@ -3372,8 +4090,22 @@
       },
       "details": {
         "scriptFile": "yt-multiselect.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-multiselect-userscript/main/yt-multiselect.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-multiselect-userscript/main/yt-multiselect.user.js",
+        "features": [
+          "Checkbox on every video card, including Shorts and playlist rows",
+          "Shift-click range select, select all loaded, select with keyword filter",
+          "Load entire page by auto-scrolling and expanding Show more shelves",
+          "Bulk save to Watch Later or to any playlist by ID or URL",
+          "Bulk remove from the current playlist, with a select unavailable or duplicates helper",
+          "Bulk like, unlike and Not interested, with confirmed-result counts",
+          "Subscribe to the channels of selected videos after a review summary",
+          "Bulk subscribe or unsubscribe selected channels on the channels feed",
+          "Hide watched cards and play all selected videos as one list",
+          "Copy selected URLs, or export the selection as CSV or JSON",
+          "Settings in the userscript manager menu: action bar position and confirm toggle"
+        ]
+      },
+      "docsDir": "site/docs/yt-multiselect"
     },
     {
       "slug": "yt-bookmarks",
@@ -3450,8 +4182,20 @@
       },
       "details": {
         "scriptFile": "yt-bookmarks.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-bookmarks-userscript/main/yt-bookmarks.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-bookmarks-userscript/main/yt-bookmarks.user.js",
+        "features": [
+          "Add a named bookmark at the current playhead",
+          "Click a timestamp to jump the player to that second",
+          "Delete single bookmarks; deleting the last one removes the storage key",
+          "List bookmarks in timestamp order or in the order they were added",
+          "Up to 200 bookmarks per video, labels up to 120 characters",
+          "Adding at a second that already has a bookmark replaces it",
+          "Bookmarks follow the video id across playlists",
+          "One Bookmarks button on the shared yt-core toolbar",
+          "One Settings menu entry in the userscript manager"
+        ]
+      },
+      "docsDir": "site/docs/yt-bookmarks"
     },
     {
       "slug": "yt-hotkeys",
@@ -3529,8 +4273,18 @@
       },
       "details": {
         "scriptFile": "yt-hotkeys.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-hotkeys-userscript/main/yt-hotkeys.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-hotkeys-userscript/main/yt-hotkeys.user.js",
+        "features": [
+          "Six player shortcuts: Like, Dislike, Next video, Previous video, Like + next, and Dislike + next",
+          "Supports desktop (www.youtube.com) and mobile (m.youtube.com) YouTube without running in iframes",
+          "Single Settings popup opened from the userscript manager menu or the #ytk-settings URL hash",
+          "Typing-field protection on by default for inputs, textareas, selects, contenteditable elements, and YouTube comment boxes",
+          "Per-action repeat rules so Next/Previous can repeat while held without accidentally toggling Like/Dislike",
+          "Combined reaction-and-next actions preserve an already active reaction before advancing after 150 ms",
+          "Draws nothing on page load, with optional feedback toasts disabled by default"
+        ]
+      },
+      "docsDir": "site/docs/yt-hotkeys"
     },
     {
       "slug": "yt-playlist-decay",
@@ -3603,7 +4357,19 @@
       },
       "details": {
         "scriptFile": "yt-playlist-decay.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-decay-userscript/main/yt-playlist-decay.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-decay-userscript/main/yt-playlist-decay.user.js",
+        "features": [
+          "Decay button on the shared yt-core toolbar ranks the loaded playlist rows",
+          "Score of 0 to 100 from base 10, depth up to 45, length up to 30 and playlist size up to 15",
+          "Minus 40 when YouTube shows watching progress on a row",
+          "Every weight is stated in the panel and in the README",
+          "Shows rows loaded, rows over the threshold and total watch time of the selection",
+          "Colour-coded scores with a numbered, ranked list",
+          "Works on /playlist pages and the playlist panel on watch pages",
+          "One Settings menu entry: lowest score to list, rows to show, long video threshold",
+          "Rank this playlist now button inside the settings popup",
+          "Read-only: never calls a write endpoint or opens a row menu"
+        ]
       }
     },
     {
@@ -3677,8 +4443,18 @@
       },
       "details": {
         "scriptFile": "yt-playlist-filter.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-filter-userscript/main/yt-playlist-filter.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-filter-userscript/main/yt-playlist-filter.user.js",
+        "features": [
+          "Live-filters loaded playlist rows on youtube.com/playlist and in the watch-page playlist sidebar (ytd-playlist-panel-renderer)",
+          "Supports matching against title, channel, or both via plain text or case-insensitive regular expressions",
+          "Hides non-matching rows non-destructively using a data-ytpf-hidden attribute and a single CSS display rule",
+          "Reads both modern yt-lockup-view-model rows and legacy ytd-playlist-video-renderer / ytd-playlist-panel-video-renderer elements",
+          "Stops keydown propagation in the search input so typing does not trigger YouTube player shortcuts",
+          "Clears the filter via Escape, the Clear filter button, the panel close button, or in-app YouTube navigation",
+          "Integrates with the shared yt-core-lib toolbar, panel, and single Settings menu command"
+        ]
+      },
+      "docsDir": "site/docs/yt-playlist-filter"
     },
     {
       "slug": "yt-playlist-prune",
@@ -3751,8 +4527,20 @@
       },
       "details": {
         "scriptFile": "yt-playlist-prune.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-prune-userscript/main/yt-playlist-prune.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-prune-userscript/main/yt-playlist-prune.user.js",
+        "features": [
+          "Detects [Deleted], [Private] and unavailable playlist rows",
+          "Detects duplicate video IDs and counts repeats after the first",
+          "Works on youtube.com/playlist pages and the watch-page playlist panel",
+          "Scans only playlist rows, so recommendation rails are not counted",
+          "Reads both current and older YouTube playlist DOM layouts",
+          "Panel lists each finding with row number, title and reason",
+          "Setting for how many findings to list (default 80, 1 to 1000)",
+          "Setting for the maximum rows to scan (default 5000, 1 to 20000)",
+          "One Prune button on the shared toolbar and one Settings menu entry"
+        ]
+      },
+      "docsDir": "site/docs/yt-playlist-prune"
     },
     {
       "slug": "yt-playlist-series-gap",
@@ -3825,7 +4613,18 @@
       },
       "details": {
         "scriptFile": "yt-playlist-series-gap.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-series-gap-userscript/main/yt-playlist-series-gap.user.js"
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-series-gap-userscript/main/yt-playlist-series-gap.user.js",
+        "features": [
+          "Series gaps button in the shared toolbar on playlist pages and the watch-page playlist panel",
+          "Reports missing episode numbers between the lowest and highest number found",
+          "Reports duplicate episode numbers and lists the titles that share them (up to 12)",
+          "Parses S1E2, Episode 4, EP4, Part 2, #7, 第3集 and titles starting with 3. or 3)",
+          "Optional grouping by season, with a Season unknown pool",
+          "Optional list of titles with no recognisable episode number (up to 20)",
+          "Configurable minimum of numbered titles before a report (2 to 50, default 3)",
+          "Never guesses: unparseable titles are skipped and counted",
+          "One Settings menu entry in the userscript manager; no build step"
+        ]
       }
     },
     {
@@ -3904,8 +4703,21 @@
       },
       "details": {
         "scriptFile": "yt-playlist-stats.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-stats-userscript/main/yt-playlist-stats.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-playlist-stats-userscript/main/yt-playlist-stats.user.js",
+        "features": [
+          "Rows loaded and rows with a readable duration",
+          "Total and average duration per video",
+          "Watch time at 1.25x, 1.5x and 2x",
+          "Finish-by wall-clock time at a chosen speed and at 1.5x",
+          "Channel mix: most frequent channels with their share of the playlist (1 to 20 shown)",
+          "Optional deep scan through InnerTube that reads every video, including rows not yet rendered",
+          "Deep scan collapses repeated video IDs and says it reports unique videos",
+          "Rows with no duration are reported, so the total is shown as a floor",
+          "Works on youtube.com/playlist and the playlist panel on watch pages",
+          "One userscript menu entry, Settings..., with three options"
+        ]
+      },
+      "docsDir": "site/docs/yt-playlist-stats"
     },
     {
       "slug": "yt-queue-restore",
@@ -3983,8 +4795,19 @@
       },
       "details": {
         "scriptFile": "yt-queue-restore.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-queue-restore-userscript/main/yt-queue-restore.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-queue-restore-userscript/main/yt-queue-restore.user.js",
+        "features": [
+          "Hover +Q button on feed, search, channel and subscriptions video cards",
+          "One click adds the video to Watch Later for the signed-in account",
+          "Off by default; no page UI or listeners until enabled in Settings",
+          "Single Settings entry in the userscript manager menu, reachable while off",
+          "Optional confirmation dialog before each add",
+          "Queue panel on the shared toolbar lists up to 40 cards with an Add button each",
+          "Reads the video id at click time, so recycled cards add the right video",
+          "Never removes, reorders, likes or plays anything"
+        ]
+      },
+      "docsDir": "site/docs/yt-queue-restore"
     },
     {
       "slug": "yt-series-forge",
@@ -4081,8 +4904,22 @@
       },
       "details": {
         "scriptFile": "yt-series-forge.user.js",
-        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-series-forge-userscript/main/yt-series-forge.user.js"
-      }
+        "installUrl": "https://raw.githubusercontent.com/chirag127/yt-series-forge-userscript/main/yt-series-forge.user.js",
+        "features": [
+          "Looks up the real episode count from TVMaze, then AniList, then TMDB (TMDB only with your own key)",
+          "Searches several phrasings and hunts missing episodes over up to 3 rounds",
+          "Ranks channels by coverage, per-video views and breadth; subscriber counts are shown but never used for ranking",
+          "Offers a channel's existing playlist for reuse before creating a new one",
+          "Makes one final AI call with all gathered context, with a deterministic fallback when AI is off or fails",
+          "Re-validates every AI-proposed video and channel ID against real candidates and reports dropped proposals",
+          "Optional cross-channel complete playlist with one video per episode",
+          "Creates playlists only after a confirm dialog showing titles, counts, coverage and privacy (default Private); never deletes",
+          "Read-only Series gaps report for loaded playlist and watch-sidebar rows, grouped by season",
+          "One Settings menu entry; actions live in the settings popup and the shared toolbar",
+          "Editable search phrasings with a reset action"
+        ]
+      },
+      "docsDir": "site/docs/yt-series-forge"
     },
     {
       "slug": "yt-core",
@@ -4140,10 +4977,226 @@
         "notes": "The library runs only inside the scripts that load it. Those scripts must grant the same permissions."
       },
       "details": {
+        "packageName": "yt-core-lib",
         "language": "js",
-        "quickStart": "// @require https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js",
+        "quickStart": "// @require https://raw.githubusercontent.com/chirag127/userscripts/main/lib/yt-core/yt-core-lib-1.4.0.js\n\nconst opts = Ytk.settings();\nYtk.toast(\"yt-core-lib \" + Ytk.VERSION);",
         "requirements": [
           "A userscript manager with GM_getValue, GM_setValue, GM_deleteValue, GM_xmlhttpRequest and GM_registerMenuCommand"
+        ],
+        "features": [
+          {
+            "title": "Shared storage under the ytk. prefix",
+            "summary": "Reads and writes via GM storage with a localStorage fallback on youtube.com."
+          },
+          {
+            "title": "One AI connection for every script",
+            "summary": "Configure OpenAI-compatible endpoint, API key and model once via Ytk.openSettings."
+          },
+          {
+            "title": "InnerTube reads and writes",
+            "summary": "Enumerate playlists and channels, search videos, create playlists, and add or remove videos with SAPISIDHASH auth."
+          },
+          {
+            "title": "Shared toolbar and settings UI",
+            "summary": "Reuses one .ytk2-bar toolbar, one transient panel, toasts and the shared Settings popup without innerHTML."
+          },
+          {
+            "title": "Parsing and row helpers",
+            "summary": "Includes parseDuration, parseCount, parseEpisode, readRowNode and normalizeCombo."
+          }
+        ],
+        "api": [
+          {
+            "name": "storeGet",
+            "kind": "function",
+            "group": "Storage & settings",
+            "signature": "Ytk.storeGet(key, fallback)",
+            "summary": "Read a value under the ytk. namespace from GM_getValue, falling back to localStorage."
+          },
+          {
+            "name": "storeSet",
+            "kind": "function",
+            "group": "Storage & settings",
+            "signature": "Ytk.storeSet(key, value)",
+            "summary": "Write a value under the ytk. namespace to both GM_setValue and localStorage."
+          },
+          {
+            "name": "storeDel",
+            "kind": "function",
+            "group": "Storage & settings",
+            "signature": "Ytk.storeDel(key)",
+            "summary": "Delete a key under the ytk. namespace from GM storage and localStorage."
+          },
+          {
+            "name": "settings",
+            "kind": "function",
+            "group": "Storage & settings",
+            "signature": "Ytk.settings()",
+            "summary": "Return the core settings merged with DEFAULTS (AI endpoint, key, model, caps and feature flags)."
+          },
+          {
+            "name": "saveSettings",
+            "kind": "function",
+            "group": "Storage & settings",
+            "signature": "Ytk.saveSettings(patch)",
+            "summary": "Merge a patch into the core settings object and persist it."
+          },
+          {
+            "name": "featureOn",
+            "kind": "function",
+            "group": "Storage & settings",
+            "signature": "Ytk.featureOn(name, dflt)",
+            "summary": "Check whether a script feature flag is enabled (defaults to true)."
+          },
+          {
+            "name": "setFeature",
+            "kind": "function",
+            "group": "Storage & settings",
+            "signature": "Ytk.setFeature(name, on)",
+            "summary": "Enable or disable a script feature flag in shared settings."
+          },
+          {
+            "name": "aiReady",
+            "kind": "function",
+            "group": "AI helpers",
+            "signature": "Ytk.aiReady()",
+            "summary": "Return true when aiKey, aiBaseUrl and aiModel are all set."
+          },
+          {
+            "name": "aiChat",
+            "kind": "function",
+            "group": "AI helpers",
+            "signature": "Ytk.aiChat(messages, options)",
+            "summary": "Send a chat completion request via GM_xmlhttpRequest to the configured OpenAI-compatible endpoint.",
+            "returns": "Promise<{ ok: boolean, text?: string, error?: string }>"
+          },
+          {
+            "name": "aiJson",
+            "kind": "function",
+            "group": "AI helpers",
+            "signature": "Ytk.aiJson(system, user)",
+            "summary": "Request a JSON object response from the configured AI endpoint and parse it.",
+            "returns": "Promise<{ ok: boolean, data?: object, error?: string }>"
+          },
+          {
+            "name": "enumeratePlaylist",
+            "kind": "function",
+            "group": "InnerTube API",
+            "signature": "Ytk.enumeratePlaylist(listId, onProgress)",
+            "summary": "Fetch all unique videos in a YouTube playlist using authenticated InnerTube browse pagination."
+          },
+          {
+            "name": "enumerateChannel",
+            "kind": "function",
+            "group": "InnerTube API",
+            "signature": "Ytk.enumerateChannel(channelId, onProgress)",
+            "summary": "Fetch videos from a YouTube channel via InnerTube."
+          },
+          {
+            "name": "searchVideos",
+            "kind": "function",
+            "group": "InnerTube API",
+            "signature": "Ytk.searchVideos(query, limit)",
+            "summary": "Search YouTube videos through InnerTube up to limit items."
+          },
+          {
+            "name": "createPlaylist",
+            "kind": "function",
+            "group": "InnerTube API",
+            "signature": "Ytk.createPlaylist(options)",
+            "summary": "Create a YouTube playlist using the signed-in account."
+          },
+          {
+            "name": "addVideos",
+            "kind": "function",
+            "group": "InnerTube API",
+            "signature": "Ytk.addVideos(playlistId, videoIds)",
+            "summary": "Append video IDs to a playlist in paced chunks via browse/edit_playlist."
+          },
+          {
+            "name": "removeVideos",
+            "kind": "function",
+            "group": "InnerTube API",
+            "signature": "Ytk.removeVideos(playlistId, videoIds)",
+            "summary": "Remove video IDs from a playlist via browse/edit_playlist."
+          },
+          {
+            "name": "parseDuration",
+            "kind": "function",
+            "group": "Parsing & DOM",
+            "signature": "Ytk.parseDuration(text)",
+            "summary": "Parse an MM:SS or H:MM:SS duration string into seconds."
+          },
+          {
+            "name": "parseCount",
+            "kind": "function",
+            "group": "Parsing & DOM",
+            "signature": "Ytk.parseCount(text)",
+            "summary": "Parse a view or subscriber count string with optional K/M/B suffix into an integer."
+          },
+          {
+            "name": "parseEpisode",
+            "kind": "function",
+            "group": "Parsing & DOM",
+            "signature": "Ytk.parseEpisode(title)",
+            "summary": "Extract { episode, season } from common episode numbering patterns in a video title, or null."
+          },
+          {
+            "name": "readRowNode",
+            "kind": "function",
+            "group": "Parsing & DOM",
+            "signature": "Ytk.readRowNode(node)",
+            "summary": "Extract { id, title, duration, channel, watched } from either yt-lockup-view-model or legacy playlist row renderers."
+          },
+          {
+            "name": "mountToolbar",
+            "kind": "function",
+            "group": "Shared UI",
+            "signature": "Ytk.mountToolbar(items)",
+            "summary": "Add buttons to the shared .ytk2-bar toolbar, reusing any bar already in the DOM."
+          },
+          {
+            "name": "panel",
+            "kind": "function",
+            "group": "Shared UI",
+            "signature": "Ytk.panel(title, build)",
+            "summary": "Open the shared transient panel and populate it with build(body)."
+          },
+          {
+            "name": "openSettings",
+            "kind": "function",
+            "group": "Shared UI",
+            "signature": "Ytk.openSettings(opts)",
+            "summary": "Open the shared Settings popup with script-specific fields, shared AI fields, and actions."
+          },
+          {
+            "name": "toast",
+            "kind": "function",
+            "group": "Shared UI",
+            "signature": "Ytk.toast(text)",
+            "summary": "Show a brief bottom-center status toast for 1300 ms."
+          },
+          {
+            "name": "h",
+            "kind": "function",
+            "group": "Shared UI",
+            "signature": "Ytk.h(tag, attrs, ...children)",
+            "summary": "Create a DOM element with attributes, event listeners and text or element children without innerHTML."
+          }
+        ],
+        "examples": [
+          {
+            "title": "Mount a toolbar button and open a panel",
+            "summary": "Contributes one button to the shared .ytk2-bar toolbar and renders key-value stats in the shared panel.",
+            "lang": "js",
+            "code": "Ytk.mountToolbar([\n  {\n    label: \"Stats\",\n    run: function () {\n      Ytk.panel(\"Playlist stats\", function (body) {\n        Ytk.kv(body, \"Core version\", Ytk.VERSION);\n        Ytk.note(body, \"Loaded without innerHTML.\");\n      });\n    }\n  }\n]);"
+          },
+          {
+            "title": "Register a Settings menu entry",
+            "summary": "Opens the shared Settings popup from the userscript manager menu.",
+            "lang": "js",
+            "code": "GM_registerMenuCommand(\"Settings…\", function () {\n  Ytk.openSettings({\n    title: \"My YT Script\",\n    sectionTitle: \"Options\",\n    fields: [\n      { key: \"myLimit\", label: \"Max items\", type: \"number\", def: 20 }\n    ]\n  });\n});"
+          }
         ]
       }
     }
