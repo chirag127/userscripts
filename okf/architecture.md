@@ -16,4 +16,5 @@ generated: {by: claude-code, at: 2026-12-07}
 - `lib/yt-core/` holds versioned shared YouTube helper library files.
 - `fork/` holds fork submodules (for example OmniRoute); see `fork/README.md`.
 - `tests/*.test.mjs` use `node:test`; jsdom is the only dev dependency.
-- Hosting: Cloudflare Pages (`wrangler.toml`, `pages_build_output_dir = "dist"`) and GitHub Pages. Workflows: `deploy.yml`, `github-pages.yml`, `lint.yml`, `megalinter.yml`, `prerelease.yml`.
+- `site/` holds the project-pages config (`site/site.config.json`), per-script guides (`site/docs/`) and news (`site/news/`). `site.yml` builds it and deploys to the Cloudflare Pages project `userscripts`.
+- Hosting: Cloudflare Pages project `userscripts` (`userscripts-f41.pages.dev`, custom domain `userscripts.oriz.in` through a proxied CNAME added 2026-12-10) and GitHub Pages (`dist/`). Workflows: `site.yml`, `deploy.yml` (manual only), `github-pages.yml`, `lint.yml`, `megalinter.yml`, `prerelease.yml`.
